@@ -1,0 +1,96 @@
+### run id : A3-Outdoor-DualMobile-Perimeter-H1-28Sep  (combined simultaneous launch)
+### plan   : 6000 pkt @ 10.0 pps (-i 0.1000), payload 56B
+### capture: ~604.0s on each node
+
+[01:03:35] ensuring HTTP servers are up on all nodes (sequential)...
+[01:03:52] bob: http server check failed (TimeoutError)
+[01:03:52] bob: http server attempt 1 failed, retrying
+[01:03:57] bob: http server OK
+[01:04:14] charlie: http server check failed (TimeoutError)
+[01:04:14] charlie: http server attempt 1 failed, retrying
+[01:04:18] charlie: http server OK
+[01:04:53] alice: http server OK
+[01:04:53] preflight: verifying each monitor radio is alive...
+[01:05:00] bob: preflight OK - wlan1mon ch11, 388 frames/4s
+[01:05:05] charlie: preflight OK - snif0 ch11, 124 frames/4s
+[01:05:12] alice: preflight OK - wlan1mon ch11, 79 frames/4s
+[01:05:12] firing all three launches simultaneously...
+[01:05:13] alice: launch OK
+[01:05:13] bob: launch OK
+[01:05:13] charlie: launch OK
+[01:05:13] launch skew window: 1.75s
+[01:05:15] alice: capture running, polling for completion...
+[01:05:15] bob: capture running, polling for completion...
+[01:05:15] charlie: capture running, polling for completion...
+[01:15:26] charlie: done, fetching artifacts...
+[01:15:37] alice: done, fetching artifacts...
+[01:15:50] bob: done, fetching artifacts...
+
+============================================================
+  alice    OK - 5 files
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_alice_sender.summary.txt (1318 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_alice_sender.csv (1675987 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_alice_sender.ping.txt (339649 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_alice_sender.dumpcap.log (246 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_alice_sender.pcapng (6112968 bytes)
+  bob      OK - 5 files
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_bob_receiver.summary.txt (1156 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_bob_receiver.csv (1644029 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_bob_receiver.ping.txt (0 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_bob_receiver.dumpcap.log (246 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_bob_receiver.pcapng (9097696 bytes)
+  charlie  OK - 5 files
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_charlie_sniffer.summary.txt (1145 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_charlie_sniffer.csv (2434569 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_charlie_sniffer.ping.txt (0 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_charlie_sniffer.dumpcap.log (239 bytes)
+    A3-Outdoor-DualMobile-Perimeter-H1-28Sep_charlie_sniffer.pcapng (6080012 bytes)
+============================================================
+artifacts -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\Outdoor-A-DualMobile-28Sep\A3-Outdoor-DualMobile-Perimeter-H1-28Sep
+==================================================================
+GATE G3 - Kualitas Kanal (pairing per icmp.seq)
+==================================================================
+  rho_AB_pearson_per_seq          : 0.9093
+  paired_seqs                     : 5675
+  mean_abs_diff_dB                : 2.814
+  pct_within_1dB                  : 48.9
+  unique_rssi_alice(h_BA)         : 64
+  unique_rssi_bob(h_AB)           : 66
+  var_alice(h_BA)                 : 83.8198
+  var_bob(h_AB)                   : 87.9323
+  var_ratio_bob_over_alice        : 1.049
+  verdict                         : PASS
+
+==================================================================
+GATE G6 - Integritas Capture (Charlie dipisah per arah)
+==================================================================
+  samples_alice_h_BA              : 5675
+  samples_bob_h_AB                : 5783
+  samples_charlie_h_AE(alice->E)  : 5523
+  samples_charlie_h_BE(bob->E)    : 1944
+  packets_sent                    : 6000
+  pairing_rate_AB_pct             : 94.6
+  coverage_alice_pct              : 94.6
+  coverage_bob_pct                : 96.4
+  coverage_charlie_AE_pct         : 92.0
+  coverage_charlie_BE_pct         : 32.4
+  interval_ms_alice               : {'median': 100.89, 'p10': 99.39, 'p90': 104.02, 'max': 123.27}
+  interval_ms_charlie             : {'median': 100.98, 'max': 1115.93}
+  packet_loss_pct                 : 4.36667
+  verdict                         : PASS
+
+==================================================================
+FIELD QC
+==================================================================
+  bob_csv_nonempty                : OK
+  alice_samples>=90pct            : OK
+  bob_samples>=90pct              : OK
+  charlie_both_directions         : OK
+  pairing_AB>=95pct               : GAGAL
+  packet_loss<=5pct               : OK
+  mobility_swing(sd>=4dB)         : OK
+  rssi_sd_dB alice/bob            : 9.15 / 9.38
+
+>>> PERIKSA: JANGAN bongkar, periksa item GAGAL, ulang bila perlu.
+
+saved -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\Outdoor-A-DualMobile-28Sep\A3-Outdoor-DualMobile-Perimeter-H1-28Sep\gate_report.json

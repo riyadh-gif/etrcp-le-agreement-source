@@ -1,0 +1,40 @@
+R1-8  min-entropi bersyarat per strategi; populasi Table 4 (511 sah beta=8, 453 beririsan Eve)
+GERBANG: RO harvest_pra_ablasi == harvest.prev untuk 22 skenario: lulus. modus global (RO1,RO2) muncul 3x di 511.
+
+--- per sesi ---
+sesi  n_sah  n_irisan  S1(pasangan)  S1(RO1)  S1(RO2)  S2(in-sample)  S2(LOSO)  gabungan U  [LOSO modus: cacah, seri]
+A1        5        1            0        0        0             0         0          0   [3, 1]
+A2       11        6            0        0        1             0         0          0   [3, 1]
+A3        9        2            0        0        0             0         0          0   [3, 1]
+B1       19       19            0        0        3             1         0          1   [2, 19]
+B2       16       12            0        0        3             0         0          0   [3, 1]
+B3       13       12            0        0        1             0         0          0   [3, 1]
+B4       18       11            0        0        3             0         0          0   [3, 1]
+C        98       98            0        3        9             1         1          1   [2, 5]
+D        98       90            0        2       10             1         1          1   [2, 15]
+E        93       87            0        1        5             0         0          0   [3, 1]
+F       131      115           32       49       75             0         0         32   [3, 1]
+TOTAL   511      453           32       55      110             3         2         35
+
+--- per strategi: titik, Clopper-Pearson (ronde independen), cluster bootstrap (sesi) ---
+strategi                          k/n        p       H titik  H<= CP1s95  H<= klaster1s95  p klaster 95% [2.5,97.5]  H klaster [97.5,2.5]
+S1 Eve-sendiri, pasangan           32/453    0.0706     3.82       4.27            inf      [0.0000, 0.1928]        [2.38, inf]
+S1 Eve-sendiri, RO1 saja           55/453    0.1214     3.04       3.37           6.05      [0.0139, 0.2990]        [1.74, 6.17]
+S1 Eve-sendiri, RO2 saja          110/453    0.2428     2.04       2.25           3.49      [0.0849, 0.4900]        [1.03, 3.56]
+S2 modus in-sample (453)            3/453    0.0066     7.24       9.11           8.87      [0.0020, 0.0128]        [6.28, 8.96]
+S2 modus in-sample (511)            3/511    0.0059     7.41       9.29           9.08      [0.0017, 0.0120]        [6.39, 9.18]
+S2' modus LOSO (453)                2/453    0.0044     7.82      10.31            inf      [0.0000, 0.0092]        [6.76, inf]
+U gabungan per ronde (2 tebakan)   35/453    0.0773     3.69       4.12           7.64      [0.0047, 0.1960]        [2.35, 7.72]
+U gabungan, +1 bit (batas 1 tebakan)  35/453    0.0773     4.69       5.12           8.64      [0.0047, 0.1960]        [3.35, 8.72]
+MAX total (Table 4) = max(32, 3) = 32 -> strategi S1 saja; tidak ada gabungan per ronde
+ronde di mana S2 benar dan S1 salah: 3
+
+--- baris Table 4 lain, cluster bootstrap (modus dihitung ulang tiap resampel = penaksir plug-in) ---
+RO2 given RO1 (RO2==RO1): 7/511  H 6.19  H<= CP1s 7.28  H<= klaster1s 7.18
+(RO1,RO2) tanpa syarat: 3/511  H 7.41  H<= CP1s 9.29  H<= klaster1s 7.50
+
+--- sebaran S1 per sesi (untuk membaca klaster) ---
+  F: 32/115
+S1 sesi F saja: 32/115 = 0.2783, H 1.85, H<= CP1s95 2.25
+S1 sepuluh sesi lain: 0/338; H<= tak terbatas (tidak ada keberhasilan); arah sebaliknya (H>=, CP atas satu sisi 95%, ronde independen): 6.82 bit
+peluang resampel klaster tanpa F (4 tarikan indoor): (3/4)^4 = 0.316 > 0.05 -> persentil ke-5 p = 0

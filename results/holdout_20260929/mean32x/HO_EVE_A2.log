@@ -1,0 +1,114 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Eve-only scenarios — SSH tidak diperlukan
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: Hold-out outdoor A2 dual-mobile 15 m (28 Sep) — Eve [MR-ETRCP-SC | AULIA]
+======================================================================
+    [R1.6 BOOTSTRAP] round 1 for HO_EVE_A2, no prior key, transcript unauthenticated
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 16564 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (1103.1ms, peak 64KB)
+    Eve (Bob SSH) H-CAP: Done (1178.5ms, peak 49KB)
+    Alice H-CAP signal: 15814 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (349.9ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+    Transferred: alice_chain_idx.txt (0)
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (2592.2ms, peak 14KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 13056 bits
+    Alice raw RSSI samples (for MR): 16564
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     13056
+    Alice RO digest blob:            1632 B
+    MR RO lengths:     {8: 4140, 16: 2069, 32: 1034, 64: 516}
+    MR bits:           8192
+    Combined pre-PA:   21248 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      4.787s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1894 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (294.3ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: Hold-out outdoor A2 dual-mobile 15 m (28 Sep) — Eve
+============================================================
+  KDR (bit-level):   49.7192%  (MISMATCH)
+  Pre-PA bits:       21248
+    ETRCP bits:      13056
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       34.6894  [bits / (probing 601.83s + exec 10.69s)]
+  KGR (bit/sample):  1.3436
+  Pearson:           0.0272
+  Spearman:          0.0655
+  Total time:        612.52s  (probing 601.83s + exec 10.69s)
+[HARVEST] HO_EVE_A2: 21 berkas -> hasil/harvest/HO_EVE_A2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+HO_EVE_A2          EVE   49.7192% 21248          34.6894      1.3436       136        0.0272     0.0655     NO
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+
+
+================================================================================
+ANALISIS KEAMANAN — Eve Attack Simulation
+================================================================================
+  Skenario Eve           KDR Eve%     Pre-PA bits    Hasil
+  ------------------------------------------------------------
+  HO_EVE_A2              49.7192%      21248          AMAN (Eve gagal)
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Eve vs Skenario Sah (kunci HARUS berbeda):
+  Skenario Eve           Eve Key (32 hex)...                  Legit Key (32 hex)...                Verdict
+  ----------------------------------------------------------------------------------------------------
+  HO_EVE_A2              4fd70e2b84f55dbcad8b93f109424d26...  N/A                                  N/A
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

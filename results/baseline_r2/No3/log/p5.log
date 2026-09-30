@@ -1,0 +1,7 @@
+RE IN_LAB1     RE0_seperti_hidup  N= 5961   40.4s
+RE IN_LAB1     RE1_pi_off         N= 5961   80.4s
+RE IN_LAB1     RE2_tepi_off       N= 5812   26.6s
+RE IN_LAB1     RE3_tanpa_ma       N= 5961   17.9s
+PF IN_LAB1     PF0_setia_paper  jendela= 20  347.4s
+PF IN_LAB1     PF1_pi_off       jendela= 20  277.0s
+tersimpan <ALICE_BASE>/hasil/baseline_r2/No3/no3_per_kunci_p5.csv

@@ -1,0 +1,27 @@
+=== channel probe scenario ===
+run id      : B4-Outdoor-MobileStatic-40m-H1-28Sep
+host / role : charlie / sniffer
+monitor     : snif0
+iface / ip  : wlan1 / n/a
+peer        : n/a
+ssid / chan : (passive) / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on snif0
+pcap        : /tmp/channelprobe/B4-Outdoor-MobileStatic-40m-H1-28Sep_charlie_sniffer.pcapng
+csv         : /tmp/channelprobe/B4-Outdoor-MobileStatic-40m-H1-28Sep_charlie_sniffer.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 46405
+icmp rows csv  : 19332
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 19332 (echo request 7166, echo reply 12166)
+retries        : 9031
+rssi dBm (rx)  : min -92 / mean -36.36 / max -11  (n=19332 of 19332; own TX carries no RSSI)
+datarates Mbps : 5.5(x435) 1(x14) 2(x330) 11(x1346) 12(x155) 18(x416) 24(x1188) 36(x7084) 48(x2394) 54(x5970) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 133.45 / min 39.03 / max 2415.17
+achieved rate  : 7.493 pps (requested 10.0) over 4506 gaps
+
+--- ping result ---

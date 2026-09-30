@@ -1,0 +1,19 @@
+INDOOR HOLD-OUT (profil mita)
+HO_LAB1        R=13 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+HO_KORIDOR     R=15 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+HO_NLOS1       R=12 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+  TOTAL R=40 M_Bob=0 identitas=0 Eve=0 (identitas 0)
+
+OUTDOOR HOLD-OUT A (profil aulia)
+HO_A1          R=12 M_Bob=1 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok62(d_eve=None,bukan identitas,Bob)
+HO_A2          R=11 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+HO_A3          R=11 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+  TOTAL R=34 M_Bob=1 identitas=0 Eve=0 (identitas 0)
+
+OUTDOOR HOLD-OUT B (profil mita)
+HO_B1          R=14 M_Bob=3 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok6(d_eve=12,bukan identitas,Bob) blok22(d_eve=13,bukan identitas,Bob) blok64(d_eve=9,bukan identitas,Bob)
+HO_B2          R=11 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+HO_B3          R=14 M_Bob=0 RO_Alice_identitas=1 Eve=1 (dari ronde identitas: 1)  blok115(d_eve=0,RO Alice identitas,Eve)
+HO_B4          R=13 M_Bob=5 RO_Alice_identitas=2 Eve=3 (dari ronde identitas: 2)  blok18(d_eve=9,bukan identitas,Bob) blok39(d_eve=2,bukan identitas,Bob) blok56(d_eve=8,bukan identitas,Bob) blok69(d_eve=0,RO Alice identitas,Bob+Eve) blok87(d_eve=1,bukan identitas,Eve) blok105(d_eve=0,RO Alice identitas,Bob+Eve)
+  TOTAL R=52 M_Bob=8 identitas=3 Eve=4 (identitas 3)
+

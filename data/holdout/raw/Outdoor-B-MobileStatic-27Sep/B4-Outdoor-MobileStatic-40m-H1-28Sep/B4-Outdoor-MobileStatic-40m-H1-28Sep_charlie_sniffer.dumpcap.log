@@ -1,0 +1,4 @@
+Capturing on 'snif0'
+File: /tmp/channelprobe/B4-Outdoor-MobileStatic-40m-H1-28Sep_charlie_sniffer.pcapng
+Packets captured: 46405
+Packets received/dropped on interface 'snif0': 46405/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

@@ -1,0 +1,117 @@
+### (1) Sebelas entri P236 = baris agregat hasil/jalurC/kurva_tangga_varian.csv (analisis/fig_kurva_tangga_varian.py)
+E36 hidup_137,114,114,73,22,269,0
+E36 skalar_x10,2,2,4,3,450,0
+E36 seed_kprev,104,104,61,12,291,0
+E36 seed_9001,103,103,81,21,272,0
+E36 aditif_0.5_137,187,187,18,1,251,0
+E36 aditif_1.0_137,161,161,23,0,272,0
+E36 normalisasi_blok,2,2,1,1,453,0
+E36 fitur_mean_x10,9,9,10,6,437,0
+ablasi OFF (11 sesi),204,204,22,0,230,0
+E37 mean/bin-32 replika,6,6,1,1,7,0
+Bagian 4 mean/bin-32 HIDUP,6,6,1,1,7,0
+
+### (2) E36 bagian 2, delapan varian replika (hasil/e36/keluaran_varian.txt; baris sah = dua pertama, Eve = dua berikut)
+== hidup_137          outdoor  R=94   M=24   | Cayley mean 3.47  d<=1 18 (rec 18)  d=2 13 (rec 6)  d>=3 48 (rec 0) | publik137: -50 13 kisi 17 | tahu-seed: -50 13 kisi 17 | identitas 1
+== hidup_137          indoor   R=420  M=112  | Cayley mean 3.55  d<=1 96 (rec 96)  d=2 60 (rec 16)  d>=3 221 (rec 0) | publik137: -50 124 kisi 200 | tahu-seed: -50 124 kisi 200 | identitas 2
+== hidup_137          outdoor  R=115  M=4    | Cayley mean 6.47  d<=1 3 (rec 3)  d=2 1 (rec 1)  d>=3 91 (rec 0) | publik137: -50 14 kisi 17 | tahu-seed: -50 14 kisi 17 | identitas 0
+== hidup_137          indoor   R=511  M=41   | Cayley mean 4.68  d<=1 35 (rec 35)  d=2 52 (rec 6)  d>=3 296 (rec 0) | publik137: -50 82 kisi 132 | tahu-seed: -50 82 kisi 132 | identitas 0
+== skalar_x10         outdoor  R=94   M=5    | Cayley mean 8.48  d<=1 2 (rec 2)  d=2 4 (rec 3)  d>=3 73 (rec 0) | publik137: -50 3 kisi 3 | tahu-seed: -50 3 kisi 3 | identitas 3
+== skalar_x10         indoor   R=420  M=0    | Cayley mean 10.34  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 377 (rec 0) | publik137: -50 5 kisi 5 | tahu-seed: -50 5 kisi 5 | identitas 5
+== seed_kprev         outdoor  R=94   M=18   | Cayley mean 3.67  d<=1 15 (rec 15)  d=2 7 (rec 3)  d>=3 57 (rec 0) | publik137: -50 2 kisi 2 | tahu-seed: -50 12 kisi 17 | identitas 2
+== seed_kprev         indoor   R=420  M=98   | Cayley mean 3.61  d<=1 89 (rec 89)  d=2 54 (rec 9)  d>=3 234 (rec 0) | publik137: -50 2 kisi 2 | tahu-seed: -50 144 kisi 200 | identitas 2
+== seed_kprev         outdoor  R=115  M=1    | Cayley mean 6.35  d<=1 1 (rec 1)  d=2 2 (rec 0)  d>=3 92 (rec 0) | publik137: -50 0 kisi 0 | tahu-seed: -50 9 kisi 19 | identitas 0
+== seed_kprev         indoor   R=511  M=54   | Cayley mean 4.63  d<=1 50 (rec 50)  d=2 44 (rec 4)  d>=3 289 (rec 0) | publik137: -50 0 kisi 0 | tahu-seed: -50 67 kisi 131 | identitas 0
+== seed_9001          outdoor  R=94   M=21   | Cayley mean 3.87  d<=1 13 (rec 13)  d=2 13 (rec 8)  d>=3 53 (rec 0) | publik137: -50 1 kisi 1 | tahu-seed: -50 13 kisi 19 | identitas 1
+== seed_9001          indoor   R=420  M=103  | Cayley mean 3.60  d<=1 90 (rec 90)  d=2 68 (rec 13)  d>=3 219 (rec 0) | publik137: -50 2 kisi 2 | tahu-seed: -50 129 kisi 196 | identitas 2
+== aditif_0.5_137     outdoor  R=94   M=10   | Cayley mean 5.71  d<=1 9 (rec 9)  d=2 4 (rec 1)  d>=3 66 (rec 0) | publik137: -50 19 kisi 19 | tahu-seed: -50 19 kisi 19 | identitas 19
+== aditif_0.5_137     indoor   R=420  M=178  | Cayley mean 3.68  d<=1 178 (rec 178)  d=2 14 (rec 0)  d>=3 185 (rec 0) | publik137: -50 241 kisi 241 | tahu-seed: -50 241 kisi 241 | identitas 241
+== aditif_1.0_137     outdoor  R=94   M=6    | Cayley mean 5.47  d<=1 6 (rec 6)  d=2 4 (rec 0)  d>=3 69 (rec 0) | publik137: -50 14 kisi 14 | tahu-seed: -50 14 kisi 14 | identitas 14
+== aditif_1.0_137     indoor   R=420  M=155  | Cayley mean 3.72  d<=1 155 (rec 155)  d=2 19 (rec 0)  d>=3 203 (rec 0) | publik137: -50 231 kisi 231 | tahu-seed: -50 231 kisi 231 | identitas 232
+== normalisasi_blok   outdoor  R=94   M=3    | Cayley mean 8.08  d<=1 2 (rec 2)  d=2 1 (rec 1)  d>=3 76 (rec 0) | publik137: -50 3 kisi 3 | tahu-seed: -50 3 kisi 3 | identitas 3
+== normalisasi_blok   indoor   R=420  M=0    | Cayley mean 10.14  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 377 (rec 0) | publik137: -50 10 kisi 10 | tahu-seed: -50 10 kisi 10 | identitas 10
+== fitur_mean_x10     outdoor  R=94   M=12   | Cayley mean 7.39  d<=1 6 (rec 6)  d=2 7 (rec 6)  d>=3 66 (rec 0) | publik137: -50 4 kisi 4 | tahu-seed: -50 4 kisi 4 | identitas 4
+== fitur_mean_x10     indoor   R=420  M=3    | Cayley mean 9.63  d<=1 3 (rec 3)  d=2 3 (rec 0)  d>=3 371 (rec 0) | publik137: -50 20 kisi 20 | tahu-seed: -50 20 kisi 20 | identitas 20
+== fitur_mean_x10     outdoor  R=115  M=0    | Cayley mean 10.65  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 95 (rec 0) | publik137: -50 1 kisi 1 | tahu-seed: -50 1 kisi 1 | identitas 1
+== fitur_mean_x10     indoor   R=511  M=0    | Cayley mean 9.51  d<=1 0 (rec 0)  d=2 5 (rec 0)  d>=3 378 (rec 0) | publik137: -50 25 kisi 25 | tahu-seed: -50 25 kisi 25 | identitas 25
+
+### (3) Table 7 atas, empat kondisi (hasil/e40/empat_kondisi.txt)
+a penuh            outdoor  R=  94 M_Bob=  24 konstan=  20 identitas=   1 Cayley=3.47
+a penuh            indoor   R= 420 M_Bob= 112 konstan= 221 identitas=   2 Cayley=3.55
+b tanpa Layer-1    outdoor  R=  94 M_Bob=   4 konstan=  12 identitas=  12 Cayley=5.78
+b tanpa Layer-1    indoor   R= 420 M_Bob= 200 konstan= 255 identitas= 255 Cayley=3.41
+c tanpa STATIC     outdoor  R=  94 M_Bob=  24 konstan=  20 identitas=   1 Cayley=3.47
+c tanpa STATIC     indoor   R= 420 M_Bob= 116 konstan= 224 identitas=   2 Cayley=3.46
+d tanpa keduanya   outdoor  R=  94 M_Bob=   4 konstan=  12 identitas=  12 Cayley=5.78
+d tanpa keduanya   indoor   R= 420 M_Bob= 188 konstan= 252 identitas= 252 Cayley=3.56
+
+### (4) E36 bagian 1b, fitur mean tanpa pengali, bin 32/64/128/256, sah (hasil/e36/bin_besar.txt) dan Eve (bin_besar_eve.txt)
+=== bin 32 sampel (3.2 s indoor, 8 bin = 256 sampel/ronde) ===
+  outdoor  R=14   M=7    (50.0%)  Cayley mean 3.07  raw/RO 1.57  d<=1 5 rec 5  d=2 3 rec 2  d>=3 6 rec 0  identitas 0
+  indoor   R=61   M=4    (6.6%)  Cayley mean 7.26  raw/RO 4.44  d<=1 4 rec 4  d=2 1 rec 0  d>=3 56 rec 0  identitas 8
+=== bin 64 sampel (6.4 s indoor, 8 bin = 512 sampel/ronde) ===
+  outdoor  R=7    M=2    (28.6%)  Cayley mean 3.43  raw/RO 1.71  d<=1 0 rec 0  d=2 2 rec 2  d>=3 5 rec 0  identitas 0
+  indoor   R=33   M=7    (21.2%)  Cayley mean 5.24  raw/RO 3.73  d<=1 7 rec 7  d=2 1 rec 0  d>=3 25 rec 0  identitas 7
+=== bin 128 sampel (12.8 s indoor, 8 bin = 1024 sampel/ronde) ===
+  outdoor  R=1    M=1    (100.0%)  Cayley mean 2.00  raw/RO 0.00  d<=1 0 rec 0  d=2 1 rec 1  d>=3 0 rec 0  identitas 0
+  indoor   R=16   M=4    (25.0%)  Cayley mean 4.81  raw/RO 3.25  d<=1 3 rec 3  d=2 2 rec 1  d>=3 11 rec 0  identitas 2
+=== bin 256 sampel (25.6 s indoor, 8 bin = 2048 sampel/ronde) ===
+  indoor   R=7    M=2    (28.6%)  Cayley mean 4.57  raw/RO 3.71  d<=1 2 rec 2  d=2 0 rec 0  d>=3 5 rec 0  identitas 1
+=== bin 32 sampel (3.2 s indoor, 8 bin = 256 sampel/ronde) ===
+  outdoor  R=17   M=0    (0.0%)  Cayley mean 11.12  raw/RO 5.35  d<=1 0 rec 0  d=2 0 rec 0  d>=3 17 rec 0  identitas 0
+  indoor   R=61   M=5    (8.2%)  Cayley mean 8.39  raw/RO 5.51  d<=1 5 rec 5  d=2 2 rec 0  d>=3 54 rec 0  identitas 17
+=== bin 64 sampel (6.4 s indoor, 8 bin = 512 sampel/ronde) ===
+  outdoor  R=7    M=0    (0.0%)  Cayley mean 11.29  raw/RO 5.86  d<=1 0 rec 0  d=2 0 rec 0  d>=3 7 rec 0  identitas 0
+  indoor   R=33   M=5    (15.2%)  Cayley mean 6.39  raw/RO 5.33  d<=1 5 rec 5  d=2 2 rec 0  d>=3 26 rec 0  identitas 12
+
+### (5) E37, perbaikan bin 32 outdoor (hasil/e37/keluaran.txt)
+[sah] acuan 32/8       span=256  R=14  M=7   ( 50.0%)  Cayley mentah/RO 1.29  kuantisasi RO1+RO2 2.86  d<=1 6 (rec 6)  d=2 1 (rec 1)  d>=3 7 (rec 0)  
+[sah] a 32/4           span=128  R=33  M=30  ( 90.9%)  Cayley mentah/RO 0.30  kuantisasi RO1+RO2 0.94  d<=1 23 (rec 23)  d=2 7 (rec 7)  d>=3 3 (rec 0)
+[sah] b 24/8           span=192  R=23  M=7   ( 30.4%)  Cayley mentah/RO 1.83  kuantisasi RO1+RO2 3.74  d<=1 6 (rec 6)  d=2 2 (rec 1)  d>=3 15 (rec 0) 
+[sah] b 16/8           span=128  R=33  M=8   ( 24.2%)  Cayley mentah/RO 2.55  kuantisasi RO1+RO2 4.79  d<=1 4 (rec 4)  d=2 4 (rec 4)  d>=3 25 (rec 0) 
+[sah] c 32/8 geser16   span=144  R=33  M=8   ( 24.2%)  Cayley mentah/RO 1.73  kuantisasi RO1+RO2 4.03  d<=1 6 (rec 6)  d=2 5 (rec 2)  d>=3 22 (rec 0) 
+[sah] c 32/8 geser8    span=88   R=49  M=14  ( 28.6%)  Cayley mentah/RO 2.06  kuantisasi RO1+RO2 4.90  d<=1 9 (rec 9)  d=2 7 (rec 5)  d>=3 33 (rec 0) 
+[sah] c 24/8 geser12   span=108  R=33  M=6   ( 18.2%)  Cayley mentah/RO 2.21  kuantisasi RO1+RO2 4.82  d<=1 5 (rec 5)  d=2 4 (rec 1)  d>=3 24 (rec 0) 
+[eve] acuan 32/8       span=256  R=17  M=0   (  0.0%)  Cayley mentah/RO 5.35  kuantisasi RO1+RO2 10.18  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 17 (rec 0)
+[eve] a 32/4           span=128  R=36  M=9   ( 25.0%)  Cayley mentah/RO 1.78  kuantisasi RO1+RO2 3.58  d<=1 3 (rec 3)  d=2 6 (rec 6)  d>=3 27 (rec 0) 
+[eve] b 24/8           span=192  R=26  M=0   (  0.0%)  Cayley mentah/RO 5.31  kuantisasi RO1+RO2 10.77  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 26 (rec 0)
+[eve] b 16/8           span=128  R=36  M=0   (  0.0%)  Cayley mentah/RO 5.47  kuantisasi RO1+RO2 10.72  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 36 (rec 0)
+[eve] c 32/8 geser16   span=144  R=36  M=1   (  2.8%)  Cayley mentah/RO 4.97  kuantisasi RO1+RO2 10.56  d<=1 0 (rec 0)  d=2 1 (rec 1)  d>=3 35 (rec 0)
+[eve] c 32/8 geser8    span=88   R=55  M=2   (  3.6%)  Cayley mentah/RO 4.98  kuantisasi RO1+RO2 9.05  d<=1 1 (rec 1)  d=2 1 (rec 1)  d>=3 53 (rec 0) 
+[eve] c 24/8 geser12   span=108  R=37  M=0   (  0.0%)  Cayley mentah/RO 5.19  kuantisasi RO1+RO2 9.95  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 37 (rec 0) 
+
+### (6) Bagian 4, mean/bin-32 hidup dua node (hasil/bagian4/*.txt)
+TOTAL R=15 M=7 (46.7%) Cayley mentah/RO 2.00 kuantisasi RO1+RO2 3.33  d<=1 6 (rec 6)  d=2 1 (rec 1)  d>=3 8 (rec 0)
+TOTAL R=63 M=1 (1.6%) Cayley mentah/RO 4.48 kuantisasi RO1+RO2 7.86  d<=1 1 (rec 1)  d=2 1 (rec 0)  d>=3 61 (rec 0)
+TOTAL konstan-16: M=0/15  konstan-30: M=0/15  konstan-40: M=0/15  konstan-50: M=0/15  konstan-60: M=0/15  konstan-75: M=0/15  identitas: M=0/15  eve: M=0/15
+TOTAL konstan-16: M=5/63  konstan-30: M=5/63  konstan-40: M=5/63  konstan-50: M=5/63  konstan-60: M=5/63  konstan-75: M=5/63  identitas: M=5/63  eve: M=3/63
+
+### (7) E36 bagian 1, penyaringan jarak saja tanpa dekapsulasi (hasil/e36/fitur_alternatif.txt, baris mentah)
+hidup(~6) maxmin(hidup)   mentah      outdoor     79    4.22       4   11.4%   6.3%   82.3%
+hidup(~6) maxmin(hidup)   mentah      indoor     377    5.20       5    0.3%   1.6%   98.1%
+hidup(~6) mean            mentah      outdoor     79    3.52       4   19.0%  17.7%   63.3%
+hidup(~6) mean            mentah      indoor     377    5.14       5    1.3%   1.9%   96.8%
+hidup(~6) sum             mentah      outdoor     79    2.85       3   26.6%  15.2%   58.2%
+hidup(~6) sum             mentah      indoor     377    4.25       4    2.1%   5.0%   92.8%
+hidup(~6) median          mentah      outdoor     79    3.66       4   21.5%  10.1%   68.4%
+hidup(~6) median          mentah      indoor     377    5.08       5    0.8%   2.9%   96.3%
+hidup(~6) tv(hidup RO2)   mentah      outdoor     79    4.22       5    7.6%  11.4%   81.0%
+hidup(~6) tv(hidup RO2)   mentah      indoor     377    5.15       5    0.0%   2.1%   97.9%
+16        maxmin(hidup)   mentah      outdoor     33    3.30       3   15.2%  27.3%   57.6%
+16        maxmin(hidup)   mentah      indoor     124    5.10     5.0    0.0%   3.2%   96.8%
+16        mean            mentah      outdoor     33    2.15       2   45.5%  24.2%   30.3%
+16        mean            mentah      indoor     124    4.73     5.0    2.4%   4.0%   93.5%
+16        median          mentah      outdoor     33    2.45       2   45.5%  12.1%   42.4%
+16        median          mentah      indoor     124    4.73     5.0    2.4%   4.8%   92.7%
+32        maxmin(hidup)   mentah      outdoor     14    2.71     2.5   21.4%  28.6%   50.0%
+32        maxmin(hidup)   mentah      indoor      61    4.98       5    0.0%   1.6%   98.4%
+32        mean            mentah      outdoor     14    1.57     1.5   50.0%  21.4%   28.6%
+32        mean            mentah      indoor      61    4.44       5    4.9%   9.8%   85.2%
+32        median          mentah      outdoor     14    1.64     1.5   50.0%  21.4%   28.6%
+32        median          mentah      indoor      61    4.54       5    3.3%   6.6%   90.2%
+
+### (8) asal angka 16/32 di skrip penyaring (analisis/e36_fitur_alternatif.py)
+5:serta mean pada bin 16 dan 32 sampel (8 bin x 16 = 128 sampel = 3 blok usable berurutan; 8 x 32 = 256 = 6 blok).
+47:    # (ii) bin 16 / 32 sampel: 8 bin atas gabungan blok usable berurutan yang tersedia di Bob
+49:    for bs in (16, 32):
+67:    P(f"{'bin':<10}{'fitur':<16}{'urutan':<12}{'kampanye':<9}{'n':>5}{'mean d':>8}{'median':>8}{'d<=1':>8}{'d=2':>7}{'d>=3':>8}")

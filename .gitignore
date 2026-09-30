@@ -1,0 +1,22 @@
+# Local reproduction runs and local configuration (never published)
+_repro/
+work/
+config.env
+data/.READY
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Raw packet captures are not released (third-party beacons)
+*.pcapng
+*.pcap
+
+# Assistant and tool state
+CLAUDE*.md
+.omc/
+.claude/
+
+# Editor and OS clutter
+.DS_Store
+*.swp

@@ -1,0 +1,12 @@
+a penuh            outdoor  R=  94 M_Bob=  24 konstan=  20 identitas=   1 Cayley=3.47
+a penuh            indoor   R= 420 M_Bob= 112 konstan= 221 identitas=   2 Cayley=3.55
+  per sesi (R/M/konst/id): A1:6/2/1/0 A2:12/6/1/0 A3:10/2/1/0 B1:19/6/4/1 B2:16/2/4/0 B3:13/3/1/0 B4:18/3/8/0 C:98/30/65/1 D:98/6/15/1 E:93/8/22/0 F:131/68/119/0
+b tanpa Layer-1    outdoor  R=  94 M_Bob=   4 konstan=  12 identitas=  12 Cayley=5.78
+b tanpa Layer-1    indoor   R= 420 M_Bob= 200 konstan= 255 identitas= 255 Cayley=3.41
+  per sesi (R/M/konst/id): A1:6/1/1/1 A2:12/1/1/1 A3:10/1/2/2 B1:19/1/1/1 B2:16/0/5/5 B3:13/0/1/1 B4:18/0/1/1 C:98/85/92/92 D:98/7/19/19 E:93/4/23/23 F:131/104/121/121
+c tanpa STATIC     outdoor  R=  94 M_Bob=  24 konstan=  20 identitas=   1 Cayley=3.47
+c tanpa STATIC     indoor   R= 420 M_Bob= 116 konstan= 224 identitas=   2 Cayley=3.46
+  per sesi (R/M/konst/id): A1:6/2/1/0 A2:12/6/1/0 A3:10/2/1/0 B1:19/6/4/1 B2:16/2/4/0 B3:13/3/1/0 B4:18/3/8/0 C:98/35/72/1 D:98/6/15/1 E:93/8/22/0 F:131/67/115/0
+d tanpa keduanya   outdoor  R=  94 M_Bob=   4 konstan=  12 identitas=  12 Cayley=5.78
+d tanpa keduanya   indoor   R= 420 M_Bob= 188 konstan= 252 identitas= 252 Cayley=3.56
+  per sesi (R/M/konst/id): A1:6/1/1/1 A2:12/1/1/1 A3:10/1/2/2 B1:19/1/1/1 B2:16/0/5/5 B3:13/0/1/1 B4:18/0/1/1 C:98/81/90/90 D:98/7/19/19 E:93/4/23/23 F:131/96/120/120

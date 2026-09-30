@@ -1,0 +1,155 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Testing SSH to Bob...
+  Connection OK
+
+[SETUP] Verifying Bob environment...
+  Done
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: Indoor NLOS — 2 walls (A-B 10.87 m) [MR-ETRCP-SC | MITA]
+======================================================================
+    [R1.6 BOOTSTRAP] round 1 for IN_NLOS2, no prior key, transcript unauthenticated
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 7022 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (1231.5ms, peak 64KB)
+    Bob H-CAP: Done (1234.3ms, peak 49KB)
+    Alice H-CAP signal: 6522 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (621.3ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+    Transferred: alice_chain_idx.txt (0)
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (18421.6ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 7022
+    Bob success blocks:              [0, 19, 20, 22, 23, 24, 26, 28, 40, 43, 45, 47, 55, 57, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 72, 74, 75, 76, 79, 82, 83, 84, 86, 87, 89, 90, 91, 95, 96, 97, 98, 99, 102, 103, 105, 106, 107, 108, 109, 111, 112, 113, 117, 120, 122, 124, 125, 127, 128, 130, 131, 132, 133, 134, 137, 138]
+    Alice ETRCP bits (filtered):     17408
+    Alice RO digest blob:            2176 B
+    MR RO lengths:     {8: 1754, 16: 876, 32: 437, 64: 218}
+    MR bits:           8192
+    Combined pre-PA:   25600 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      2.909s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (603.3ms)
+    Bob combined pre-PA: 25600 bits
+    [σ_ss WARN] mismatch — Alice=38119c5ac71c2121, Bob=145d8a094162f67f; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/IN_NLOS2.json)
+    [R43] k_i stored at chain index 1 (session_state/IN_NLOS2_kidx.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.281153  [PASS]
+      frequency             : 0.243578  [PASS]
+      block_frequency       : 0.474276  [PASS]
+      cusum_forward         : 0.205969  [PASS]
+      cusum_reverse         : 0.210176  [PASS]
+      runs                  : 0.402854  [PASS]
+      longest_runs          : 0.940982  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.281153  [PASS]
+      frequency             : 0.243578  [PASS]
+      block_frequency       : 0.474276  [PASS]
+      cusum_forward         : 0.205969  [PASS]
+      cusum_reverse         : 0.210176  [PASS]
+      runs                  : 0.402854  [PASS]
+      longest_runs          : 0.940982  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.981410 bit/bit  [PASS]
+    Min-entropy Bob:   0.981410 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: Indoor NLOS — 2 walls (A-B 10.87 m)
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       25600
+    ETRCP bits:      17408
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       35.2045  [bits / (probing 701.88s + exec 25.30s)]
+  KGR (bit/sample):  3.9252
+  Pearson:           0.4587
+  Spearman:          0.2187
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.981410  [PASS]
+  Min-entropy Bob:   0.981410  [PASS]
+  Total time:        727.18s  (probing 701.88s + exec 25.30s)
+[HARVEST] IN_NLOS2: 20 berkas -> hasil/harvest/IN_NLOS2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+IN_NLOS2           BOB   0.0000%  25600          35.2045      3.9252       136        0.4587     0.2187     YES
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+  Kondisi                        Target                 Hasil                  Status
+  ------------------------------------------------------------------------------
+  1. KDR Mita                    < 1%                   0.0000%                PASS
+  1. KDR Aulia                   < 5%                   N/A                    FAIL
+  2. Key length Mita             >= 500 bit             25600 bit              PASS
+  2. Key length Aulia            >= 200 bit             N/A                    FAIL
+  3. NIST Alice                  PASS                   PASS                   PASS
+  3. NIST Bob                    PASS                   PASS                   PASS
+  3. Min-entropy                 > 0.9                  ~0.95+ HMAC-SHA256     PERLU UKUR
+  4. Overhead                    < 300 bit              136 bit                PASS
+  5. Pearson/Spearman            > No1-No4 baseline     lihat tabel            PERLU UKUR
+  6. KGR bit/s (min)             >= 48.78               35.2045                FAIL
+  6. KGR bit/sample              >= 6.0 (Mita)          3.9252                 PERLU UKUR
+  7. Key Match                   100% all scenarios     ALL MATCH              PASS
+  8. Novelty                     Belum dipublikasi      CONFIRMED (Consensus MCP) PASS
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+  Jumlah skenario sah : 1
+  Kunci unik          : 1
+  Status              : SEMUA UNIK [OK]
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Sah (Alice <-> Bob):
+  Skenario           Alice Key (32 hex)...                Bob Key (32 hex)...                  Status
+  ------------------------------------------------------------------------------------------------
+  IN_NLOS2           fb11174d42366e0a0c080148b85fb2b1...  fb11174d42366e0a0c080148b85fb2b1...  MATCH [OK]
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

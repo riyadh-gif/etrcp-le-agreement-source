@@ -1,0 +1,5953 @@
+S,camp,bin,feat,quant,M,d
+A1,outdoor,hidup(~6),maxmin(hidup),0,8,2
+A1,outdoor,hidup(~6),maxmin(hidup),1,8,2
+A1,outdoor,hidup(~6),mean,0,8,1
+A1,outdoor,hidup(~6),mean,1,8,5
+A1,outdoor,hidup(~6),sum,0,8,1
+A1,outdoor,hidup(~6),sum,1,8,1
+A1,outdoor,hidup(~6),median,0,8,1
+A1,outdoor,hidup(~6),median,1,8,6
+A1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+A1,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+A1,outdoor,hidup(~6),maxmin(hidup),0,8,5
+A1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+A1,outdoor,hidup(~6),mean,0,8,1
+A1,outdoor,hidup(~6),mean,1,8,5
+A1,outdoor,hidup(~6),sum,0,8,0
+A1,outdoor,hidup(~6),sum,1,8,1
+A1,outdoor,hidup(~6),median,0,8,2
+A1,outdoor,hidup(~6),median,1,8,2
+A1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+A1,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+A1,outdoor,hidup(~6),maxmin(hidup),0,8,3
+A1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+A1,outdoor,hidup(~6),mean,0,8,3
+A1,outdoor,hidup(~6),mean,1,8,6
+A1,outdoor,hidup(~6),sum,0,8,2
+A1,outdoor,hidup(~6),sum,1,8,2
+A1,outdoor,hidup(~6),median,0,8,3
+A1,outdoor,hidup(~6),median,1,8,6
+A1,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+A1,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+A1,outdoor,hidup(~6),maxmin(hidup),0,8,4
+A1,outdoor,hidup(~6),maxmin(hidup),1,8,2
+A1,outdoor,hidup(~6),mean,0,8,2
+A1,outdoor,hidup(~6),mean,1,8,5
+A1,outdoor,hidup(~6),sum,0,8,0
+A1,outdoor,hidup(~6),sum,1,8,1
+A1,outdoor,hidup(~6),median,0,8,3
+A1,outdoor,hidup(~6),median,1,8,5
+A1,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+A1,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+A1,outdoor,hidup(~6),maxmin(hidup),0,8,4
+A1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+A1,outdoor,hidup(~6),mean,0,8,5
+A1,outdoor,hidup(~6),mean,1,8,0
+A1,outdoor,hidup(~6),sum,0,8,3
+A1,outdoor,hidup(~6),sum,1,8,4
+A1,outdoor,hidup(~6),median,0,8,5
+A1,outdoor,hidup(~6),median,1,8,4
+A1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+A1,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+A1,outdoor,hidup(~6),maxmin(hidup),0,4,2
+A1,outdoor,hidup(~6),maxmin(hidup),1,4,0
+A1,outdoor,hidup(~6),mean,0,4,1
+A1,outdoor,hidup(~6),mean,1,4,0
+A1,outdoor,hidup(~6),sum,0,4,3
+A1,outdoor,hidup(~6),sum,1,4,3
+A1,outdoor,hidup(~6),median,0,4,1
+A1,outdoor,hidup(~6),median,1,4,0
+A1,outdoor,hidup(~6),tv(hidup RO2),0,4,1
+A1,outdoor,hidup(~6),tv(hidup RO2),1,4,3
+A1,outdoor,16,mean,0,8,1
+A1,outdoor,16,mean,1,8,4
+A1,outdoor,16,median,0,8,3
+A1,outdoor,16,median,1,8,0
+A1,outdoor,16,maxmin(hidup),0,8,3
+A1,outdoor,16,maxmin(hidup),1,8,2
+A1,outdoor,16,mean,0,8,2
+A1,outdoor,16,mean,1,8,1
+A1,outdoor,16,median,0,8,3
+A1,outdoor,16,median,1,8,0
+A1,outdoor,16,maxmin(hidup),0,8,4
+A1,outdoor,16,maxmin(hidup),1,8,4
+A1,outdoor,16,mean,0,8,4
+A1,outdoor,16,mean,1,8,5
+A1,outdoor,16,median,0,8,5
+A1,outdoor,16,median,1,8,3
+A1,outdoor,16,maxmin(hidup),0,8,6
+A1,outdoor,16,maxmin(hidup),1,8,4
+A1,outdoor,32,mean,0,8,1
+A1,outdoor,32,mean,1,8,3
+A1,outdoor,32,median,0,8,0
+A1,outdoor,32,median,1,8,0
+A1,outdoor,32,maxmin(hidup),0,8,2
+A1,outdoor,32,maxmin(hidup),1,8,2
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,1
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,3
+A2,outdoor,hidup(~6),mean,0,8,1
+A2,outdoor,hidup(~6),mean,1,8,0
+A2,outdoor,hidup(~6),sum,0,8,1
+A2,outdoor,hidup(~6),sum,1,8,2
+A2,outdoor,hidup(~6),median,0,8,0
+A2,outdoor,hidup(~6),median,1,8,0
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,1
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,3
+A2,outdoor,hidup(~6),mean,0,8,1
+A2,outdoor,hidup(~6),mean,1,8,1
+A2,outdoor,hidup(~6),sum,0,8,1
+A2,outdoor,hidup(~6),sum,1,8,2
+A2,outdoor,hidup(~6),median,0,8,3
+A2,outdoor,hidup(~6),median,1,8,1
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,1
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,2
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,5
+A2,outdoor,hidup(~6),mean,0,8,0
+A2,outdoor,hidup(~6),mean,1,8,0
+A2,outdoor,hidup(~6),sum,0,8,0
+A2,outdoor,hidup(~6),sum,1,8,1
+A2,outdoor,hidup(~6),median,0,8,1
+A2,outdoor,hidup(~6),median,1,8,0
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,1
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,3
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,4
+A2,outdoor,hidup(~6),mean,0,8,1
+A2,outdoor,hidup(~6),mean,1,8,5
+A2,outdoor,hidup(~6),sum,0,8,1
+A2,outdoor,hidup(~6),sum,1,8,1
+A2,outdoor,hidup(~6),median,0,8,0
+A2,outdoor,hidup(~6),median,1,8,0
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,3
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,2
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,4
+A2,outdoor,hidup(~6),mean,0,8,3
+A2,outdoor,hidup(~6),mean,1,8,0
+A2,outdoor,hidup(~6),sum,0,8,2
+A2,outdoor,hidup(~6),sum,1,8,3
+A2,outdoor,hidup(~6),median,0,8,1
+A2,outdoor,hidup(~6),median,1,8,0
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,1
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,3
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,1
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,0
+A2,outdoor,hidup(~6),mean,0,8,2
+A2,outdoor,hidup(~6),mean,1,8,3
+A2,outdoor,hidup(~6),sum,0,8,2
+A2,outdoor,hidup(~6),sum,1,8,0
+A2,outdoor,hidup(~6),median,0,8,1
+A2,outdoor,hidup(~6),median,1,8,4
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,4
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,2
+A2,outdoor,hidup(~6),mean,0,8,2
+A2,outdoor,hidup(~6),mean,1,8,7
+A2,outdoor,hidup(~6),sum,0,8,0
+A2,outdoor,hidup(~6),sum,1,8,1
+A2,outdoor,hidup(~6),median,0,8,1
+A2,outdoor,hidup(~6),median,1,8,7
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,2
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,4
+A2,outdoor,hidup(~6),mean,0,8,2
+A2,outdoor,hidup(~6),mean,1,8,0
+A2,outdoor,hidup(~6),sum,0,8,1
+A2,outdoor,hidup(~6),sum,1,8,1
+A2,outdoor,hidup(~6),median,0,8,1
+A2,outdoor,hidup(~6),median,1,8,1
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,4
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,2
+A2,outdoor,hidup(~6),mean,0,8,3
+A2,outdoor,hidup(~6),mean,1,8,6
+A2,outdoor,hidup(~6),sum,0,8,2
+A2,outdoor,hidup(~6),sum,1,8,2
+A2,outdoor,hidup(~6),median,0,8,6
+A2,outdoor,hidup(~6),median,1,8,7
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+A2,outdoor,hidup(~6),maxmin(hidup),0,8,3
+A2,outdoor,hidup(~6),maxmin(hidup),1,8,2
+A2,outdoor,hidup(~6),mean,0,8,1
+A2,outdoor,hidup(~6),mean,1,8,0
+A2,outdoor,hidup(~6),sum,0,8,0
+A2,outdoor,hidup(~6),sum,1,8,0
+A2,outdoor,hidup(~6),median,0,8,1
+A2,outdoor,hidup(~6),median,1,8,0
+A2,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+A2,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+A2,outdoor,16,mean,0,8,0
+A2,outdoor,16,mean,1,8,0
+A2,outdoor,16,median,0,8,0
+A2,outdoor,16,median,1,8,2
+A2,outdoor,16,maxmin(hidup),0,8,0
+A2,outdoor,16,maxmin(hidup),1,8,0
+A2,outdoor,16,mean,0,8,1
+A2,outdoor,16,mean,1,8,0
+A2,outdoor,16,median,0,8,1
+A2,outdoor,16,median,1,8,3
+A2,outdoor,16,maxmin(hidup),0,8,2
+A2,outdoor,16,maxmin(hidup),1,8,0
+A2,outdoor,16,mean,0,8,1
+A2,outdoor,16,mean,1,8,5
+A2,outdoor,16,median,0,8,2
+A2,outdoor,16,median,1,8,2
+A2,outdoor,16,maxmin(hidup),0,8,4
+A2,outdoor,16,maxmin(hidup),1,8,2
+A2,outdoor,16,mean,0,8,1
+A2,outdoor,16,mean,1,8,0
+A2,outdoor,16,median,0,8,1
+A2,outdoor,16,median,1,8,0
+A2,outdoor,16,maxmin(hidup),0,8,2
+A2,outdoor,16,maxmin(hidup),1,8,1
+A2,outdoor,16,mean,0,8,2
+A2,outdoor,16,mean,1,8,1
+A2,outdoor,16,median,0,8,2
+A2,outdoor,16,median,1,8,6
+A2,outdoor,16,maxmin(hidup),0,8,3
+A2,outdoor,16,maxmin(hidup),1,8,4
+A2,outdoor,16,mean,0,8,1
+A2,outdoor,16,mean,1,8,2
+A2,outdoor,16,median,0,8,1
+A2,outdoor,16,median,1,8,2
+A2,outdoor,16,maxmin(hidup),0,8,2
+A2,outdoor,16,maxmin(hidup),1,8,2
+A2,outdoor,16,mean,0,8,2
+A2,outdoor,16,mean,1,8,4
+A2,outdoor,16,median,0,8,3
+A2,outdoor,16,median,1,8,3
+A2,outdoor,16,maxmin(hidup),0,8,2
+A2,outdoor,16,maxmin(hidup),1,8,3
+A2,outdoor,32,mean,0,8,0
+A2,outdoor,32,mean,1,8,0
+A2,outdoor,32,median,0,8,1
+A2,outdoor,32,median,1,8,0
+A2,outdoor,32,maxmin(hidup),0,8,3
+A2,outdoor,32,maxmin(hidup),1,8,0
+A2,outdoor,32,mean,0,8,0
+A2,outdoor,32,mean,1,8,4
+A2,outdoor,32,median,0,8,1
+A2,outdoor,32,median,1,8,5
+A2,outdoor,32,maxmin(hidup),0,8,2
+A2,outdoor,32,maxmin(hidup),1,8,2
+A2,outdoor,32,mean,0,8,2
+A2,outdoor,32,mean,1,8,2
+A2,outdoor,32,median,0,8,2
+A2,outdoor,32,median,1,8,2
+A2,outdoor,32,maxmin(hidup),0,8,1
+A2,outdoor,32,maxmin(hidup),1,8,0
+A3,outdoor,hidup(~6),maxmin(hidup),0,8,1
+A3,outdoor,hidup(~6),maxmin(hidup),1,8,1
+A3,outdoor,hidup(~6),mean,0,8,2
+A3,outdoor,hidup(~6),mean,1,8,2
+A3,outdoor,hidup(~6),sum,0,8,1
+A3,outdoor,hidup(~6),sum,1,8,0
+A3,outdoor,hidup(~6),median,0,8,3
+A3,outdoor,hidup(~6),median,1,8,1
+A3,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+A3,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+A3,outdoor,hidup(~6),maxmin(hidup),0,8,1
+A3,outdoor,hidup(~6),maxmin(hidup),1,8,0
+A3,outdoor,hidup(~6),mean,0,8,0
+A3,outdoor,hidup(~6),mean,1,8,5
+A3,outdoor,hidup(~6),sum,0,8,0
+A3,outdoor,hidup(~6),sum,1,8,2
+A3,outdoor,hidup(~6),median,0,8,1
+A3,outdoor,hidup(~6),median,1,8,4
+A3,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+A3,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+A3,outdoor,hidup(~6),maxmin(hidup),0,8,1
+A3,outdoor,hidup(~6),maxmin(hidup),1,8,5
+A3,outdoor,hidup(~6),mean,0,8,0
+A3,outdoor,hidup(~6),mean,1,8,0
+A3,outdoor,hidup(~6),sum,0,8,0
+A3,outdoor,hidup(~6),sum,1,8,0
+A3,outdoor,hidup(~6),median,0,8,0
+A3,outdoor,hidup(~6),median,1,8,0
+A3,outdoor,hidup(~6),tv(hidup RO2),0,8,1
+A3,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+A3,outdoor,hidup(~6),maxmin(hidup),0,8,3
+A3,outdoor,hidup(~6),maxmin(hidup),1,8,2
+A3,outdoor,hidup(~6),mean,0,8,2
+A3,outdoor,hidup(~6),mean,1,8,4
+A3,outdoor,hidup(~6),sum,0,8,1
+A3,outdoor,hidup(~6),sum,1,8,2
+A3,outdoor,hidup(~6),median,0,8,2
+A3,outdoor,hidup(~6),median,1,8,3
+A3,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+A3,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+A3,outdoor,hidup(~6),maxmin(hidup),0,8,3
+A3,outdoor,hidup(~6),maxmin(hidup),1,8,2
+A3,outdoor,hidup(~6),mean,0,8,3
+A3,outdoor,hidup(~6),mean,1,8,4
+A3,outdoor,hidup(~6),sum,0,8,2
+A3,outdoor,hidup(~6),sum,1,8,2
+A3,outdoor,hidup(~6),median,0,8,4
+A3,outdoor,hidup(~6),median,1,8,4
+A3,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+A3,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+A3,outdoor,hidup(~6),maxmin(hidup),0,8,5
+A3,outdoor,hidup(~6),maxmin(hidup),1,8,5
+A3,outdoor,hidup(~6),mean,0,8,2
+A3,outdoor,hidup(~6),mean,1,8,4
+A3,outdoor,hidup(~6),sum,0,8,1
+A3,outdoor,hidup(~6),sum,1,8,1
+A3,outdoor,hidup(~6),median,0,8,2
+A3,outdoor,hidup(~6),median,1,8,2
+A3,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+A3,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+A3,outdoor,16,mean,0,8,1
+A3,outdoor,16,mean,1,8,2
+A3,outdoor,16,median,0,8,0
+A3,outdoor,16,median,1,8,0
+A3,outdoor,16,maxmin(hidup),0,8,3
+A3,outdoor,16,maxmin(hidup),1,8,4
+A3,outdoor,16,mean,0,8,1
+A3,outdoor,16,mean,1,8,0
+A3,outdoor,16,median,0,8,0
+A3,outdoor,16,median,1,8,3
+A3,outdoor,16,maxmin(hidup),0,8,0
+A3,outdoor,16,maxmin(hidup),1,8,1
+A3,outdoor,16,mean,0,8,2
+A3,outdoor,16,mean,1,8,1
+A3,outdoor,16,median,0,8,1
+A3,outdoor,16,median,1,8,3
+A3,outdoor,16,maxmin(hidup),0,8,2
+A3,outdoor,16,maxmin(hidup),1,8,2
+A3,outdoor,16,mean,0,8,5
+A3,outdoor,16,mean,1,8,5
+A3,outdoor,16,median,0,8,1
+A3,outdoor,16,median,1,8,6
+A3,outdoor,16,maxmin(hidup),0,8,6
+A3,outdoor,16,maxmin(hidup),1,8,4
+A3,outdoor,16,mean,0,8,3
+A3,outdoor,16,mean,1,8,5
+A3,outdoor,16,median,0,8,5
+A3,outdoor,16,median,1,8,6
+A3,outdoor,16,maxmin(hidup),0,8,3
+A3,outdoor,16,maxmin(hidup),1,8,4
+A3,outdoor,32,mean,0,8,0
+A3,outdoor,32,mean,1,8,4
+A3,outdoor,32,median,0,8,1
+A3,outdoor,32,median,1,8,0
+A3,outdoor,32,maxmin(hidup),0,8,1
+A3,outdoor,32,maxmin(hidup),1,8,5
+A3,outdoor,32,mean,0,8,3
+A3,outdoor,32,mean,1,8,2
+A3,outdoor,32,median,0,8,0
+A3,outdoor,32,median,1,8,4
+A3,outdoor,32,maxmin(hidup),0,8,3
+A3,outdoor,32,maxmin(hidup),1,8,1
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,0
+B1,outdoor,hidup(~6),mean,0,8,2
+B1,outdoor,hidup(~6),mean,1,8,3
+B1,outdoor,hidup(~6),sum,0,8,2
+B1,outdoor,hidup(~6),sum,1,8,1
+B1,outdoor,hidup(~6),median,0,8,2
+B1,outdoor,hidup(~6),median,1,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,1
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B1,outdoor,hidup(~6),mean,0,8,3
+B1,outdoor,hidup(~6),mean,1,8,0
+B1,outdoor,hidup(~6),sum,0,8,3
+B1,outdoor,hidup(~6),sum,1,8,1
+B1,outdoor,hidup(~6),median,0,8,1
+B1,outdoor,hidup(~6),median,1,8,0
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,3
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,2
+B1,outdoor,hidup(~6),mean,1,8,3
+B1,outdoor,hidup(~6),sum,0,8,2
+B1,outdoor,hidup(~6),sum,1,8,2
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,3
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,2
+B1,outdoor,hidup(~6),mean,1,8,3
+B1,outdoor,hidup(~6),sum,0,8,2
+B1,outdoor,hidup(~6),sum,1,8,2
+B1,outdoor,hidup(~6),median,0,8,2
+B1,outdoor,hidup(~6),median,1,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,1
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B1,outdoor,hidup(~6),mean,0,8,1
+B1,outdoor,hidup(~6),mean,1,8,1
+B1,outdoor,hidup(~6),sum,0,8,1
+B1,outdoor,hidup(~6),sum,1,8,2
+B1,outdoor,hidup(~6),median,0,8,2
+B1,outdoor,hidup(~6),median,1,8,4
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,4
+B1,outdoor,hidup(~6),mean,1,8,5
+B1,outdoor,hidup(~6),sum,0,8,3
+B1,outdoor,hidup(~6),sum,1,8,4
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,1
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,4
+B1,outdoor,hidup(~6),mean,1,8,0
+B1,outdoor,hidup(~6),sum,0,8,4
+B1,outdoor,hidup(~6),sum,1,8,2
+B1,outdoor,hidup(~6),median,0,8,4
+B1,outdoor,hidup(~6),median,1,8,2
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,5
+B1,outdoor,hidup(~6),mean,1,8,6
+B1,outdoor,hidup(~6),sum,0,8,4
+B1,outdoor,hidup(~6),sum,1,8,6
+B1,outdoor,hidup(~6),median,0,8,6
+B1,outdoor,hidup(~6),median,1,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B1,outdoor,hidup(~6),mean,0,8,7
+B1,outdoor,hidup(~6),mean,1,8,5
+B1,outdoor,hidup(~6),sum,0,8,6
+B1,outdoor,hidup(~6),sum,1,8,6
+B1,outdoor,hidup(~6),median,0,8,6
+B1,outdoor,hidup(~6),median,1,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,7
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B1,outdoor,hidup(~6),mean,0,8,6
+B1,outdoor,hidup(~6),mean,1,8,3
+B1,outdoor,hidup(~6),sum,0,8,5
+B1,outdoor,hidup(~6),sum,1,8,4
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,4
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,7
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,7
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B1,outdoor,hidup(~6),mean,0,8,4
+B1,outdoor,hidup(~6),mean,1,8,2
+B1,outdoor,hidup(~6),sum,0,8,3
+B1,outdoor,hidup(~6),sum,1,8,5
+B1,outdoor,hidup(~6),median,0,8,4
+B1,outdoor,hidup(~6),median,1,8,2
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,5
+B1,outdoor,hidup(~6),mean,1,8,2
+B1,outdoor,hidup(~6),sum,0,8,4
+B1,outdoor,hidup(~6),sum,1,8,4
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,7
+B1,outdoor,hidup(~6),mean,1,8,6
+B1,outdoor,hidup(~6),sum,0,8,4
+B1,outdoor,hidup(~6),sum,1,8,4
+B1,outdoor,hidup(~6),median,0,8,6
+B1,outdoor,hidup(~6),median,1,8,7
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,7
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,7
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,3
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B1,outdoor,hidup(~6),mean,0,8,6
+B1,outdoor,hidup(~6),mean,1,8,5
+B1,outdoor,hidup(~6),sum,0,8,5
+B1,outdoor,hidup(~6),sum,1,8,5
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,3
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B1,outdoor,hidup(~6),mean,0,8,5
+B1,outdoor,hidup(~6),mean,1,8,5
+B1,outdoor,hidup(~6),sum,0,8,4
+B1,outdoor,hidup(~6),sum,1,8,4
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,5
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B1,outdoor,hidup(~6),mean,0,8,5
+B1,outdoor,hidup(~6),mean,1,8,7
+B1,outdoor,hidup(~6),sum,0,8,5
+B1,outdoor,hidup(~6),sum,1,8,5
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B1,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B1,outdoor,hidup(~6),mean,0,8,3
+B1,outdoor,hidup(~6),mean,1,8,6
+B1,outdoor,hidup(~6),sum,0,8,3
+B1,outdoor,hidup(~6),sum,1,8,5
+B1,outdoor,hidup(~6),median,0,8,5
+B1,outdoor,hidup(~6),median,1,8,5
+B1,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B1,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B1,outdoor,16,mean,0,8,1
+B1,outdoor,16,mean,1,8,0
+B1,outdoor,16,median,0,8,0
+B1,outdoor,16,median,1,8,0
+B1,outdoor,16,maxmin(hidup),0,8,2
+B1,outdoor,16,maxmin(hidup),1,8,1
+B1,outdoor,16,mean,0,8,0
+B1,outdoor,16,mean,1,8,3
+B1,outdoor,16,median,0,8,0
+B1,outdoor,16,median,1,8,0
+B1,outdoor,16,maxmin(hidup),0,8,1
+B1,outdoor,16,maxmin(hidup),1,8,0
+B1,outdoor,16,mean,0,8,4
+B1,outdoor,16,mean,1,8,3
+B1,outdoor,16,median,0,8,5
+B1,outdoor,16,median,1,8,3
+B1,outdoor,16,maxmin(hidup),0,8,7
+B1,outdoor,16,maxmin(hidup),1,8,7
+B1,outdoor,16,mean,0,8,6
+B1,outdoor,16,mean,1,8,5
+B1,outdoor,16,median,0,8,6
+B1,outdoor,16,median,1,8,5
+B1,outdoor,16,maxmin(hidup),0,8,5
+B1,outdoor,16,maxmin(hidup),1,8,6
+B1,outdoor,16,mean,0,8,3
+B1,outdoor,16,mean,1,8,2
+B1,outdoor,16,median,0,8,4
+B1,outdoor,16,median,1,8,1
+B1,outdoor,16,maxmin(hidup),0,8,6
+B1,outdoor,16,maxmin(hidup),1,8,4
+B1,outdoor,32,mean,0,8,0
+B1,outdoor,32,mean,1,8,0
+B1,outdoor,32,median,0,8,0
+B1,outdoor,32,median,1,8,0
+B1,outdoor,32,maxmin(hidup),0,8,2
+B1,outdoor,32,maxmin(hidup),1,8,1
+B1,outdoor,32,mean,0,8,4
+B1,outdoor,32,mean,1,8,4
+B1,outdoor,32,median,0,8,3
+B1,outdoor,32,median,1,8,5
+B1,outdoor,32,maxmin(hidup),0,8,5
+B1,outdoor,32,maxmin(hidup),1,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,3
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B2,outdoor,hidup(~6),mean,0,8,1
+B2,outdoor,hidup(~6),mean,1,8,3
+B2,outdoor,hidup(~6),sum,0,8,0
+B2,outdoor,hidup(~6),sum,1,8,0
+B2,outdoor,hidup(~6),median,0,8,0
+B2,outdoor,hidup(~6),median,1,8,2
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,0
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,0
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B2,outdoor,hidup(~6),mean,0,8,1
+B2,outdoor,hidup(~6),mean,1,8,0
+B2,outdoor,hidup(~6),sum,0,8,1
+B2,outdoor,hidup(~6),sum,1,8,0
+B2,outdoor,hidup(~6),median,0,8,2
+B2,outdoor,hidup(~6),median,1,8,0
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,0
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B2,outdoor,hidup(~6),mean,0,8,3
+B2,outdoor,hidup(~6),mean,1,8,0
+B2,outdoor,hidup(~6),sum,0,8,3
+B2,outdoor,hidup(~6),sum,1,8,3
+B2,outdoor,hidup(~6),median,0,8,3
+B2,outdoor,hidup(~6),median,1,8,0
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B2,outdoor,hidup(~6),mean,0,8,2
+B2,outdoor,hidup(~6),mean,1,8,2
+B2,outdoor,hidup(~6),sum,0,8,2
+B2,outdoor,hidup(~6),sum,1,8,2
+B2,outdoor,hidup(~6),median,0,8,3
+B2,outdoor,hidup(~6),median,1,8,2
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,2
+B2,outdoor,hidup(~6),mean,0,8,2
+B2,outdoor,hidup(~6),mean,1,8,5
+B2,outdoor,hidup(~6),sum,0,8,2
+B2,outdoor,hidup(~6),sum,1,8,3
+B2,outdoor,hidup(~6),median,0,8,3
+B2,outdoor,hidup(~6),median,1,8,2
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,1
+B2,outdoor,hidup(~6),mean,0,8,2
+B2,outdoor,hidup(~6),mean,1,8,1
+B2,outdoor,hidup(~6),sum,0,8,3
+B2,outdoor,hidup(~6),sum,1,8,1
+B2,outdoor,hidup(~6),median,0,8,2
+B2,outdoor,hidup(~6),median,1,8,1
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,7
+B2,outdoor,hidup(~6),mean,0,8,6
+B2,outdoor,hidup(~6),mean,1,8,5
+B2,outdoor,hidup(~6),sum,0,8,4
+B2,outdoor,hidup(~6),sum,1,8,2
+B2,outdoor,hidup(~6),median,0,8,4
+B2,outdoor,hidup(~6),median,1,8,3
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,3
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B2,outdoor,hidup(~6),mean,0,8,7
+B2,outdoor,hidup(~6),mean,1,8,7
+B2,outdoor,hidup(~6),sum,0,8,6
+B2,outdoor,hidup(~6),sum,1,8,4
+B2,outdoor,hidup(~6),median,0,8,6
+B2,outdoor,hidup(~6),median,1,8,6
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B2,outdoor,hidup(~6),mean,0,8,5
+B2,outdoor,hidup(~6),mean,1,8,4
+B2,outdoor,hidup(~6),sum,0,8,5
+B2,outdoor,hidup(~6),sum,1,8,6
+B2,outdoor,hidup(~6),median,0,8,6
+B2,outdoor,hidup(~6),median,1,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B2,outdoor,hidup(~6),mean,0,8,6
+B2,outdoor,hidup(~6),mean,1,8,6
+B2,outdoor,hidup(~6),sum,0,8,5
+B2,outdoor,hidup(~6),sum,1,8,4
+B2,outdoor,hidup(~6),median,0,8,4
+B2,outdoor,hidup(~6),median,1,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,2
+B2,outdoor,hidup(~6),mean,0,8,3
+B2,outdoor,hidup(~6),mean,1,8,1
+B2,outdoor,hidup(~6),sum,0,8,2
+B2,outdoor,hidup(~6),sum,1,8,4
+B2,outdoor,hidup(~6),median,0,8,5
+B2,outdoor,hidup(~6),median,1,8,3
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B2,outdoor,hidup(~6),mean,0,8,5
+B2,outdoor,hidup(~6),mean,1,8,7
+B2,outdoor,hidup(~6),sum,0,8,4
+B2,outdoor,hidup(~6),sum,1,8,5
+B2,outdoor,hidup(~6),median,0,8,6
+B2,outdoor,hidup(~6),median,1,8,7
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,7
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B2,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B2,outdoor,hidup(~6),maxmin(hidup),1,8,7
+B2,outdoor,hidup(~6),mean,0,8,6
+B2,outdoor,hidup(~6),mean,1,8,6
+B2,outdoor,hidup(~6),sum,0,8,6
+B2,outdoor,hidup(~6),sum,1,8,5
+B2,outdoor,hidup(~6),median,0,8,6
+B2,outdoor,hidup(~6),median,1,8,7
+B2,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B2,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B2,outdoor,16,mean,0,8,0
+B2,outdoor,16,mean,1,8,2
+B2,outdoor,16,median,0,8,0
+B2,outdoor,16,median,1,8,2
+B2,outdoor,16,maxmin(hidup),0,8,2
+B2,outdoor,16,maxmin(hidup),1,8,0
+B2,outdoor,16,mean,0,8,0
+B2,outdoor,16,mean,1,8,3
+B2,outdoor,16,median,0,8,1
+B2,outdoor,16,median,1,8,3
+B2,outdoor,16,maxmin(hidup),0,8,1
+B2,outdoor,16,maxmin(hidup),1,8,0
+B2,outdoor,16,mean,0,8,2
+B2,outdoor,16,mean,1,8,7
+B2,outdoor,16,median,0,8,1
+B2,outdoor,16,median,1,8,5
+B2,outdoor,16,maxmin(hidup),0,8,3
+B2,outdoor,16,maxmin(hidup),1,8,4
+B2,outdoor,16,mean,0,8,1
+B2,outdoor,16,mean,1,8,2
+B2,outdoor,16,median,0,8,1
+B2,outdoor,16,median,1,8,1
+B2,outdoor,16,maxmin(hidup),0,8,7
+B2,outdoor,16,maxmin(hidup),1,8,2
+B2,outdoor,32,mean,0,8,1
+B2,outdoor,32,mean,1,8,0
+B2,outdoor,32,median,0,8,0
+B2,outdoor,32,median,1,8,4
+B2,outdoor,32,maxmin(hidup),0,8,1
+B2,outdoor,32,maxmin(hidup),1,8,2
+B2,outdoor,32,mean,0,8,2
+B2,outdoor,32,mean,1,8,4
+B2,outdoor,32,median,0,8,3
+B2,outdoor,32,median,1,8,4
+B2,outdoor,32,maxmin(hidup),0,8,5
+B2,outdoor,32,maxmin(hidup),1,8,5
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,1
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,2
+B3,outdoor,hidup(~6),mean,0,8,0
+B3,outdoor,hidup(~6),mean,1,8,0
+B3,outdoor,hidup(~6),sum,0,8,0
+B3,outdoor,hidup(~6),sum,1,8,0
+B3,outdoor,hidup(~6),median,0,8,0
+B3,outdoor,hidup(~6),median,1,8,2
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,0
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,0
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,7
+B3,outdoor,hidup(~6),mean,0,8,4
+B3,outdoor,hidup(~6),mean,1,8,5
+B3,outdoor,hidup(~6),sum,0,8,3
+B3,outdoor,hidup(~6),sum,1,8,2
+B3,outdoor,hidup(~6),median,0,8,1
+B3,outdoor,hidup(~6),median,1,8,4
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,3
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B3,outdoor,hidup(~6),mean,0,8,2
+B3,outdoor,hidup(~6),mean,1,8,3
+B3,outdoor,hidup(~6),sum,0,8,0
+B3,outdoor,hidup(~6),sum,1,8,3
+B3,outdoor,hidup(~6),median,0,8,1
+B3,outdoor,hidup(~6),median,1,8,3
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,2
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,2
+B3,outdoor,hidup(~6),mean,0,8,4
+B3,outdoor,hidup(~6),mean,1,8,5
+B3,outdoor,hidup(~6),sum,0,8,3
+B3,outdoor,hidup(~6),sum,1,8,2
+B3,outdoor,hidup(~6),median,0,8,3
+B3,outdoor,hidup(~6),median,1,8,4
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,7
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B3,outdoor,hidup(~6),mean,0,8,3
+B3,outdoor,hidup(~6),mean,1,8,0
+B3,outdoor,hidup(~6),sum,0,8,2
+B3,outdoor,hidup(~6),sum,1,8,2
+B3,outdoor,hidup(~6),median,0,8,4
+B3,outdoor,hidup(~6),median,1,8,0
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,3
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,7
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B3,outdoor,hidup(~6),mean,0,8,4
+B3,outdoor,hidup(~6),mean,1,8,1
+B3,outdoor,hidup(~6),sum,0,8,3
+B3,outdoor,hidup(~6),sum,1,8,3
+B3,outdoor,hidup(~6),median,0,8,3
+B3,outdoor,hidup(~6),median,1,8,1
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,2
+B3,outdoor,hidup(~6),mean,0,8,5
+B3,outdoor,hidup(~6),mean,1,8,5
+B3,outdoor,hidup(~6),sum,0,8,4
+B3,outdoor,hidup(~6),sum,1,8,4
+B3,outdoor,hidup(~6),median,0,8,6
+B3,outdoor,hidup(~6),median,1,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,3
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,7
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,7
+B3,outdoor,hidup(~6),mean,0,8,6
+B3,outdoor,hidup(~6),mean,1,8,4
+B3,outdoor,hidup(~6),sum,0,8,6
+B3,outdoor,hidup(~6),sum,1,8,5
+B3,outdoor,hidup(~6),median,0,8,7
+B3,outdoor,hidup(~6),median,1,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,7
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B3,outdoor,hidup(~6),mean,0,8,6
+B3,outdoor,hidup(~6),mean,1,8,6
+B3,outdoor,hidup(~6),sum,0,8,4
+B3,outdoor,hidup(~6),sum,1,8,4
+B3,outdoor,hidup(~6),median,0,8,5
+B3,outdoor,hidup(~6),median,1,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,3
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,2
+B3,outdoor,hidup(~6),mean,0,8,5
+B3,outdoor,hidup(~6),mean,1,8,6
+B3,outdoor,hidup(~6),sum,0,8,4
+B3,outdoor,hidup(~6),sum,1,8,5
+B3,outdoor,hidup(~6),median,0,8,4
+B3,outdoor,hidup(~6),median,1,8,6
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B3,outdoor,hidup(~6),mean,0,8,4
+B3,outdoor,hidup(~6),mean,1,8,6
+B3,outdoor,hidup(~6),sum,0,8,4
+B3,outdoor,hidup(~6),sum,1,8,6
+B3,outdoor,hidup(~6),median,0,8,6
+B3,outdoor,hidup(~6),median,1,8,7
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,0
+B3,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B3,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B3,outdoor,hidup(~6),mean,0,8,5
+B3,outdoor,hidup(~6),mean,1,8,4
+B3,outdoor,hidup(~6),sum,0,8,4
+B3,outdoor,hidup(~6),sum,1,8,3
+B3,outdoor,hidup(~6),median,0,8,5
+B3,outdoor,hidup(~6),median,1,8,5
+B3,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B3,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B3,outdoor,16,mean,0,8,0
+B3,outdoor,16,mean,1,8,1
+B3,outdoor,16,median,0,8,2
+B3,outdoor,16,median,1,8,1
+B3,outdoor,16,maxmin(hidup),0,8,3
+B3,outdoor,16,maxmin(hidup),1,8,4
+B3,outdoor,16,mean,0,8,2
+B3,outdoor,16,mean,1,8,5
+B3,outdoor,16,median,0,8,1
+B3,outdoor,16,median,1,8,3
+B3,outdoor,16,maxmin(hidup),0,8,1
+B3,outdoor,16,maxmin(hidup),1,8,6
+B3,outdoor,16,mean,0,8,5
+B3,outdoor,16,mean,1,8,6
+B3,outdoor,16,median,0,8,6
+B3,outdoor,16,median,1,8,2
+B3,outdoor,16,maxmin(hidup),0,8,2
+B3,outdoor,16,maxmin(hidup),1,8,4
+B3,outdoor,16,mean,0,8,2
+B3,outdoor,16,mean,1,8,2
+B3,outdoor,16,median,0,8,4
+B3,outdoor,16,median,1,8,2
+B3,outdoor,16,maxmin(hidup),0,8,4
+B3,outdoor,16,maxmin(hidup),1,8,5
+B3,outdoor,32,mean,0,8,0
+B3,outdoor,32,mean,1,8,4
+B3,outdoor,32,median,0,8,2
+B3,outdoor,32,median,1,8,2
+B3,outdoor,32,maxmin(hidup),0,8,2
+B3,outdoor,32,maxmin(hidup),1,8,1
+B3,outdoor,32,mean,0,8,4
+B3,outdoor,32,mean,1,8,2
+B3,outdoor,32,median,0,8,2
+B3,outdoor,32,median,1,8,0
+B3,outdoor,32,maxmin(hidup),0,8,4
+B3,outdoor,32,maxmin(hidup),1,8,3
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,3
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B4,outdoor,hidup(~6),mean,0,8,1
+B4,outdoor,hidup(~6),mean,1,8,3
+B4,outdoor,hidup(~6),sum,0,8,1
+B4,outdoor,hidup(~6),sum,1,8,1
+B4,outdoor,hidup(~6),median,0,8,3
+B4,outdoor,hidup(~6),median,1,8,3
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,3
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B4,outdoor,hidup(~6),mean,0,8,5
+B4,outdoor,hidup(~6),mean,1,8,4
+B4,outdoor,hidup(~6),sum,0,8,3
+B4,outdoor,hidup(~6),sum,1,8,4
+B4,outdoor,hidup(~6),median,0,8,5
+B4,outdoor,hidup(~6),median,1,8,2
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,1
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B4,outdoor,hidup(~6),mean,0,8,5
+B4,outdoor,hidup(~6),mean,1,8,6
+B4,outdoor,hidup(~6),sum,0,8,5
+B4,outdoor,hidup(~6),sum,1,8,4
+B4,outdoor,hidup(~6),median,0,8,4
+B4,outdoor,hidup(~6),median,1,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B4,outdoor,hidup(~6),mean,0,8,6
+B4,outdoor,hidup(~6),mean,1,8,2
+B4,outdoor,hidup(~6),sum,0,8,6
+B4,outdoor,hidup(~6),sum,1,8,5
+B4,outdoor,hidup(~6),median,0,8,6
+B4,outdoor,hidup(~6),median,1,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B4,outdoor,hidup(~6),mean,0,8,6
+B4,outdoor,hidup(~6),mean,1,8,2
+B4,outdoor,hidup(~6),sum,0,8,4
+B4,outdoor,hidup(~6),sum,1,8,3
+B4,outdoor,hidup(~6),median,0,8,7
+B4,outdoor,hidup(~6),median,1,8,7
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B4,outdoor,hidup(~6),mean,0,8,6
+B4,outdoor,hidup(~6),mean,1,8,7
+B4,outdoor,hidup(~6),sum,0,8,5
+B4,outdoor,hidup(~6),sum,1,8,6
+B4,outdoor,hidup(~6),median,0,8,7
+B4,outdoor,hidup(~6),median,1,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B4,outdoor,hidup(~6),mean,0,8,4
+B4,outdoor,hidup(~6),mean,1,8,7
+B4,outdoor,hidup(~6),sum,0,8,4
+B4,outdoor,hidup(~6),sum,1,8,5
+B4,outdoor,hidup(~6),median,0,8,5
+B4,outdoor,hidup(~6),median,1,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,4
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,3
+B4,outdoor,hidup(~6),mean,0,8,4
+B4,outdoor,hidup(~6),mean,1,8,4
+B4,outdoor,hidup(~6),sum,0,8,5
+B4,outdoor,hidup(~6),sum,1,8,4
+B4,outdoor,hidup(~6),median,0,8,5
+B4,outdoor,hidup(~6),median,1,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,7
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B4,outdoor,hidup(~6),mean,0,8,4
+B4,outdoor,hidup(~6),mean,1,8,7
+B4,outdoor,hidup(~6),sum,0,8,4
+B4,outdoor,hidup(~6),sum,1,8,4
+B4,outdoor,hidup(~6),median,0,8,5
+B4,outdoor,hidup(~6),median,1,8,7
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,4
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B4,outdoor,hidup(~6),mean,0,8,6
+B4,outdoor,hidup(~6),mean,1,8,2
+B4,outdoor,hidup(~6),sum,0,8,4
+B4,outdoor,hidup(~6),sum,1,8,5
+B4,outdoor,hidup(~6),median,0,8,6
+B4,outdoor,hidup(~6),median,1,8,2
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,6
+B4,outdoor,hidup(~6),mean,0,8,6
+B4,outdoor,hidup(~6),mean,1,8,7
+B4,outdoor,hidup(~6),sum,0,8,5
+B4,outdoor,hidup(~6),sum,1,8,5
+B4,outdoor,hidup(~6),median,0,8,5
+B4,outdoor,hidup(~6),median,1,8,7
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,1
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,6
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B4,outdoor,hidup(~6),mean,0,8,4
+B4,outdoor,hidup(~6),mean,1,8,2
+B4,outdoor,hidup(~6),sum,0,8,3
+B4,outdoor,hidup(~6),sum,1,8,1
+B4,outdoor,hidup(~6),median,0,8,3
+B4,outdoor,hidup(~6),median,1,8,2
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,5
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,7
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B4,outdoor,hidup(~6),mean,0,8,5
+B4,outdoor,hidup(~6),mean,1,8,5
+B4,outdoor,hidup(~6),sum,0,8,3
+B4,outdoor,hidup(~6),sum,1,8,6
+B4,outdoor,hidup(~6),median,0,8,4
+B4,outdoor,hidup(~6),median,1,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,6
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,3
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,4
+B4,outdoor,hidup(~6),mean,0,8,5
+B4,outdoor,hidup(~6),mean,1,8,3
+B4,outdoor,hidup(~6),sum,0,8,4
+B4,outdoor,hidup(~6),sum,1,8,5
+B4,outdoor,hidup(~6),median,0,8,7
+B4,outdoor,hidup(~6),median,1,8,3
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,5
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,3
+B4,outdoor,hidup(~6),maxmin(hidup),0,8,5
+B4,outdoor,hidup(~6),maxmin(hidup),1,8,5
+B4,outdoor,hidup(~6),mean,0,8,5
+B4,outdoor,hidup(~6),mean,1,8,7
+B4,outdoor,hidup(~6),sum,0,8,5
+B4,outdoor,hidup(~6),sum,1,8,4
+B4,outdoor,hidup(~6),median,0,8,7
+B4,outdoor,hidup(~6),median,1,8,7
+B4,outdoor,hidup(~6),tv(hidup RO2),0,8,4
+B4,outdoor,hidup(~6),tv(hidup RO2),1,8,2
+B4,outdoor,16,mean,0,8,2
+B4,outdoor,16,mean,1,8,0
+B4,outdoor,16,median,0,8,2
+B4,outdoor,16,median,1,8,5
+B4,outdoor,16,maxmin(hidup),0,8,4
+B4,outdoor,16,maxmin(hidup),1,8,2
+B4,outdoor,16,mean,0,8,7
+B4,outdoor,16,mean,1,8,5
+B4,outdoor,16,median,0,8,5
+B4,outdoor,16,median,1,8,1
+B4,outdoor,16,maxmin(hidup),0,8,4
+B4,outdoor,16,maxmin(hidup),1,8,6
+B4,outdoor,16,mean,0,8,1
+B4,outdoor,16,mean,1,8,6
+B4,outdoor,16,median,0,8,3
+B4,outdoor,16,median,1,8,2
+B4,outdoor,16,maxmin(hidup),0,8,2
+B4,outdoor,16,maxmin(hidup),1,8,4
+B4,outdoor,16,mean,0,8,4
+B4,outdoor,16,mean,1,8,6
+B4,outdoor,16,median,0,8,7
+B4,outdoor,16,median,1,8,5
+B4,outdoor,16,maxmin(hidup),0,8,6
+B4,outdoor,16,maxmin(hidup),1,8,5
+B4,outdoor,16,mean,0,8,4
+B4,outdoor,16,mean,1,8,3
+B4,outdoor,16,median,0,8,5
+B4,outdoor,16,median,1,8,5
+B4,outdoor,16,maxmin(hidup),0,8,7
+B4,outdoor,16,maxmin(hidup),1,8,4
+B4,outdoor,32,mean,0,8,3
+B4,outdoor,32,mean,1,8,2
+B4,outdoor,32,median,0,8,5
+B4,outdoor,32,median,1,8,1
+B4,outdoor,32,maxmin(hidup),0,8,4
+B4,outdoor,32,maxmin(hidup),1,8,6
+B4,outdoor,32,mean,0,8,2
+B4,outdoor,32,mean,1,8,4
+B4,outdoor,32,median,0,8,3
+B4,outdoor,32,median,1,8,4
+B4,outdoor,32,maxmin(hidup),0,8,3
+B4,outdoor,32,maxmin(hidup),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,3
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,1
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,1
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,1
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,1
+C,indoor,hidup(~6),median,0,8,3
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,3
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,7
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,1
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,2
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,1
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,3
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,2
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,1
+C,indoor,hidup(~6),maxmin(hidup),0,8,3
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,1
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,7
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,3
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,2
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,7
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,6
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,3
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,2
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,3
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,3
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,3
+C,indoor,hidup(~6),tv(hidup RO2),1,8,1
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,1
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,2
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,2
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,0
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,1
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,2
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,3
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,0
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,3
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,3
+C,indoor,hidup(~6),maxmin(hidup),1,8,1
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,3
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,3
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,6
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,2
+C,indoor,hidup(~6),median,1,8,1
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,2
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,2
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,2
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,3
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,0
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,7
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,3
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,3
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,7
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,2
+C,indoor,hidup(~6),tv(hidup RO2),1,8,3
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,1
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,7
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,2
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,2
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,3
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,5
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,2
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,2
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,7
+C,indoor,hidup(~6),tv(hidup RO2),1,8,1
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,1
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,6
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,7
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,5
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,4
+C,indoor,hidup(~6),median,0,8,3
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,7
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,3
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,5
+C,indoor,hidup(~6),sum,1,8,2
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,4
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,4
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,6
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,2
+C,indoor,hidup(~6),maxmin(hidup),0,8,6
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,5
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,6
+C,indoor,hidup(~6),median,0,8,4
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,4
+C,indoor,hidup(~6),tv(hidup RO2),1,8,4
+C,indoor,hidup(~6),maxmin(hidup),0,8,3
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,3
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,2
+C,indoor,hidup(~6),sum,1,8,3
+C,indoor,hidup(~6),median,0,8,6
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,5
+C,indoor,hidup(~6),tv(hidup RO2),1,8,0
+C,indoor,hidup(~6),maxmin(hidup),0,8,5
+C,indoor,hidup(~6),maxmin(hidup),1,8,0
+C,indoor,hidup(~6),mean,0,8,7
+C,indoor,hidup(~6),mean,1,8,0
+C,indoor,hidup(~6),sum,0,8,4
+C,indoor,hidup(~6),sum,1,8,5
+C,indoor,hidup(~6),median,0,8,5
+C,indoor,hidup(~6),median,1,8,0
+C,indoor,hidup(~6),tv(hidup RO2),0,8,6
+C,indoor,hidup(~6),tv(hidup RO2),1,8,6
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,3
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,4
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,3
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,4
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,7
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,4
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,6
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,6
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,4
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,3
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,6
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,6
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,2
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,1
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,3
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,3
+C,indoor,16,maxmin(hidup),1,8,5
+C,indoor,16,mean,0,8,6
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,6
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,7
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,6
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,6
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,7
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,4
+C,indoor,16,maxmin(hidup),0,8,2
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,2
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,6
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,6
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,2
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,3
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,3
+C,indoor,16,maxmin(hidup),1,8,5
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,2
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,6
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,4
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,6
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,7
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,5
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,4
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,16,mean,0,8,7
+C,indoor,16,mean,1,8,0
+C,indoor,16,median,0,8,5
+C,indoor,16,median,1,8,0
+C,indoor,16,maxmin(hidup),0,8,5
+C,indoor,16,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,3
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,4
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,5
+C,indoor,32,maxmin(hidup),1,8,5
+C,indoor,32,mean,0,8,5
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,4
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,7
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,7
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,3
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,7
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,2
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,3
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,5
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,6
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,4
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,6
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,2
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,2
+C,indoor,32,median,1,8,3
+C,indoor,32,maxmin(hidup),0,8,4
+C,indoor,32,maxmin(hidup),1,8,5
+C,indoor,32,mean,0,8,5
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,6
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,5
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,3
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,5
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,6
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,5
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,3
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,6
+C,indoor,32,maxmin(hidup),1,8,1
+C,indoor,32,mean,0,8,4
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,5
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,5
+C,indoor,32,maxmin(hidup),1,8,5
+C,indoor,32,mean,0,8,5
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,5
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,4
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,6
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,7
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,5
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,4
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,6
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,6
+C,indoor,32,maxmin(hidup),1,8,3
+C,indoor,32,mean,0,8,7
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,6
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,5
+C,indoor,32,maxmin(hidup),1,8,0
+C,indoor,32,mean,0,8,6
+C,indoor,32,mean,1,8,0
+C,indoor,32,median,0,8,6
+C,indoor,32,median,1,8,0
+C,indoor,32,maxmin(hidup),0,8,5
+C,indoor,32,maxmin(hidup),1,8,0
+D,indoor,hidup(~6),maxmin(hidup),0,8,1
+D,indoor,hidup(~6),maxmin(hidup),1,8,3
+D,indoor,hidup(~6),mean,0,8,1
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,0
+D,indoor,hidup(~6),sum,1,8,0
+D,indoor,hidup(~6),median,0,8,2
+D,indoor,hidup(~6),median,1,8,1
+D,indoor,hidup(~6),tv(hidup RO2),0,8,2
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,0
+D,indoor,hidup(~6),mean,0,8,3
+D,indoor,hidup(~6),mean,1,8,1
+D,indoor,hidup(~6),sum,0,8,2
+D,indoor,hidup(~6),sum,1,8,1
+D,indoor,hidup(~6),median,0,8,3
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,2
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,2
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,2
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,3
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,3
+D,indoor,hidup(~6),maxmin(hidup),1,8,0
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,1
+D,indoor,hidup(~6),median,0,8,0
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,2
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,2
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,2
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,0
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,3
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,3
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,2
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,2
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,0
+D,indoor,hidup(~6),sum,0,8,2
+D,indoor,hidup(~6),sum,1,8,1
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,2
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,0
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,0
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,3
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,2
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,2
+D,indoor,hidup(~6),mean,0,8,2
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,1
+D,indoor,hidup(~6),sum,1,8,1
+D,indoor,hidup(~6),median,0,8,2
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,3
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,2
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,2
+D,indoor,hidup(~6),median,1,8,2
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,3
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,1
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,1
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,2
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,1
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,1
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,3
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,3
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,2
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,2
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,3
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,0
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,1
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,7
+D,indoor,hidup(~6),sum,1,8,7
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,2
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,2
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,3
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,3
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,3
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,1
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,1
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,7
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,3
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,2
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,1
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,1
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,2
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,1
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,3
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,3
+D,indoor,hidup(~6),tv(hidup RO2),1,8,3
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,7
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,7
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,3
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,5
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,2
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,3
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,5
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,0
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,4
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,4
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,0
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,1
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,4
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,4
+D,indoor,hidup(~6),median,0,8,4
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,7
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,5
+D,indoor,hidup(~6),sum,0,8,3
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,6
+D,indoor,hidup(~6),tv(hidup RO2),1,8,6
+D,indoor,hidup(~6),maxmin(hidup),0,8,6
+D,indoor,hidup(~6),maxmin(hidup),1,8,6
+D,indoor,hidup(~6),mean,0,8,7
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,6
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,7
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,4
+D,indoor,hidup(~6),mean,0,8,5
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,4
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,5
+D,indoor,hidup(~6),tv(hidup RO2),0,8,3
+D,indoor,hidup(~6),tv(hidup RO2),1,8,4
+D,indoor,hidup(~6),maxmin(hidup),0,8,4
+D,indoor,hidup(~6),maxmin(hidup),1,8,0
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,7
+D,indoor,hidup(~6),sum,0,8,5
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,5
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,4
+D,indoor,hidup(~6),tv(hidup RO2),1,8,2
+D,indoor,hidup(~6),maxmin(hidup),0,8,5
+D,indoor,hidup(~6),maxmin(hidup),1,8,0
+D,indoor,hidup(~6),mean,0,8,6
+D,indoor,hidup(~6),mean,1,8,6
+D,indoor,hidup(~6),sum,0,8,6
+D,indoor,hidup(~6),sum,1,8,5
+D,indoor,hidup(~6),median,0,8,6
+D,indoor,hidup(~6),median,1,8,6
+D,indoor,hidup(~6),tv(hidup RO2),0,8,5
+D,indoor,hidup(~6),tv(hidup RO2),1,8,7
+D,indoor,16,mean,0,8,2
+D,indoor,16,mean,1,8,2
+D,indoor,16,median,0,8,1
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,3
+D,indoor,16,maxmin(hidup),1,8,0
+D,indoor,16,mean,0,8,3
+D,indoor,16,mean,1,8,1
+D,indoor,16,median,0,8,2
+D,indoor,16,median,1,8,5
+D,indoor,16,maxmin(hidup),0,8,3
+D,indoor,16,maxmin(hidup),1,8,4
+D,indoor,16,mean,0,8,1
+D,indoor,16,mean,1,8,4
+D,indoor,16,median,0,8,3
+D,indoor,16,median,1,8,6
+D,indoor,16,maxmin(hidup),0,8,3
+D,indoor,16,maxmin(hidup),1,8,4
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,5
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,5
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,3
+D,indoor,16,mean,1,8,6
+D,indoor,16,median,0,8,3
+D,indoor,16,median,1,8,4
+D,indoor,16,maxmin(hidup),0,8,4
+D,indoor,16,maxmin(hidup),1,8,7
+D,indoor,16,mean,0,8,4
+D,indoor,16,mean,1,8,5
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,7
+D,indoor,16,maxmin(hidup),0,8,4
+D,indoor,16,maxmin(hidup),1,8,4
+D,indoor,16,mean,0,8,6
+D,indoor,16,mean,1,8,5
+D,indoor,16,median,0,8,6
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,7
+D,indoor,16,maxmin(hidup),1,8,5
+D,indoor,16,mean,0,8,4
+D,indoor,16,mean,1,8,3
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,5
+D,indoor,16,mean,0,8,4
+D,indoor,16,mean,1,8,4
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,6
+D,indoor,16,maxmin(hidup),0,8,7
+D,indoor,16,maxmin(hidup),1,8,4
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,3
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,7
+D,indoor,16,maxmin(hidup),0,8,3
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,4
+D,indoor,16,mean,1,8,0
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,6
+D,indoor,16,mean,1,8,5
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,5
+D,indoor,16,maxmin(hidup),0,8,4
+D,indoor,16,maxmin(hidup),1,8,7
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,4
+D,indoor,16,median,0,8,3
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,4
+D,indoor,16,maxmin(hidup),1,8,5
+D,indoor,16,mean,0,8,6
+D,indoor,16,mean,1,8,4
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,5
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,4
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,1
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,4
+D,indoor,16,maxmin(hidup),1,8,5
+D,indoor,16,mean,0,8,4
+D,indoor,16,mean,1,8,5
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,6
+D,indoor,16,mean,1,8,5
+D,indoor,16,median,0,8,7
+D,indoor,16,median,1,8,5
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,4
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,5
+D,indoor,16,maxmin(hidup),0,8,6
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,3
+D,indoor,16,mean,1,8,3
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,4
+D,indoor,16,maxmin(hidup),1,8,5
+D,indoor,16,mean,0,8,4
+D,indoor,16,mean,1,8,4
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,2
+D,indoor,16,maxmin(hidup),0,8,6
+D,indoor,16,maxmin(hidup),1,8,4
+D,indoor,16,mean,0,8,7
+D,indoor,16,mean,1,8,3
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,5
+D,indoor,16,maxmin(hidup),0,8,6
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,6
+D,indoor,16,median,0,8,6
+D,indoor,16,median,1,8,6
+D,indoor,16,maxmin(hidup),0,8,6
+D,indoor,16,maxmin(hidup),1,8,4
+D,indoor,16,mean,0,8,6
+D,indoor,16,mean,1,8,7
+D,indoor,16,median,0,8,7
+D,indoor,16,median,1,8,6
+D,indoor,16,maxmin(hidup),0,8,4
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,6
+D,indoor,16,mean,1,8,7
+D,indoor,16,median,0,8,6
+D,indoor,16,median,1,8,6
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,5
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,7
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,7
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,7
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,7
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,7
+D,indoor,16,maxmin(hidup),0,8,6
+D,indoor,16,maxmin(hidup),1,8,5
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,6
+D,indoor,16,median,0,8,5
+D,indoor,16,median,1,8,6
+D,indoor,16,maxmin(hidup),0,8,6
+D,indoor,16,maxmin(hidup),1,8,7
+D,indoor,16,mean,0,8,3
+D,indoor,16,mean,1,8,3
+D,indoor,16,median,0,8,4
+D,indoor,16,median,1,8,3
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,16,mean,0,8,5
+D,indoor,16,mean,1,8,6
+D,indoor,16,median,0,8,7
+D,indoor,16,median,1,8,4
+D,indoor,16,maxmin(hidup),0,8,5
+D,indoor,16,maxmin(hidup),1,8,6
+D,indoor,32,mean,0,8,0
+D,indoor,32,mean,1,8,4
+D,indoor,32,median,0,8,1
+D,indoor,32,median,1,8,4
+D,indoor,32,maxmin(hidup),0,8,2
+D,indoor,32,maxmin(hidup),1,8,2
+D,indoor,32,mean,0,8,1
+D,indoor,32,mean,1,8,0
+D,indoor,32,median,0,8,4
+D,indoor,32,median,1,8,4
+D,indoor,32,maxmin(hidup),0,8,6
+D,indoor,32,maxmin(hidup),1,8,7
+D,indoor,32,mean,0,8,5
+D,indoor,32,mean,1,8,5
+D,indoor,32,median,0,8,4
+D,indoor,32,median,1,8,6
+D,indoor,32,maxmin(hidup),0,8,5
+D,indoor,32,maxmin(hidup),1,8,5
+D,indoor,32,mean,0,8,2
+D,indoor,32,mean,1,8,2
+D,indoor,32,median,0,8,2
+D,indoor,32,median,1,8,2
+D,indoor,32,maxmin(hidup),0,8,4
+D,indoor,32,maxmin(hidup),1,8,5
+D,indoor,32,mean,0,8,5
+D,indoor,32,mean,1,8,5
+D,indoor,32,median,0,8,4
+D,indoor,32,median,1,8,5
+D,indoor,32,maxmin(hidup),0,8,5
+D,indoor,32,maxmin(hidup),1,8,5
+D,indoor,32,mean,0,8,6
+D,indoor,32,mean,1,8,7
+D,indoor,32,median,0,8,6
+D,indoor,32,median,1,8,6
+D,indoor,32,maxmin(hidup),0,8,4
+D,indoor,32,maxmin(hidup),1,8,4
+D,indoor,32,mean,0,8,6
+D,indoor,32,mean,1,8,2
+D,indoor,32,median,0,8,4
+D,indoor,32,median,1,8,4
+D,indoor,32,maxmin(hidup),0,8,6
+D,indoor,32,maxmin(hidup),1,8,6
+D,indoor,32,mean,0,8,4
+D,indoor,32,mean,1,8,7
+D,indoor,32,median,0,8,5
+D,indoor,32,median,1,8,7
+D,indoor,32,maxmin(hidup),0,8,4
+D,indoor,32,maxmin(hidup),1,8,5
+D,indoor,32,mean,0,8,5
+D,indoor,32,mean,1,8,4
+D,indoor,32,median,0,8,5
+D,indoor,32,median,1,8,4
+D,indoor,32,maxmin(hidup),0,8,6
+D,indoor,32,maxmin(hidup),1,8,6
+D,indoor,32,mean,0,8,4
+D,indoor,32,mean,1,8,1
+D,indoor,32,median,0,8,4
+D,indoor,32,median,1,8,2
+D,indoor,32,maxmin(hidup),0,8,5
+D,indoor,32,maxmin(hidup),1,8,4
+D,indoor,32,mean,0,8,6
+D,indoor,32,mean,1,8,4
+D,indoor,32,median,0,8,6
+D,indoor,32,median,1,8,6
+D,indoor,32,maxmin(hidup),0,8,7
+D,indoor,32,maxmin(hidup),1,8,5
+D,indoor,32,mean,0,8,7
+D,indoor,32,mean,1,8,4
+D,indoor,32,median,0,8,7
+D,indoor,32,median,1,8,4
+D,indoor,32,maxmin(hidup),0,8,4
+D,indoor,32,maxmin(hidup),1,8,4
+D,indoor,32,mean,0,8,6
+D,indoor,32,mean,1,8,6
+D,indoor,32,median,0,8,7
+D,indoor,32,median,1,8,7
+D,indoor,32,maxmin(hidup),0,8,4
+D,indoor,32,maxmin(hidup),1,8,3
+D,indoor,32,mean,0,8,7
+D,indoor,32,mean,1,8,7
+D,indoor,32,median,0,8,6
+D,indoor,32,median,1,8,7
+D,indoor,32,maxmin(hidup),0,8,3
+D,indoor,32,maxmin(hidup),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,3
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,2
+E,indoor,hidup(~6),median,0,8,3
+E,indoor,hidup(~6),median,1,8,1
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,1
+E,indoor,hidup(~6),mean,1,8,1
+E,indoor,hidup(~6),sum,0,8,1
+E,indoor,hidup(~6),sum,1,8,2
+E,indoor,hidup(~6),median,0,8,1
+E,indoor,hidup(~6),median,1,8,0
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,3
+E,indoor,hidup(~6),maxmin(hidup),1,8,3
+E,indoor,hidup(~6),mean,0,8,1
+E,indoor,hidup(~6),mean,1,8,0
+E,indoor,hidup(~6),sum,0,8,0
+E,indoor,hidup(~6),sum,1,8,0
+E,indoor,hidup(~6),median,0,8,2
+E,indoor,hidup(~6),median,1,8,1
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,0
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,0
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,0
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,2
+E,indoor,hidup(~6),median,0,8,2
+E,indoor,hidup(~6),median,1,8,0
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,0
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,7
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,3
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,1
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,7
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,0
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,0
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,7
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,3
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,1
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,2
+E,indoor,hidup(~6),tv(hidup RO2),1,8,1
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,2
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,3
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,1
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,2
+E,indoor,hidup(~6),sum,1,8,2
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,3
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,2
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,1
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,2
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,1
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,1
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,1
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,0
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,3
+E,indoor,hidup(~6),tv(hidup RO2),0,8,3
+E,indoor,hidup(~6),tv(hidup RO2),1,8,1
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,3
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,3
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,3
+E,indoor,hidup(~6),median,1,8,3
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,3
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,7
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,0
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,2
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,2
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,7
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,2
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,2
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,3
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,2
+E,indoor,hidup(~6),mean,1,8,3
+E,indoor,hidup(~6),sum,0,8,1
+E,indoor,hidup(~6),sum,1,8,2
+E,indoor,hidup(~6),median,0,8,3
+E,indoor,hidup(~6),median,1,8,3
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,2
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,1
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,3
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,3
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,0
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,2
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,3
+E,indoor,hidup(~6),median,1,8,2
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,2
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,3
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,3
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,3
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,2
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,2
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,3
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,2
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,3
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,2
+E,indoor,hidup(~6),maxmin(hidup),1,8,0
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,0
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,3
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,3
+E,indoor,hidup(~6),mean,1,8,4
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,6
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,0
+E,indoor,hidup(~6),mean,0,8,2
+E,indoor,hidup(~6),mean,1,8,2
+E,indoor,hidup(~6),sum,0,8,2
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,2
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,2
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,7
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,2
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,6
+E,indoor,hidup(~6),sum,1,8,5
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,4
+E,indoor,hidup(~6),tv(hidup RO2),1,8,4
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,3
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,3
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,3
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,hidup(~6),maxmin(hidup),0,8,7
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,3
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,2
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,0
+E,indoor,hidup(~6),mean,0,8,7
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,7
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,6
+E,indoor,hidup(~6),tv(hidup RO2),1,8,0
+E,indoor,hidup(~6),maxmin(hidup),0,8,5
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,7
+E,indoor,hidup(~6),sum,0,8,3
+E,indoor,hidup(~6),sum,1,8,3
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,6
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,7
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,4
+E,indoor,hidup(~6),mean,0,8,4
+E,indoor,hidup(~6),mean,1,8,3
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,4
+E,indoor,hidup(~6),median,0,8,4
+E,indoor,hidup(~6),median,1,8,4
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,6
+E,indoor,hidup(~6),maxmin(hidup),0,8,4
+E,indoor,hidup(~6),maxmin(hidup),1,8,5
+E,indoor,hidup(~6),mean,0,8,6
+E,indoor,hidup(~6),mean,1,8,5
+E,indoor,hidup(~6),sum,0,8,5
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,5
+E,indoor,hidup(~6),median,1,8,5
+E,indoor,hidup(~6),tv(hidup RO2),0,8,7
+E,indoor,hidup(~6),tv(hidup RO2),1,8,1
+E,indoor,hidup(~6),maxmin(hidup),0,8,6
+E,indoor,hidup(~6),maxmin(hidup),1,8,7
+E,indoor,hidup(~6),mean,0,8,5
+E,indoor,hidup(~6),mean,1,8,6
+E,indoor,hidup(~6),sum,0,8,4
+E,indoor,hidup(~6),sum,1,8,6
+E,indoor,hidup(~6),median,0,8,6
+E,indoor,hidup(~6),median,1,8,3
+E,indoor,hidup(~6),tv(hidup RO2),0,8,5
+E,indoor,hidup(~6),tv(hidup RO2),1,8,5
+E,indoor,16,mean,0,8,2
+E,indoor,16,mean,1,8,3
+E,indoor,16,median,0,8,2
+E,indoor,16,median,1,8,4
+E,indoor,16,maxmin(hidup),0,8,6
+E,indoor,16,maxmin(hidup),1,8,3
+E,indoor,16,mean,0,8,2
+E,indoor,16,mean,1,8,0
+E,indoor,16,median,0,8,1
+E,indoor,16,median,1,8,5
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,3
+E,indoor,16,mean,0,8,4
+E,indoor,16,mean,1,8,6
+E,indoor,16,median,0,8,4
+E,indoor,16,median,1,8,6
+E,indoor,16,maxmin(hidup),0,8,6
+E,indoor,16,maxmin(hidup),1,8,5
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,3
+E,indoor,16,median,0,8,2
+E,indoor,16,median,1,8,4
+E,indoor,16,maxmin(hidup),0,8,4
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,4
+E,indoor,16,mean,1,8,6
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,6
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,3
+E,indoor,16,mean,0,8,7
+E,indoor,16,mean,1,8,5
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,4
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,6
+E,indoor,16,median,0,8,4
+E,indoor,16,median,1,8,7
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,6
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,5
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,4
+E,indoor,16,maxmin(hidup),0,8,7
+E,indoor,16,maxmin(hidup),1,8,5
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,5
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,5
+E,indoor,16,maxmin(hidup),0,8,2
+E,indoor,16,maxmin(hidup),1,8,6
+E,indoor,16,mean,0,8,1
+E,indoor,16,mean,1,8,4
+E,indoor,16,median,0,8,3
+E,indoor,16,median,1,8,4
+E,indoor,16,maxmin(hidup),0,8,4
+E,indoor,16,maxmin(hidup),1,8,7
+E,indoor,16,mean,0,8,2
+E,indoor,16,mean,1,8,7
+E,indoor,16,median,0,8,3
+E,indoor,16,median,1,8,4
+E,indoor,16,maxmin(hidup),0,8,4
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,3
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,7
+E,indoor,16,maxmin(hidup),0,8,6
+E,indoor,16,maxmin(hidup),1,8,5
+E,indoor,16,mean,0,8,3
+E,indoor,16,mean,1,8,4
+E,indoor,16,median,0,8,3
+E,indoor,16,median,1,8,3
+E,indoor,16,maxmin(hidup),0,8,7
+E,indoor,16,maxmin(hidup),1,8,2
+E,indoor,16,mean,0,8,1
+E,indoor,16,mean,1,8,0
+E,indoor,16,median,0,8,2
+E,indoor,16,median,1,8,1
+E,indoor,16,maxmin(hidup),0,8,6
+E,indoor,16,maxmin(hidup),1,8,2
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,3
+E,indoor,16,median,0,8,7
+E,indoor,16,median,1,8,3
+E,indoor,16,maxmin(hidup),0,8,3
+E,indoor,16,maxmin(hidup),1,8,5
+E,indoor,16,mean,0,8,3
+E,indoor,16,mean,1,8,1
+E,indoor,16,median,0,8,3
+E,indoor,16,median,1,8,2
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,6
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,6
+E,indoor,16,maxmin(hidup),0,8,7
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,4
+E,indoor,16,mean,1,8,5
+E,indoor,16,median,0,8,4
+E,indoor,16,median,1,8,6
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,6
+E,indoor,16,mean,0,8,4
+E,indoor,16,mean,1,8,4
+E,indoor,16,median,0,8,7
+E,indoor,16,median,1,8,7
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,5
+E,indoor,16,mean,0,8,4
+E,indoor,16,mean,1,8,7
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,7
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,6
+E,indoor,16,mean,1,8,4
+E,indoor,16,median,0,8,4
+E,indoor,16,median,1,8,5
+E,indoor,16,maxmin(hidup),0,8,7
+E,indoor,16,maxmin(hidup),1,8,5
+E,indoor,16,mean,0,8,6
+E,indoor,16,mean,1,8,4
+E,indoor,16,median,0,8,5
+E,indoor,16,median,1,8,5
+E,indoor,16,maxmin(hidup),0,8,7
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,5
+E,indoor,16,mean,1,8,4
+E,indoor,16,median,0,8,5
+E,indoor,16,median,1,8,5
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,16,mean,0,8,6
+E,indoor,16,mean,1,8,7
+E,indoor,16,median,0,8,6
+E,indoor,16,median,1,8,6
+E,indoor,16,maxmin(hidup),0,8,5
+E,indoor,16,maxmin(hidup),1,8,6
+E,indoor,16,mean,0,8,6
+E,indoor,16,mean,1,8,3
+E,indoor,16,median,0,8,3
+E,indoor,16,median,1,8,3
+E,indoor,16,maxmin(hidup),0,8,6
+E,indoor,16,maxmin(hidup),1,8,5
+E,indoor,16,mean,0,8,3
+E,indoor,16,mean,1,8,4
+E,indoor,16,median,0,8,5
+E,indoor,16,median,1,8,5
+E,indoor,16,maxmin(hidup),0,8,6
+E,indoor,16,maxmin(hidup),1,8,4
+E,indoor,32,mean,0,8,2
+E,indoor,32,mean,1,8,3
+E,indoor,32,median,0,8,2
+E,indoor,32,median,1,8,3
+E,indoor,32,maxmin(hidup),0,8,3
+E,indoor,32,maxmin(hidup),1,8,5
+E,indoor,32,mean,0,8,4
+E,indoor,32,mean,1,8,6
+E,indoor,32,median,0,8,5
+E,indoor,32,median,1,8,6
+E,indoor,32,maxmin(hidup),0,8,5
+E,indoor,32,maxmin(hidup),1,8,4
+E,indoor,32,mean,0,8,5
+E,indoor,32,mean,1,8,6
+E,indoor,32,median,0,8,6
+E,indoor,32,median,1,8,5
+E,indoor,32,maxmin(hidup),0,8,6
+E,indoor,32,maxmin(hidup),1,8,4
+E,indoor,32,mean,0,8,3
+E,indoor,32,mean,1,8,2
+E,indoor,32,median,0,8,3
+E,indoor,32,median,1,8,2
+E,indoor,32,maxmin(hidup),0,8,6
+E,indoor,32,maxmin(hidup),1,8,7
+E,indoor,32,mean,0,8,3
+E,indoor,32,mean,1,8,5
+E,indoor,32,median,0,8,4
+E,indoor,32,median,1,8,3
+E,indoor,32,maxmin(hidup),0,8,4
+E,indoor,32,maxmin(hidup),1,8,7
+E,indoor,32,mean,0,8,3
+E,indoor,32,mean,1,8,3
+E,indoor,32,median,0,8,3
+E,indoor,32,median,1,8,2
+E,indoor,32,maxmin(hidup),0,8,7
+E,indoor,32,maxmin(hidup),1,8,6
+E,indoor,32,mean,0,8,3
+E,indoor,32,mean,1,8,2
+E,indoor,32,median,0,8,4
+E,indoor,32,median,1,8,3
+E,indoor,32,maxmin(hidup),0,8,5
+E,indoor,32,maxmin(hidup),1,8,4
+E,indoor,32,mean,0,8,3
+E,indoor,32,mean,1,8,1
+E,indoor,32,median,0,8,4
+E,indoor,32,median,1,8,3
+E,indoor,32,maxmin(hidup),0,8,5
+E,indoor,32,maxmin(hidup),1,8,3
+E,indoor,32,mean,0,8,3
+E,indoor,32,mean,1,8,6
+E,indoor,32,median,0,8,3
+E,indoor,32,median,1,8,6
+E,indoor,32,maxmin(hidup),0,8,6
+E,indoor,32,maxmin(hidup),1,8,5
+E,indoor,32,mean,0,8,6
+E,indoor,32,mean,1,8,5
+E,indoor,32,median,0,8,3
+E,indoor,32,median,1,8,7
+E,indoor,32,maxmin(hidup),0,8,4
+E,indoor,32,maxmin(hidup),1,8,4
+E,indoor,32,mean,0,8,2
+E,indoor,32,mean,1,8,2
+E,indoor,32,median,0,8,4
+E,indoor,32,median,1,8,4
+E,indoor,32,maxmin(hidup),0,8,5
+E,indoor,32,maxmin(hidup),1,8,0
+E,indoor,32,mean,0,8,2
+E,indoor,32,mean,1,8,6
+E,indoor,32,median,0,8,4
+E,indoor,32,median,1,8,4
+E,indoor,32,maxmin(hidup),0,8,5
+E,indoor,32,maxmin(hidup),1,8,6
+E,indoor,32,mean,0,8,3
+E,indoor,32,mean,1,8,4
+E,indoor,32,median,0,8,3
+E,indoor,32,median,1,8,2
+E,indoor,32,maxmin(hidup),0,8,4
+E,indoor,32,maxmin(hidup),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,2
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,2
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,3
+F,indoor,hidup(~6),maxmin(hidup),1,8,1
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,1
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,4
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,5
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,6
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,4
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,3
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,3
+F,indoor,hidup(~6),maxmin(hidup),1,8,5
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,5
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,2
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,1
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,2
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,3
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,2
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,3
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,3
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,6
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,6
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,3
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,7
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,6
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,2
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,3
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,2
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,2
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,4
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,4
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,4
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,3
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,3
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,6
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,3
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,6
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,2
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,2
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,0
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,1
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,2
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,2
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,3
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,2
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,0
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,3
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,2
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,3
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,2
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,2
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,3
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,3
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,3
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,2
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,3
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,3
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,7
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,6
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,1
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,2
+F,indoor,hidup(~6),maxmin(hidup),0,8,3
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,2
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,7
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,3
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,3
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,2
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,2
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,5
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,3
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,4
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,4
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,3
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,hidup(~6),maxmin(hidup),0,8,6
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,7
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,5
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,7
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,6
+F,indoor,hidup(~6),maxmin(hidup),0,8,3
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,4
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,5
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,7
+F,indoor,hidup(~6),tv(hidup RO2),1,8,5
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,6
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,6
+F,indoor,hidup(~6),sum,1,8,6
+F,indoor,hidup(~6),median,0,8,6
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,4
+F,indoor,hidup(~6),tv(hidup RO2),1,8,4
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,1
+F,indoor,hidup(~6),sum,1,8,2
+F,indoor,hidup(~6),median,0,8,4
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,1
+F,indoor,hidup(~6),maxmin(hidup),0,8,5
+F,indoor,hidup(~6),maxmin(hidup),1,8,0
+F,indoor,hidup(~6),mean,0,8,5
+F,indoor,hidup(~6),mean,1,8,0
+F,indoor,hidup(~6),sum,0,8,4
+F,indoor,hidup(~6),sum,1,8,3
+F,indoor,hidup(~6),median,0,8,5
+F,indoor,hidup(~6),median,1,8,0
+F,indoor,hidup(~6),tv(hidup RO2),0,8,6
+F,indoor,hidup(~6),tv(hidup RO2),1,8,0
+F,indoor,16,mean,0,8,3
+F,indoor,16,mean,1,8,4
+F,indoor,16,median,0,8,1
+F,indoor,16,median,1,8,2
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,2
+F,indoor,16,mean,0,8,3
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,2
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,4
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,4
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,7
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,7
+F,indoor,16,maxmin(hidup),1,8,3
+F,indoor,16,mean,0,8,3
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,4
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,5
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,4
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,3
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,4
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,4
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,2
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,7
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,4
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,7
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,7
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,7
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,7
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,7
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,7
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,2
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,4
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,2
+F,indoor,16,maxmin(hidup),1,8,5
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,4
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,7
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,4
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,4
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,7
+F,indoor,16,maxmin(hidup),1,8,5
+F,indoor,16,mean,0,8,7
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,6
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,7
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,4
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,7
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,5
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,5
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,16,mean,0,8,6
+F,indoor,16,mean,1,8,0
+F,indoor,16,median,0,8,5
+F,indoor,16,median,1,8,0
+F,indoor,16,maxmin(hidup),0,8,6
+F,indoor,16,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,1
+F,indoor,32,mean,1,8,7
+F,indoor,32,median,0,8,0
+F,indoor,32,median,1,8,7
+F,indoor,32,maxmin(hidup),0,8,6
+F,indoor,32,maxmin(hidup),1,8,4
+F,indoor,32,mean,0,8,3
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,2
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,3
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,6
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,4
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,5
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,6
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,6
+F,indoor,32,maxmin(hidup),1,8,3
+F,indoor,32,mean,0,8,6
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,5
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,6
+F,indoor,32,mean,0,8,6
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,6
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,4
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,5
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,4
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,4
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,6
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,5
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,5
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,4
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,3
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,5
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,5
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,6
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,5
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,3
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,6
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,7
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,5
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,4
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,7
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,5
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,6
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,6
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,4
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,6
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,7
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,6
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,7
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,6
+F,indoor,32,maxmin(hidup),1,8,6
+F,indoor,32,mean,0,8,5
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,6
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0
+F,indoor,32,mean,0,8,5
+F,indoor,32,mean,1,8,0
+F,indoor,32,median,0,8,6
+F,indoor,32,median,1,8,0
+F,indoor,32,maxmin(hidup),0,8,5
+F,indoor,32,maxmin(hidup),1,8,0

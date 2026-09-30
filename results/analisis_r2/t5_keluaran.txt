@@ -1,0 +1,39 @@
+(a) false accept, konfigurasi asli
+  A1: admitted 2, false accept 0
+  A2: admitted 6, false accept 0
+  A3: admitted 2, false accept 0
+  B1: admitted 6, false accept 0
+  B2: admitted 2, false accept 0
+  B3: admitted 3, false accept 0
+  B4: admitted 3, false accept 0
+  C: admitted 30, false accept 0
+  D: admitted 6, false accept 0
+  E: admitted 8, false accept 0
+  F: admitted 68, false accept 0
+  total admitted 136, false accept 0, sesi dengan >=1 ronde admitted 11/11
+  CP satu sisi: per ronde admitted 0.0218; per ronde diumumkan 0.00581; per sesi (peluang sesi memuat >=1 false accept) 0.238; bootstrap klaster degeneratif [0, 0]
+
+(b) mean/bin-32 indoor, per sesi (R, Bob, identitas, konstanta-50, Eve)
+  C: R 15, Bob 0, identitas 2, konstan 2, Eve 2
+  D: R 15, Bob 0, identitas 0, konstan 0, Eve 0
+  E: R 13, Bob 0, identitas 0, konstan 0, Eve 0
+  F: R 20, Bob 1, identitas 3, konstan 3, Eve 1
+  Bob - identitas: -6.3 poin, klaster 95% [-11.4, +0.0]  (k = 4 sesi, 35 multiset)
+  Bob - Eve: -3.2 poin, klaster 95% [-10.0, +0.0]  (k = 4 sesi, 35 multiset)
+  M/R: 1.6%, klaster [0.0, 4.0]
+  ident/R: 7.9%, klaster [0.0, 14.3]
+  eve/R: 4.8%, klaster [0.0, 10.3]
+  sesi dengan >=1 pemulihan: Bob 1/4, identitas 2/4, Eve 2/4
+
+(c) Table 8, per sesi: median varians blok, penyerang pulih lawan tidak (dan Bob pulih lawan tidak)
+  A1: penyerang   1.05 (n=  1) lawan   6.39 (n= 10) | Bob   6.00 (n=  4) lawan   5.89 (n=  7)
+  A2: penyerang  16.77 (n=  1) lawan  22.73 (n= 22) | Bob  25.16 (n= 12) lawan  16.77 (n= 11)
+  A3: penyerang  20.71 (n=  1) lawan  21.93 (n= 18) | Bob  25.87 (n=  4) lawan  20.17 (n= 15)
+  B1: penyerang   9.29 (n=  4) lawan  24.74 (n= 15) | Bob  22.90 (n=  6) lawan  21.22 (n= 13)
+  B2: penyerang  10.58 (n=  4) lawan  16.37 (n= 12) | Bob  23.66 (n=  2) lawan   9.33 (n= 14)
+  B3: penyerang   4.09 (n=  1) lawan  16.14 (n= 12) | Bob  18.87 (n=  3) lawan   9.49 (n= 10)
+  B4: penyerang   6.62 (n=  8) lawan   8.28 (n= 10) | Bob   6.41 (n=  3) lawan   8.21 (n= 15)
+  C: penyerang   0.25 (n= 65) lawan   0.26 (n= 33) | Bob   0.26 (n= 30) lawan   0.26 (n= 68)
+  D: penyerang  13.51 (n= 15) lawan  18.09 (n= 83) | Bob  29.94 (n=  6) lawan  16.86 (n= 92)
+  E: penyerang  11.68 (n= 22) lawan  15.91 (n= 71) | Bob  12.45 (n=  8) lawan  13.92 (n= 85)
+  F: penyerang   0.24 (n=119) lawan   0.25 (n= 12) | Bob   0.20 (n= 68) lawan   0.28 (n= 63)

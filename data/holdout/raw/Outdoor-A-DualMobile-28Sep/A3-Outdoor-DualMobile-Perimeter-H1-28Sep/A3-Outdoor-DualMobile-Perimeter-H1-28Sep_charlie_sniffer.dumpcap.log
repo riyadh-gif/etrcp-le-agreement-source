@@ -1,0 +1,4 @@
+Capturing on 'snif0'
+File: /tmp/channelprobe/A3-Outdoor-DualMobile-Perimeter-H1-28Sep_charlie_sniffer.pcapng
+Packets captured: 39654
+Packets received/dropped on interface 'snif0': 39654/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

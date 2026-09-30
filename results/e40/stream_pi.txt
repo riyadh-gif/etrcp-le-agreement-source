@@ -1,0 +1,3 @@
+C: blok STATIC bersama  87  posisi tarikan PRNG sama   3 (3%)  -> vektor Pi identik hanya pada yang sama posisi
+E: blok STATIC bersama   1  posisi tarikan PRNG sama   1 (100%)  -> vektor Pi identik hanya pada yang sama posisi
+F: blok STATIC bersama 118  posisi tarikan PRNG sama   4 (3%)  -> vektor Pi identik hanya pada yang sama posisi

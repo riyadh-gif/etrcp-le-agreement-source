@@ -1,0 +1,31 @@
+=== channel probe scenario ===
+run id      : A3-Outdoor-DualMobile-Perimeter-H1-28Sep
+host / role : alice / sender
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.1
+peer        : 10.10.0.2
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/A3-Outdoor-DualMobile-Perimeter-H1-28Sep_alice_sender.pcapng
+csv         : /var/log/channelprobe/A3-Outdoor-DualMobile-Perimeter-H1-28Sep_alice_sender.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 36732
+icmp rows csv  : 12216
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 12216 (echo request 5932, echo reply 6284)
+retries        : 2980
+rssi dBm (rx)  : min -92 / mean -74.10 / max -27  (n=6284 of 12216; own TX carries no RSSI)
+datarates Mbps : 48(x1179) 2(x75) 11(x139) 36(x1962) 1(x135) 12(x648) 18(x742) 54(x5263) 24(x1949) 5.5(x124) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 101.48 / min 80.88 / max 123.27
+achieved rate  : 9.854 pps (requested 10.0) over 5931 gaps
+
+--- ping result ---
+
+--- 10.10.0.2 ping statistics ---
+6000 packets transmitted, 5738 received, 4.36667% packet loss, time 608751ms
+rtt min/avg/max/mdev = 0.754/2.029/39.222/1.987 ms

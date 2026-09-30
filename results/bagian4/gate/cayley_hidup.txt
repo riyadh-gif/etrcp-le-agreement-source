@@ -1,0 +1,8 @@
+AULIA_S1_180949          R=1   M=1   dq_mean=0.00  [0-10:6b d=0 M:HASH_VERIFIED]
+AULIA_S2_180956          R=3   M=2   dq_mean=1.33  [0-5:6b d=0 M:HASH_VERIFIED] [6-11:6b d=3 x:EXHAUSTED (212 attempts)] [12-17:6b d=1 M:CORRECTED_DEPTH_1 (AMP swap 4<->5, diff=8.00)]
+AULIA_S3_181004          R=2   M=1   dq_mean=3.00  [1-8:6b d=4 x:EXHAUSTED (212 attempts)] [9-14:6b d=2 M:CORRECTED_DEPTH_2 (TV 0<->4+4<->7)]
+MITA_S1_181012           R=3   M=1   dq_mean=6.33  [0-7:6b d=1 M:CORRECTED_DEPTH_1 (TV swap 0<->4, diff=15.00)] [8-17:6b d=8 x:EXHAUSTED (100 attempts)] [18-24:6b d=10 x:BLOCK_UNAVAILABLE]
+MITA_S2_181019           R=2   M=1   dq_mean=4.00  [3-10:6b d=1 M:CORRECTED_DEPTH_1 (AMP swap 4<->5, diff=6.00)] [11-21:6b d=7 x:EXHAUSTED (100 attempts)]
+MITA_S3_181025           R=2   M=0   dq_mean=4.50  [0-9:6b d=4 x:EXHAUSTED (100 attempts)] [10-22:6b d=5 x:EXHAUSTED (100 attempts)]
+MITA_S4_181032           R=2   M=1   dq_mean=2.00  [0-6:6b d=3 x:EXHAUSTED (100 attempts)] [8-16:6b d=1 M:CORRECTED_DEPTH_1 (TV swap 0<->5, diff=0.00)]
+TOTAL R=15 M=7 (46.7%) Cayley kuantisasi RO1+RO2 rerata 3.33  d<=1 6 (rec 6)  d=2 1 (rec 1)  d>=3 8 (rec 0)

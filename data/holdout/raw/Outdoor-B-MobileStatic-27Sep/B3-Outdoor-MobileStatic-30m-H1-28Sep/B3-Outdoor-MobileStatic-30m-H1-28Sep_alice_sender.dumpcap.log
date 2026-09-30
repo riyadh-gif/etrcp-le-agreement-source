@@ -1,0 +1,4 @@
+Capturing on 'wlan1mon'
+File: /var/log/channelprobe/B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.pcapng
+Packets captured: 62015
+Packets received/dropped on interface 'wlan1mon': 62015/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

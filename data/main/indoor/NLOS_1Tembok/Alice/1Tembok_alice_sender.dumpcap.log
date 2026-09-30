@@ -1,0 +1,4 @@
+Capturing on 'wlan1mon'
+File: /var/log/channelprobe/1Tembok_alice_sender.pcapng
+Packets captured: 105189
+Packets received/dropped on interface 'wlan1mon': 105189/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

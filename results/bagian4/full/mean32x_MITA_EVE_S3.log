@@ -1,0 +1,113 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Eve-only scenarios — SSH tidak diperlukan
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: MITA Skenario 3 — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+    [R1.6 BOOTSTRAP] round 1 for MITA_EVE_S3, no prior key, transcript unauthenticated
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1151 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (1055.9ms, peak 64KB)
+    Eve (Bob SSH) H-CAP: Done (1353.5ms, peak 49KB)
+    Alice H-CAP signal: 951 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (175.6ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (921.4ms, peak 14KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 768 bits
+    Alice raw RSSI samples (for MR): 1151
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     768
+    Alice RO digest blob:            96 B
+    MR RO lengths:     {8: 286, 16: 142, 64: 34, 128: 16}
+    MR bits:           8192
+    Combined pre-PA:   8960 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.522s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1378 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (264.0ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: MITA Skenario 3 — Eve
+============================================================
+  KDR (bit-level):   49.2920%  (MISMATCH)
+  Pre-PA bits:       8960
+    ETRCP bits:      768
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       71.9525  [bits / (probing 119.95s + exec 4.58s)]
+  KGR (bit/sample):  9.4217
+  Pearson:           -0.0321
+  Spearman:          -0.0731
+  Total time:        124.53s  (probing 119.95s + exec 4.58s)
+[HARVEST] MITA_EVE_S3: 20 berkas -> hasil/harvest/MITA_EVE_S3/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+MITA_EVE_S3        EVE   49.2920% 8960           71.9525      9.4217       136        -0.0321    -0.0731    NO
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+
+
+================================================================================
+ANALISIS KEAMANAN — Eve Attack Simulation
+================================================================================
+  Skenario Eve           KDR Eve%     Pre-PA bits    Hasil
+  ------------------------------------------------------------
+  MITA_EVE_S3            49.2920%      8960           AMAN (Eve gagal)
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Eve vs Skenario Sah (kunci HARUS berbeda):
+  Skenario Eve           Eve Key (32 hex)...                  Legit Key (32 hex)...                Verdict
+  ----------------------------------------------------------------------------------------------------
+  MITA_EVE_S3            98de377f8e456fafc9e4791750fff222...  N/A                                  N/A
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

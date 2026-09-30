@@ -1,0 +1,18 @@
+KONFIGURASI VIII: ronde menurut varians blok penyusunnya
+
+  outdoor  penyerang konstan  pulih  n=0
+  outdoor                     tidak  n= 14 var_median  21.343 blok STATIC 0/84
+  outdoor  Bob                pulih  n=  7 var_median  23.849 blok STATIC 0/42
+  outdoor                     tidak  n=  7 var_median  16.452 blok STATIC 0/42
+
+  indoor   penyerang konstan  pulih  n=  5 var_median   0.217 blok STATIC 30/30
+  indoor                      tidak  n= 56 var_median   0.719 blok STATIC 172/336
+  indoor   Bob                pulih  n=  1 var_median   0.217 blok STATIC 6/6
+  indoor                      tidak  n= 60 var_median   0.426 blok STATIC 196/360
+
+  ronde penyerang indoor, rinci:
+    C blok20..  var_median 0.270 var_maks 0.367 STATIC 6/6 identitas=1 Bob=0
+    C blok114..  var_median 0.214 var_maks 0.387 STATIC 6/6 identitas=1 Bob=0
+    F blok24..  var_median 0.217 var_maks 0.319 STATIC 6/6 identitas=1 Bob=1
+    F blok57..  var_median 0.197 var_maks 0.238 STATIC 6/6 identitas=1 Bob=0
+    F blok87..  var_median 0.232 var_maks 0.279 STATIC 6/6 identitas=1 Bob=0

@@ -1,0 +1,31 @@
+=== channel probe scenario ===
+run id      : LAB1-LOS-Statis-H1-26Sep
+host / role : alice / sender
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.1
+peer        : 10.10.0.2
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/LAB1-LOS-Statis-H1-26Sep_alice_sender.pcapng
+csv         : /var/log/channelprobe/LAB1-LOS-Statis-H1-26Sep_alice_sender.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 119664
+icmp rows csv  : 11887
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11887 (echo request 5892, echo reply 5995)
+retries        : 375
+rssi dBm (rx)  : min -71 / mean -56.47 / max -48  (n=5995 of 11887; own TX carries no RSSI)
+datarates Mbps : 48(x105) 36(x26) 54(x11686) 24(x70) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 102.17 / min 67.28 / max 133.77
+achieved rate  : 9.788 pps (requested 10.0) over 5891 gaps
+
+--- ping result ---
+
+--- 10.10.0.2 ping statistics ---
+6000 packets transmitted, 5997 received, 0.05% packet loss, time 612941ms
+rtt min/avg/max/mdev = 0.732/1.370/29.139/1.478 ms

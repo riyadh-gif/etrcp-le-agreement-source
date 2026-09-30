@@ -1,0 +1,4 @@
+Capturing on 'snif0'
+File: /tmp/channelprobe/Koridor_charlie_sniffer.pcapng
+Packets captured: 106008
+Packets received/dropped on interface 'snif0': 106008/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

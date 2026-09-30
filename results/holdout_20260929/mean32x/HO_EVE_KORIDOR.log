@@ -1,0 +1,114 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Eve-only scenarios — SSH tidak diperlukan
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: Hold-out indoor LOS Koridor, Alice bergerak (26 Sep) — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+    [R1.6 BOOTSTRAP] round 1 for HO_EVE_KORIDOR, no prior key, transcript unauthenticated
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6870 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (2534.1ms, peak 64KB)
+    Eve (Bob SSH) H-CAP: Done (1431.0ms, peak 49KB)
+    Alice H-CAP signal: 6370 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (487.7ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+    Transferred: alice_chain_idx.txt (0)
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (2993.9ms, peak 14KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 3072 bits
+    Alice raw RSSI samples (for MR): 6870
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     3072
+    Alice RO digest blob:            384 B
+    MR RO lengths:     {8: 1716, 16: 857, 32: 428, 64: 213}
+    MR bits:           8192
+    Combined pre-PA:   11264 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      4.524s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 5833 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (686.6ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: Hold-out indoor LOS Koridor, Alice bergerak (26 Sep) — Eve
+============================================================
+  KDR (bit-level):   49.9512%  (MISMATCH)
+  Pre-PA bits:       11264
+    ETRCP bits:      3072
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       18.3176  [bits / (probing 601.81s + exec 13.12s)]
+  KGR (bit/sample):  1.7683
+  Pearson:           -0.0479
+  Spearman:          -0.0497
+  Total time:        614.93s  (probing 601.81s + exec 13.12s)
+[HARVEST] HO_EVE_KORIDOR: 21 berkas -> hasil/harvest/HO_EVE_KORIDOR/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+HO_EVE_KORIDOR     EVE   49.9512% 11264          18.3176      1.7683       136        -0.0479    -0.0497    NO
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+
+
+================================================================================
+ANALISIS KEAMANAN — Eve Attack Simulation
+================================================================================
+  Skenario Eve           KDR Eve%     Pre-PA bits    Hasil
+  ------------------------------------------------------------
+  HO_EVE_KORIDOR         49.9512%      11264          AMAN (Eve gagal)
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Eve vs Skenario Sah (kunci HARUS berbeda):
+  Skenario Eve           Eve Key (32 hex)...                  Legit Key (32 hex)...                Verdict
+  ----------------------------------------------------------------------------------------------------
+  HO_EVE_KORIDOR         a6664795f5f371f77b71ef3fa2dadeb1...  N/A                                  N/A
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

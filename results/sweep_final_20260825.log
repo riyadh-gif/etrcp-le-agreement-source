@@ -1,0 +1,1752 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Testing SSH to Bob...
+  Connection OK
+
+[SETUP] Verifying Bob environment...
+  Done
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: AULIA Skenario 1 [MR-ETRCP-SC | AULIA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1164 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (898.0ms, peak 64KB)
+    Bob H-CAP: Done (907.1ms, peak 49KB)
+    Alice H-CAP signal: 514 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (149.8ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (AULIA, SSH)...
+    Done (1915.8ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1164
+    Bob success blocks:              [1, 6]
+    Alice ETRCP bits (filtered):     512
+    Alice RO digest blob:            64 B
+    MR RO lengths:     {8: 290, 16: 144, 32: 71, 64: 35}
+    MR bits:           8192
+    Combined pre-PA:   8704 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.440s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (189.5ms)
+    Bob combined pre-PA: 8704 bits
+    [σ_ss WARN] mismatch — Alice=eaf36c37e5151df6, Bob=90d7f0aaba4f494b; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/AULIA_S1.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.899642  [PASS]
+      frequency             : 0.813580  [PASS]
+      block_frequency       : 0.736881  [PASS]
+      cusum_forward         : 0.451072  [PASS]
+      cusum_reverse         : 0.651865  [PASS]
+      runs                  : 0.780943  [PASS]
+      longest_runs          : 0.464862  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.899642  [PASS]
+      frequency             : 0.813580  [PASS]
+      block_frequency       : 0.736881  [PASS]
+      cusum_forward         : 0.451072  [PASS]
+      cusum_reverse         : 0.651865  [PASS]
+      runs                  : 0.780943  [PASS]
+      longest_runs          : 0.464862  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.996358 bit/bit  [PASS]
+    Min-entropy Bob:   0.996358 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: AULIA Skenario 1
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8704
+    ETRCP bits:      512
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       69.8637  [bits / (probing 119.92s + exec 4.67s)]
+  KGR (bit/sample):  16.9339
+  Pearson:           0.4207
+  Spearman:          0.5126
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.996358  [PASS]
+  Min-entropy Bob:   0.996358  [PASS]
+  Total time:        124.59s  (probing 119.92s + exec 4.67s)
+[HARVEST] AULIA_S1: 19 berkas -> hasil/harvest/AULIA_S1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: AULIA Skenario 2 [MR-ETRCP-SC | AULIA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1182 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (914.2ms, peak 63KB)
+    Bob H-CAP: Done (885.0ms, peak 48KB)
+    Alice H-CAP signal: 1132 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (171.5ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (AULIA, SSH)...
+    Done (2590.9ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1182
+    Bob success blocks:              [1, 3, 9, 11, 13, 19]
+    Alice ETRCP bits (filtered):     1536
+    Alice RO digest blob:            192 B
+    MR RO lengths:     {8: 294, 16: 146, 32: 72, 64: 35}
+    MR bits:           8192
+    Combined pre-PA:   9728 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.463s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (194.4ms)
+    Bob combined pre-PA: 9728 bits
+    [σ_ss WARN] mismatch — Alice=92c668a72bced1df, Bob=6a815583a5a93c09; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/AULIA_S2.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.576835  [PASS]
+      frequency             : 0.030029  [PASS]
+      block_frequency       : 0.336943  [PASS]
+      cusum_forward         : 0.054173  [PASS]
+      cusum_reverse         : 0.055596  [PASS]
+      runs                  : 0.561133  [PASS]
+      longest_runs          : 0.096099  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.576835  [PASS]
+      frequency             : 0.030029  [PASS]
+      block_frequency       : 0.336943  [PASS]
+      cusum_forward         : 0.054173  [PASS]
+      cusum_reverse         : 0.055596  [PASS]
+      runs                  : 0.561133  [PASS]
+      longest_runs          : 0.096099  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.968607 bit/bit  [PASS]
+    Min-entropy Bob:   0.968607 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: AULIA Skenario 2
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       9728
+    ETRCP bits:      1536
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       80.5666  [bits / (probing 115.36s + exec 5.38s)]
+  KGR (bit/sample):  8.5936
+  Pearson:           0.8243
+  Spearman:          0.8041
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.968607  [PASS]
+  Min-entropy Bob:   0.968607  [PASS]
+  Total time:        120.74s  (probing 115.36s + exec 5.38s)
+[HARVEST] AULIA_S2: 19 berkas -> hasil/harvest/AULIA_S2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: AULIA Skenario 3 [MR-ETRCP-SC | AULIA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1149 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (873.7ms, peak 63KB)
+    Bob H-CAP: Done (914.0ms, peak 48KB)
+    Alice H-CAP signal: 949 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (154.9ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (AULIA, SSH)...
+    Done (2074.2ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1149
+    Bob success blocks:              [6, 8]
+    Alice ETRCP bits (filtered):     512
+    Alice RO digest blob:            64 B
+    MR RO lengths:     {8: 286, 16: 142, 32: 70, 64: 34}
+    MR bits:           8192
+    Combined pre-PA:   8704 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.417s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (186.4ms)
+    Bob combined pre-PA: 8704 bits
+    [σ_ss WARN] mismatch — Alice=836e3d7387ab1c92, Bob=d1f9d1a359331f41; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/AULIA_S3.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.181246  [PASS]
+      frequency             : 0.562719  [PASS]
+      block_frequency       : 0.736881  [PASS]
+      cusum_forward         : 0.632120  [PASS]
+      cusum_reverse         : 0.574335  [PASS]
+      runs                  : 0.681134  [PASS]
+      longest_runs          : 0.400445  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.181246  [PASS]
+      frequency             : 0.562719  [PASS]
+      block_frequency       : 0.736881  [PASS]
+      cusum_forward         : 0.632120  [PASS]
+      cusum_reverse         : 0.574335  [PASS]
+      runs                  : 0.681134  [PASS]
+      longest_runs          : 0.400445  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.991077 bit/bit  [PASS]
+    Min-entropy Bob:   0.991077 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: AULIA Skenario 3
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8704
+    ETRCP bits:      512
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       74.4861  [bits / (probing 112.06s + exec 4.79s)]
+  KGR (bit/sample):  9.1718
+  Pearson:           0.7514
+  Spearman:          0.7382
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.991077  [PASS]
+  Min-entropy Bob:   0.991077  [PASS]
+  Total time:        116.85s  (probing 112.06s + exec 4.79s)
+[HARVEST] AULIA_S3: 19 berkas -> hasil/harvest/AULIA_S3/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 1 [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1211 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (964.4ms, peak 63KB)
+    Bob H-CAP: Done (960.0ms, peak 48KB)
+    Alice H-CAP signal: 911 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (199.2ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (3108.6ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1211
+    Bob success blocks:              [2, 4, 5, 6, 7, 22]
+    Alice ETRCP bits (filtered):     1536
+    Alice RO digest blob:            192 B
+    MR RO lengths:     {8: 301, 16: 150, 64: 36, 128: 17}
+    MR bits:           8192
+    Combined pre-PA:   9728 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.565s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (185.8ms)
+    Bob combined pre-PA: 9728 bits
+    [σ_ss WARN] mismatch — Alice=0ead77258e4c57f0, Bob=e82a3e6509670197; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/MITA_S1.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.801802  [PASS]
+      frequency             : 1.000000  [PASS]
+      block_frequency       : 0.217239  [PASS]
+      cusum_forward         : 0.188690  [PASS]
+      cusum_reverse         : 0.188690  [PASS]
+      runs                  : 0.361508  [PASS]
+      longest_runs          : 0.703085  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.801802  [PASS]
+      frequency             : 1.000000  [PASS]
+      block_frequency       : 0.217239  [PASS]
+      cusum_forward         : 0.188690  [PASS]
+      cusum_reverse         : 0.188690  [PASS]
+      runs                  : 0.361508  [PASS]
+      longest_runs          : 0.703085  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 1.000000 bit/bit  [PASS]
+    Min-entropy Bob:   1.000000 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: MITA Skenario 1
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       9728
+    ETRCP bits:      1536
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       77.1541  [bits / (probing 119.89s + exec 6.20s)]
+  KGR (bit/sample):  10.6784
+  Pearson:           0.7049
+  Spearman:          0.7311
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 1.000000  [PASS]
+  Min-entropy Bob:   1.000000  [PASS]
+  Total time:        126.09s  (probing 119.89s + exec 6.20s)
+[HARVEST] MITA_S1: 19 berkas -> hasil/harvest/MITA_S1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 2 [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1193 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (999.2ms, peak 63KB)
+    Bob H-CAP: Done (946.7ms, peak 48KB)
+    Alice H-CAP signal: 800 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (222.7ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (2743.5ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1193
+    Bob success blocks:              [3, 4]
+    Alice ETRCP bits (filtered):     512
+    Alice RO digest blob:            64 B
+    MR RO lengths:     {8: 297, 16: 148, 32: 73, 64: 36}
+    MR bits:           8192
+    Combined pre-PA:   8704 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.457s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (190.6ms)
+    Bob combined pre-PA: 8704 bits
+    [σ_ss WARN] mismatch — Alice=98677a2a3e3dce16, Bob=7767eb1101a1c099; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/MITA_S2.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.276782  [PASS]
+      frequency             : 0.051081  [PASS]
+      block_frequency       : 0.676166  [PASS]
+      cusum_forward         : 0.064109  [PASS]
+      cusum_reverse         : 0.090057  [PASS]
+      runs                  : 0.848576  [PASS]
+      longest_runs          : 0.408852  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.276782  [PASS]
+      frequency             : 0.051081  [PASS]
+      block_frequency       : 0.676166  [PASS]
+      cusum_forward         : 0.064109  [PASS]
+      cusum_reverse         : 0.090057  [PASS]
+      runs                  : 0.848576  [PASS]
+      longest_runs          : 0.408852  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.970144 bit/bit  [PASS]
+    Min-entropy Bob:   0.970144 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: MITA Skenario 2
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8704
+    ETRCP bits:      512
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       69.2172  [bits / (probing 119.99s + exec 5.76s)]
+  KGR (bit/sample):  10.8800
+  Pearson:           0.8288
+  Spearman:          0.8097
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.970144  [PASS]
+  Min-entropy Bob:   0.970144  [PASS]
+  Total time:        125.75s  (probing 119.99s + exec 5.76s)
+[HARVEST] MITA_S2: 19 berkas -> hasil/harvest/MITA_S2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 3 [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1195 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (899.2ms, peak 63KB)
+    Bob H-CAP: Done (912.4ms, peak 48KB)
+    Alice H-CAP signal: 650 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (173.3ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (2508.1ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1195
+    Bob success blocks:              [0, 7, 22]
+    Alice ETRCP bits (filtered):     768
+    Alice RO digest blob:            96 B
+    MR RO lengths:     {8: 297, 16: 148, 32: 73, 64: 36}
+    MR bits:           8192
+    Combined pre-PA:   8960 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.449s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (191.7ms)
+    Bob combined pre-PA: 8960 bits
+    [σ_ss WARN] mismatch — Alice=905237539c8c0ab2, Bob=6d3702d026b0627b; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/MITA_S3.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.778401  [PASS]
+      frequency             : 0.983143  [PASS]
+      block_frequency       : 0.503442  [PASS]
+      cusum_forward         : 0.773637  [PASS]
+      cusum_reverse         : 0.753992  [PASS]
+      runs                  : 0.703712  [PASS]
+      longest_runs          : 0.513177  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.778401  [PASS]
+      frequency             : 0.983143  [PASS]
+      block_frequency       : 0.503442  [PASS]
+      cusum_forward         : 0.773637  [PASS]
+      cusum_reverse         : 0.753992  [PASS]
+      runs                  : 0.703712  [PASS]
+      longest_runs          : 0.513177  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.999678 bit/bit  [PASS]
+    Min-entropy Bob:   0.999678 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: MITA Skenario 3
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8960
+    ETRCP bits:      768
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       71.5399  [bits / (probing 119.95s + exec 5.29s)]
+  KGR (bit/sample):  13.7846
+  Pearson:           0.6751
+  Spearman:          0.6689
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.999678  [PASS]
+  Min-entropy Bob:   0.999678  [PASS]
+  Total time:        125.24s  (probing 119.95s + exec 5.29s)
+[HARVEST] MITA_S3: 19 berkas -> hasil/harvest/MITA_S3/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 4 [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1195 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (911.9ms, peak 63KB)
+    Bob H-CAP: Done (982.0ms, peak 48KB)
+    Alice H-CAP signal: 900 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (238.6ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (3223.3ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1195
+    Bob success blocks:              [3, 16, 19]
+    Alice ETRCP bits (filtered):     768
+    Alice RO digest blob:            96 B
+    MR RO lengths:     {8: 297, 16: 148, 32: 73, 128: 17}
+    MR bits:           8192
+    Combined pre-PA:   8960 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.482s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (220.1ms)
+    Bob combined pre-PA: 8960 bits
+    [σ_ss WARN] mismatch — Alice=b56b6dd9c848689e, Bob=bcc15892faa29b6f; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/MITA_S4.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.697738  [PASS]
+      frequency             : 0.966293  [PASS]
+      block_frequency       : 0.780248  [PASS]
+      cusum_forward         : 0.967046  [PASS]
+      cusum_reverse         : 0.981836  [PASS]
+      runs                  : 0.719438  [PASS]
+      longest_runs          : 0.188172  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.697738  [PASS]
+      frequency             : 0.966293  [PASS]
+      block_frequency       : 0.780248  [PASS]
+      cusum_forward         : 0.967046  [PASS]
+      cusum_reverse         : 0.981836  [PASS]
+      runs                  : 0.719438  [PASS]
+      longest_runs          : 0.188172  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.999356 bit/bit  [PASS]
+    Min-entropy Bob:   0.999356 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: MITA Skenario 4
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8960
+    ETRCP bits:      768
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       71.0273  [bits / (probing 119.91s + exec 6.24s)]
+  KGR (bit/sample):  9.9556
+  Pearson:           0.2523
+  Spearman:          0.2751
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.999356  [PASS]
+  Min-entropy Bob:   0.999356  [PASS]
+  Total time:        126.15s  (probing 119.91s + exec 6.24s)
+[HARVEST] MITA_S4: 19 berkas -> hasil/harvest/MITA_S4/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: AULIA Skenario 1 — Eve [MR-ETRCP-SC | AULIA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1623 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (983.6ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (1152.1ms, peak 48KB)
+    Alice H-CAP signal: 1423 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (193.1ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (5080.4ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 3840 bits
+    Alice raw RSSI samples (for MR): 1623
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     3840
+    Alice RO digest blob:            480 B
+    MR RO lengths:     {8: 404, 16: 201, 32: 100, 128: 24}
+    MR bits:           8192
+    Combined pre-PA:   12032 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.802s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1220 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (260.3ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: AULIA Skenario 1 — Eve
+============================================================
+  KDR (bit-level):   49.4751%  (MISMATCH)
+  Pre-PA bits:       12032
+    ETRCP bits:      3840
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       93.5490  [bits / (probing 119.92s + exec 8.70s)]
+  KGR (bit/sample):  8.4554
+  Pearson:           -0.1573
+  Spearman:          -0.1561
+  Total time:        128.62s  (probing 119.92s + exec 8.70s)
+[HARVEST] AULIA_EVE_S1: 20 berkas -> hasil/harvest/AULIA_EVE_S1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: AULIA Skenario 2 — Eve [MR-ETRCP-SC | AULIA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1241 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (999.4ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (969.4ms, peak 48KB)
+    Alice H-CAP signal: 841 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (218.5ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (1338.9ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 2304 bits
+    Alice raw RSSI samples (for MR): 1241
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     2304
+    Alice RO digest blob:            288 B
+    MR RO lengths:     {8: 309, 16: 154, 32: 76, 64: 37}
+    MR bits:           8192
+    Combined pre-PA:   10496 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.577s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 807 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (240.3ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: AULIA Skenario 2 — Eve
+============================================================
+  KDR (bit-level):   50.6958%  (MISMATCH)
+  Pre-PA bits:       10496
+    ETRCP bits:      2304
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       87.5233  [bits / (probing 115.36s + exec 4.56s)]
+  KGR (bit/sample):  12.4804
+  Pearson:           -0.0579
+  Spearman:          -0.038
+  Total time:        119.92s  (probing 115.36s + exec 4.56s)
+[HARVEST] AULIA_EVE_S2: 20 berkas -> hasil/harvest/AULIA_EVE_S2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: AULIA Skenario 3 — Eve [MR-ETRCP-SC | AULIA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1432 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (964.9ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (964.8ms, peak 48KB)
+    Alice H-CAP signal: 1182 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (212.4ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (3164.0ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 3072 bits
+    Alice raw RSSI samples (for MR): 1432
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     3072
+    Alice RO digest blob:            384 B
+    MR RO lengths:     {8: 357, 16: 178, 32: 88, 64: 43}
+    MR bits:           8192
+    Combined pre-PA:   11264 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.589s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1084 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (251.0ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: AULIA Skenario 3 — Eve
+============================================================
+  KDR (bit-level):   49.6582%  (MISMATCH)
+  Pre-PA bits:       11264
+    ETRCP bits:      3072
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       95.1065  [bits / (probing 112.06s + exec 6.38s)]
+  KGR (bit/sample):  9.5296
+  Pearson:           0.1346
+  Spearman:          0.2379
+  Total time:        118.44s  (probing 112.06s + exec 6.38s)
+[HARVEST] AULIA_EVE_S3: 20 berkas -> hasil/harvest/AULIA_EVE_S3/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 1 — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1255 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (916.2ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (869.4ms, peak 48KB)
+    Alice H-CAP signal: 1205 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (201.8ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (5074.4ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1255
+    Eve success blocks:              [14, 20, 22]
+    Alice ETRCP bits (filtered):     768
+    Alice RO digest blob:            96 B
+    MR RO lengths:     {8: 312, 16: 155, 32: 77, 64: 38}
+    MR bits:           8192
+    Combined pre-PA:   8960 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.462s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1517 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (248.3ms)
+    Eve combined pre-PA: 8960 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: MITA Skenario 1 — Eve
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8960
+    ETRCP bits:      768
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       70.0773  [bits / (probing 119.89s + exec 7.97s)]
+  KGR (bit/sample):  7.4357
+  Pearson:           0.0982
+  Spearman:          0.1161
+  Total time:        127.86s  (probing 119.89s + exec 7.97s)
+[HARVEST] MITA_EVE_S1: 20 berkas -> hasil/harvest/MITA_EVE_S1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 2 — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1217 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (895.3ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (895.9ms, peak 48KB)
+    Alice H-CAP signal: 917 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (250.4ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (4489.5ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1217
+    Eve success blocks:              [13]
+    Alice ETRCP bits (filtered):     256
+    Alice RO digest blob:            32 B
+    MR RO lengths:     {8: 303, 16: 151, 32: 75, 64: 37}
+    MR bits:           8192
+    Combined pre-PA:   8448 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.548s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1389 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (236.2ms)
+    Eve combined pre-PA: 8448 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: MITA Skenario 2 — Eve
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8448
+    ETRCP bits:      256
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       66.2512  [bits / (probing 119.99s + exec 7.52s)]
+  KGR (bit/sample):  9.2126
+  Pearson:           0.0305
+  Spearman:          0.0397
+  Total time:        127.51s  (probing 119.99s + exec 7.52s)
+[HARVEST] MITA_EVE_S2: 20 berkas -> hasil/harvest/MITA_EVE_S2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 3 — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1151 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (859.4ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (865.3ms, peak 48KB)
+    Alice H-CAP signal: 951 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (199.2ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (4341.4ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 4864 bits
+    Alice raw RSSI samples (for MR): 1151
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     4864
+    Alice RO digest blob:            608 B
+    MR RO lengths:     {8: 286, 16: 142, 64: 34, 128: 16}
+    MR bits:           8192
+    Combined pre-PA:   13056 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.504s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1378 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (254.7ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: MITA Skenario 3 — Eve
+============================================================
+  KDR (bit-level):   49.9878%  (MISMATCH)
+  Pre-PA bits:       13056
+    ETRCP bits:      4864
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       102.6636  [bits / (probing 119.95s + exec 7.22s)]
+  KGR (bit/sample):  13.7287
+  Pearson:           -0.0321
+  Spearman:          -0.0731
+  Total time:        127.17s  (probing 119.95s + exec 7.22s)
+[HARVEST] MITA_EVE_S3: 20 berkas -> hasil/harvest/MITA_EVE_S3/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: MITA Skenario 4 — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1277 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (867.7ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (885.9ms, peak 48KB)
+    Alice H-CAP signal: 827 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (193.7ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (3695.8ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 4352 bits
+    Alice raw RSSI samples (for MR): 1277
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     4352
+    Alice RO digest blob:            544 B
+    MR RO lengths:     {8: 318, 16: 158, 32: 78, 64: 38}
+    MR bits:           8192
+    Combined pre-PA:   12544 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.520s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 1635 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (256.0ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: MITA Skenario 4 — Eve
+============================================================
+  KDR (bit-level):   50.1831%  (MISMATCH)
+  Pre-PA bits:       12544
+    ETRCP bits:      4352
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       99.1391  [bits / (probing 119.91s + exec 6.62s)]
+  KGR (bit/sample):  15.1681
+  Pearson:           -0.0503
+  Spearman:          -0.0514
+  Total time:        126.53s  (probing 119.91s + exec 6.62s)
+[HARVEST] MITA_EVE_S4: 20 berkas -> hasil/harvest/MITA_EVE_S4/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor LOS — Lab (7.32x7.32 m, A-B 5.5 m) [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6010 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (891.3ms, peak 63KB)
+    Bob H-CAP: Done (887.6ms, peak 48KB)
+    Alice H-CAP signal: 4860 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (422.5ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (14627.9ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 6010
+    Bob success blocks:              [0, 11, 12, 13, 14, 19, 20, 22, 26, 27, 30, 39, 44, 51, 56, 58, 59, 65, 67, 74, 77, 83, 91, 99, 106, 107, 110, 116, 117, 118]
+    Alice ETRCP bits (filtered):     7680
+    Alice RO digest blob:            960 B
+    MR RO lengths:     {8: 1501, 16: 750, 32: 374, 64: 186}
+    MR bits:           8192
+    Combined pre-PA:   15872 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      1.942s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (449.6ms)
+    Bob combined pre-PA: 15872 bits
+    [σ_ss WARN] mismatch — Alice=a1af8c957fd26bb0, Bob=cb5ae228d3b0cfa4; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/IN_LAB1.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.889389  [PASS]
+      frequency             : 0.736877  [PASS]
+      block_frequency       : 0.250089  [PASS]
+      cusum_forward         : 0.873236  [PASS]
+      cusum_reverse         : 0.568970  [PASS]
+      runs                  : 0.664505  [PASS]
+      longest_runs          : 0.583552  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.889389  [PASS]
+      frequency             : 0.736877  [PASS]
+      block_frequency       : 0.250089  [PASS]
+      cusum_forward         : 0.873236  [PASS]
+      cusum_reverse         : 0.568970  [PASS]
+      runs                  : 0.664505  [PASS]
+      longest_runs          : 0.583552  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.989855 bit/bit  [PASS]
+    Min-entropy Bob:   0.989855 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: Indoor LOS — Lab (7.32x7.32 m, A-B 5.5 m)
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       15872
+    ETRCP bits:      7680
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       25.7597  [bits / (probing 596.65s + exec 19.51s)]
+  KGR (bit/sample):  3.2658
+  Pearson:           0.3844
+  Spearman:          0.4411
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.989855  [PASS]
+  Min-entropy Bob:   0.989855  [PASS]
+  Total time:        616.16s  (probing 596.65s + exec 19.51s)
+[HARVEST] IN_LAB1: 19 berkas -> hasil/harvest/IN_LAB1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor LOS — Corridor (A-B 11.68 m) [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6013 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (884.4ms, peak 63KB)
+    Bob H-CAP: Done (932.0ms, peak 48KB)
+    Alice H-CAP signal: 4863 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (431.9ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (19989.9ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 6013
+    Bob success blocks:              [0, 6, 28, 48, 91, 94]
+    Alice ETRCP bits (filtered):     1536
+    Alice RO digest blob:            192 B
+    MR RO lengths:     {8: 1502, 16: 750, 32: 374, 64: 186}
+    MR bits:           8192
+    Combined pre-PA:   9728 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      1.742s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (433.0ms)
+    Bob combined pre-PA: 9728 bits
+    [σ_ss WARN] mismatch — Alice=7482ae67e785cd15, Bob=eb5385f910b619f3; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/IN_KORIDOR.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.219637  [PASS]
+      frequency             : 0.208675  [PASS]
+      block_frequency       : 0.336943  [PASS]
+      cusum_forward         : 0.272218  [PASS]
+      cusum_reverse         : 0.108114  [PASS]
+      runs                  : 0.438381  [PASS]
+      longest_runs          : 0.022087  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.219637  [PASS]
+      frequency             : 0.208675  [PASS]
+      block_frequency       : 0.336943  [PASS]
+      cusum_forward         : 0.272218  [PASS]
+      cusum_reverse         : 0.108114  [PASS]
+      runs                  : 0.438381  [PASS]
+      longest_runs          : 0.022087  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.981727 bit/bit  [PASS]
+    Min-entropy Bob:   0.981727 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: Indoor LOS — Corridor (A-B 11.68 m)
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       9728
+    ETRCP bits:      1536
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       15.5270  [bits / (probing 601.85s + exec 24.67s)]
+  KGR (bit/sample):  2.0004
+  Pearson:           0.4014
+  Spearman:          0.3577
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.981727  [PASS]
+  Min-entropy Bob:   0.981727  [PASS]
+  Total time:        626.52s  (probing 601.85s + exec 24.67s)
+[HARVEST] IN_KORIDOR: 19 berkas -> hasil/harvest/IN_KORIDOR/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor NLOS — 1 wall (A-B 6.25 m) [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 5947 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (902.7ms, peak 63KB)
+    Bob H-CAP: Done (920.7ms, peak 48KB)
+    Alice H-CAP signal: 4650 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (426.2ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (16568.1ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 5947
+    Bob success blocks:              [2, 7, 10, 36, 43, 58, 68, 69]
+    Alice ETRCP bits (filtered):     2048
+    Alice RO digest blob:            256 B
+    MR RO lengths:     {8: 1485, 16: 742, 32: 370, 128: 91}
+    MR bits:           8192
+    Combined pre-PA:   10240 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      1.631s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (421.9ms)
+    Bob combined pre-PA: 10240 bits
+    [σ_ss WARN] mismatch — Alice=cb6d33091f2ed4e0, Bob=ad77bd09d2268275; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/IN_NLOS1.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.819377  [PASS]
+      frequency             : 0.100915  [PASS]
+      block_frequency       : 0.361644  [PASS]
+      cusum_forward         : 0.189807  [PASS]
+      cusum_reverse         : 0.163980  [PASS]
+      runs                  : 0.879719  [PASS]
+      longest_runs          : 0.354500  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.819377  [PASS]
+      frequency             : 0.100915  [PASS]
+      block_frequency       : 0.361644  [PASS]
+      cusum_forward         : 0.189807  [PASS]
+      cusum_reverse         : 0.163980  [PASS]
+      runs                  : 0.879719  [PASS]
+      longest_runs          : 0.354500  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.976800 bit/bit  [PASS]
+    Min-entropy Bob:   0.976800 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: Indoor NLOS — 1 wall (A-B 6.25 m)
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       10240
+    ETRCP bits:      2048
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       16.4353  [bits / (probing 601.87s + exec 21.18s)]
+  KGR (bit/sample):  2.2022
+  Pearson:           0.3635
+  Spearman:          0.3746
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.976800  [PASS]
+  Min-entropy Bob:   0.976800  [PASS]
+  Total time:        623.05s  (probing 601.87s + exec 21.18s)
+[HARVEST] IN_NLOS1: 19 berkas -> hasil/harvest/IN_NLOS1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor NLOS — 2 walls (A-B 10.87 m) [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 7022 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (907.2ms, peak 63KB)
+    Bob H-CAP: Done (968.0ms, peak 48KB)
+    Alice H-CAP signal: 6522 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (555.4ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (13793.1ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 7022
+    Bob success blocks:              [0, 19, 20, 22, 23, 24, 26, 28, 40, 43, 45, 47, 55, 57, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 72, 74, 75, 76, 79, 82, 83, 84, 86, 87, 89, 90, 91, 95, 96, 97, 98, 99, 102, 103, 105, 106, 107, 108, 109, 111, 112, 113, 117, 120, 122, 124, 125, 127, 128, 130, 131, 132, 133, 134, 137, 138]
+    Alice ETRCP bits (filtered):     17408
+    Alice RO digest blob:            2176 B
+    MR RO lengths:     {8: 1754, 16: 876, 32: 437, 64: 218}
+    MR bits:           8192
+    Combined pre-PA:   25600 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      2.201s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (504.5ms)
+    Bob combined pre-PA: 25600 bits
+    [σ_ss WARN] mismatch — Alice=38119c5ac71c2121, Bob=145d8a094162f67f; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/IN_NLOS2.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.883616  [PASS]
+      frequency             : 0.489095  [PASS]
+      block_frequency       : 0.551422  [PASS]
+      cusum_forward         : 0.543359  [PASS]
+      cusum_reverse         : 0.447819  [PASS]
+      runs                  : 0.392756  [PASS]
+      longest_runs          : 0.696406  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.883616  [PASS]
+      frequency             : 0.489095  [PASS]
+      block_frequency       : 0.551422  [PASS]
+      cusum_forward         : 0.543359  [PASS]
+      cusum_reverse         : 0.447819  [PASS]
+      runs                  : 0.392756  [PASS]
+      longest_runs          : 0.696406  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.988549 bit/bit  [PASS]
+    Min-entropy Bob:   0.988549 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: Indoor NLOS — 2 walls (A-B 10.87 m)
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       25600
+    ETRCP bits:      17408
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       35.4992  [bits / (probing 701.88s + exec 19.26s)]
+  KGR (bit/sample):  3.9252
+  Pearson:           0.4587
+  Spearman:          0.2187
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.988549  [PASS]
+  Min-entropy Bob:   0.988549  [PASS]
+  Total time:        721.14s  (probing 701.88s + exec 19.26s)
+[HARVEST] IN_NLOS2: 19 berkas -> hasil/harvest/IN_NLOS2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor LOS — Lab — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6252 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (922.6ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (891.3ms, peak 48KB)
+    Alice H-CAP signal: 6252 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (497.5ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (27353.1ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 6252
+    Eve success blocks:              [107]
+    Alice ETRCP bits (filtered):     256
+    Alice RO digest blob:            32 B
+    MR RO lengths:     {8: 1562, 16: 780, 32: 389, 64: 194}
+    MR bits:           8192
+    Combined pre-PA:   8448 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      1.691s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 6424 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (461.0ms)
+    Eve combined pre-PA: 8448 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: Indoor LOS — Lab — Eve
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8448
+    ETRCP bits:      256
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       13.4367  [bits / (probing 596.65s + exec 32.08s)]
+  KGR (bit/sample):  1.3512
+  Pearson:           0.0059
+  Spearman:          -0.0004
+  Total time:        628.73s  (probing 596.65s + exec 32.08s)
+[HARVEST] IN_EVE_LAB1: 20 berkas -> hasil/harvest/IN_EVE_LAB1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor LOS — Corridor — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6597 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (886.6ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (885.5ms, peak 48KB)
+    Alice H-CAP signal: 6100 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (509.0ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (11249.3ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 31232 bits
+    Alice raw RSSI samples (for MR): 6597
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     31232
+    Alice RO digest blob:            3904 B
+    MR RO lengths:     {8: 1648, 16: 823, 32: 411, 64: 205}
+    MR bits:           8192
+    Combined pre-PA:   39424 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      2.311s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 5699 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (435.5ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: Indoor LOS — Corridor — Eve
+============================================================
+  KDR (bit-level):   51.0376%  (MISMATCH)
+  Pre-PA bits:       39424
+    ETRCP bits:      31232
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       63.7536  [bits / (probing 601.85s + exec 16.53s)]
+  KGR (bit/sample):  6.4630
+  Pearson:           0.0226
+  Spearman:          0.0264
+  Total time:        618.38s  (probing 601.85s + exec 16.53s)
+[HARVEST] IN_EVE_KORIDOR: 20 berkas -> hasil/harvest/IN_EVE_KORIDOR/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor NLOS — 1 wall — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6275 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (924.3ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (873.5ms, peak 48KB)
+    Alice H-CAP signal: 5900 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (469.8ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (15933.8ms, peak 12KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 6275
+    Eve success blocks:              [15, 44]
+    Alice ETRCP bits (filtered):     512
+    Alice RO digest blob:            64 B
+    MR RO lengths:     {8: 1567, 16: 783, 32: 391, 64: 195}
+    MR bits:           8192
+    Combined pre-PA:   8704 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      1.618s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 5013 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (423.4ms)
+    Eve combined pre-PA: 8704 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: Indoor NLOS — 1 wall — Eve
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8704
+    ETRCP bits:      512
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       13.9851  [bits / (probing 601.87s + exec 20.51s)]
+  KGR (bit/sample):  1.4753
+  Pearson:           0.0177
+  Spearman:          0.0182
+  Total time:        622.38s  (probing 601.87s + exec 20.51s)
+[HARVEST] IN_EVE_NLOS1: 20 berkas -> hasil/harvest/IN_EVE_NLOS1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+======================================================================
+SCENARIO: Indoor NLOS — 2 walls — Eve [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 8176 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (886.3ms, peak 63KB)
+    Eve (Bob SSH) H-CAP: Done (929.9ms, peak 48KB)
+    Alice H-CAP signal: 7276 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (587.3ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (23206.5ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 8176
+    Eve success blocks:              [7, 9, 12, 13, 25, 32, 36, 43, 56, 64, 67, 68, 69, 82, 83, 84, 85, 87, 95, 96, 97, 105, 106, 107, 113, 116, 117, 119, 122, 124, 126, 137, 145, 147, 148, 155, 158, 159]
+    Alice ETRCP bits (filtered):     9728
+    Alice RO digest blob:            1216 B
+    MR RO lengths:     {8: 2043, 16: 1021, 64: 254, 128: 126}
+    MR bits:           8192
+    Combined pre-PA:   17920 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      2.768s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 11709 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (774.0ms)
+    Eve combined pre-PA: 17920 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: Indoor NLOS — 2 walls — Eve
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       17920
+    ETRCP bits:      9728
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       24.5019  [bits / (probing 701.88s + exec 29.49s)]
+  KGR (bit/sample):  2.4629
+  Pearson:           -0.0053
+  Spearman:          -0.0562
+  Total time:        731.37s  (probing 701.88s + exec 29.49s)
+[HARVEST] IN_EVE_NLOS2: 20 berkas -> hasil/harvest/IN_EVE_NLOS2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+AULIA_S1           BOB   0.0000%  8704           69.8637      16.9339      136        0.4207     0.5126     YES
+AULIA_S2           BOB   0.0000%  9728           80.5666      8.5936       136        0.8243     0.8041     YES
+AULIA_S3           BOB   0.0000%  8704           74.4861      9.1718       136        0.7514     0.7382     YES
+MITA_S1            BOB   0.0000%  9728           77.1541      10.6784      136        0.7049     0.7311     YES
+MITA_S2            BOB   0.0000%  8704           69.2172      10.8800      136        0.8288     0.8097     YES
+MITA_S3            BOB   0.0000%  8960           71.5399      13.7846      136        0.6751     0.6689     YES
+MITA_S4            BOB   0.0000%  8960           71.0273      9.9556       136        0.2523     0.2751     YES
+AULIA_EVE_S1       EVE   49.4751% 12032          93.5490      8.4554       136        -0.1573    -0.1561    NO
+AULIA_EVE_S2       EVE   50.6958% 10496          87.5233      12.4804      136        -0.0579    -0.038     NO
+AULIA_EVE_S3       EVE   49.6582% 11264          95.1065      9.5296       136        0.1346     0.2379     NO
+MITA_EVE_S1        EVE   0.0000%  8960           70.0773      7.4357       136        0.0982     0.1161     YES
+MITA_EVE_S2        EVE   0.0000%  8448           66.2512      9.2126       136        0.0305     0.0397     YES
+MITA_EVE_S3        EVE   49.9878% 13056          102.6636     13.7287      136        -0.0321    -0.0731    NO
+MITA_EVE_S4        EVE   50.1831% 12544          99.1391      15.1681      136        -0.0503    -0.0514    NO
+IN_LAB1            BOB   0.0000%  15872          25.7597      3.2658       136        0.3844     0.4411     YES
+IN_KORIDOR         BOB   0.0000%  9728           15.5270      2.0004       136        0.4014     0.3577     YES
+IN_NLOS1           BOB   0.0000%  10240          16.4353      2.2022       136        0.3635     0.3746     YES
+IN_NLOS2           BOB   0.0000%  25600          35.4992      3.9252       136        0.4587     0.2187     YES
+IN_EVE_LAB1        EVE   0.0000%  8448           13.4367      1.3512       136        0.0059     -0.0004    YES
+IN_EVE_KORIDOR     EVE   51.0376% 39424          63.7536      6.4630       136        0.0226     0.0264     NO
+IN_EVE_NLOS1       EVE   0.0000%  8704           13.9851      1.4753       136        0.0177     0.0182     YES
+IN_EVE_NLOS2       EVE   0.0000%  17920          24.5019      2.4629       136        -0.0053    -0.0562    YES
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+
+
+================================================================================
+ANALISIS KEAMANAN — Eve Attack Simulation
+================================================================================
+  Skenario Eve           KDR Eve%     Pre-PA bits    Hasil
+  ------------------------------------------------------------
+  AULIA_EVE_S1           49.4751%      12032          AMAN (Eve gagal)
+  AULIA_EVE_S2           50.6958%      10496          AMAN (Eve gagal)
+  AULIA_EVE_S3           49.6582%      11264          AMAN (Eve gagal)
+  MITA_EVE_S1            0.0000%      8960           AMAN (Eve gagal)
+  MITA_EVE_S2            0.0000%      8448           AMAN (Eve gagal)
+  MITA_EVE_S3            49.9878%      13056          AMAN (Eve gagal)
+  MITA_EVE_S4            50.1831%      12544          AMAN (Eve gagal)
+  IN_EVE_LAB1            0.0000%      8448           AMAN (Eve gagal)
+  IN_EVE_KORIDOR         51.0376%      39424          AMAN (Eve gagal)
+  IN_EVE_NLOS1           0.0000%      8704           AMAN (Eve gagal)
+  IN_EVE_NLOS2           0.0000%      17920          AMAN (Eve gagal)
+  Kondisi                        Target                 Hasil                  Status
+  ------------------------------------------------------------------------------
+  1. KDR Mita                    < 1%                   0.0000%                PASS
+  1. KDR Aulia                   < 5%                   0.0000%                PASS
+  2. Key length Mita             >= 500 bit             8704 bit               PASS
+  2. Key length Aulia            >= 200 bit             8704 bit               PASS
+  3. NIST Alice                  PASS                   PASS                   PASS
+  3. NIST Bob                    PASS                   PASS                   PASS
+  3. Min-entropy                 > 0.9                  ~0.95+ HMAC-SHA256     PERLU UKUR
+  4. Overhead                    < 300 bit              136 bit                PASS
+  5. Pearson/Spearman            > No1-No4 baseline     lihat tabel            PERLU UKUR
+  6. KGR bit/s (min)             >= 48.78               15.5270                FAIL
+  6. KGR bit/sample              >= 6.0 (Mita)          2.0004                 PERLU UKUR
+  7. Key Match                   100% all scenarios     ALL MATCH              PASS
+  8. Novelty                     Belum dipublikasi      CONFIRMED (Consensus MCP) PASS
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+  Jumlah skenario sah : 11
+  Kunci unik          : 11
+  Status              : SEMUA UNIK [OK]
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Sah (Alice <-> Bob):
+  Skenario           Alice Key (32 hex)...                Bob Key (32 hex)...                  Status
+  ------------------------------------------------------------------------------------------------
+  AULIA_S1           c2e5eaae36512ede1e63f0e2a9754c0d...  c2e5eaae36512ede1e63f0e2a9754c0d...  MATCH [OK]
+  AULIA_S2           ed15a78711775897251997e07b6fc8f2...  ed15a78711775897251997e07b6fc8f2...  MATCH [OK]
+  AULIA_S3           35ce152e2491b1cf8d9a74d34edbbcc6...  35ce152e2491b1cf8d9a74d34edbbcc6...  MATCH [OK]
+  MITA_S1            d978148522a9e7a3bb01ea382b89b88e...  d978148522a9e7a3bb01ea382b89b88e...  MATCH [OK]
+  MITA_S2            331b3a8f08b0ced3d0ad06668c507e34...  331b3a8f08b0ced3d0ad06668c507e34...  MATCH [OK]
+  MITA_S3            11367b987009af44c75c92b32eaf038c...  11367b987009af44c75c92b32eaf038c...  MATCH [OK]
+  MITA_S4            6e47adb788e4118e1c0df2b3f3453b9b...  6e47adb788e4118e1c0df2b3f3453b9b...  MATCH [OK]
+  IN_LAB1            835c6f37584c9c1e6fea3b8959db874c...  835c6f37584c9c1e6fea3b8959db874c...  MATCH [OK]
+  IN_KORIDOR         6b64c918929d537d8c891565fc5a76d5...  6b64c918929d537d8c891565fc5a76d5...  MATCH [OK]
+  IN_NLOS1           79db6897c8a708c89b11fa8972b421d1...  79db6897c8a708c89b11fa8972b421d1...  MATCH [OK]
+  IN_NLOS2           eba9e483f364427cdf130a16de8e89ad...  eba9e483f364427cdf130a16de8e89ad...  MATCH [OK]
+
+  Skenario Eve vs Skenario Sah (kunci HARUS berbeda):
+  Skenario Eve           Eve Key (32 hex)...                  Legit Key (32 hex)...                Verdict
+  ----------------------------------------------------------------------------------------------------
+  AULIA_EVE_S1           4f27b2229c46e20ff79cd37ba3e282f2...  c2e5eaae36512ede1e63f0e2a9754c0d...  BERBEDA [AMAN]
+  AULIA_EVE_S2           35029ea9c98e10c5fe11de01370a3589...  ed15a78711775897251997e07b6fc8f2...  BERBEDA [AMAN]
+  AULIA_EVE_S3           2cbec74fc4009d7812ba01b018629246...  35ce152e2491b1cf8d9a74d34edbbcc6...  BERBEDA [AMAN]
+  MITA_EVE_S1            56e9ecfe4c42cdc058b41a30508270d5...  d978148522a9e7a3bb01ea382b89b88e...  BERBEDA [AMAN]
+  MITA_EVE_S2            ef2f84502c3c2487cb893fea296d98db...  331b3a8f08b0ced3d0ad06668c507e34...  BERBEDA [AMAN]
+  MITA_EVE_S3            2fced3c3909c3a9358543b6803e9e48a...  11367b987009af44c75c92b32eaf038c...  BERBEDA [AMAN]
+  MITA_EVE_S4            2f966ef6dad50108998e95f80176a6ac...  6e47adb788e4118e1c0df2b3f3453b9b...  BERBEDA [AMAN]
+  IN_EVE_LAB1            159ebd03c5e5d39c8281dd641c697ef6...  835c6f37584c9c1e6fea3b8959db874c...  BERBEDA [AMAN]
+  IN_EVE_KORIDOR         26fe4411c58af5e14257b10cacc94a2e...  6b64c918929d537d8c891565fc5a76d5...  BERBEDA [AMAN]
+  IN_EVE_NLOS1           5c97df834d6afc9cc2861bd77ad7b174...  79db6897c8a708c89b11fa8972b421d1...  BERBEDA [AMAN]
+  IN_EVE_NLOS2           356b3cfe6897582f5a8742bfb3d46da1...  eba9e483f364427cdf130a16de8e89ad...  BERBEDA [AMAN]
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

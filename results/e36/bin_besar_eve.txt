@@ -1,0 +1,34 @@
+
+=== bin 32 sampel (3.2 s indoor, 8 bin = 256 sampel/ronde) ===
+S      R  M Bob   yield  Cayley  raw/RO  d<=1(rec)  d=2(rec)  d>=3(rec) identitas
+A1E    3      0    0.0%   10.33    5.00       0(0)      0(0)       3(0)         0
+A2E    0
+A3E    2      0    0.0%   11.50    4.00       0(0)      0(0)       2(0)         0
+B1E    4      0    0.0%   11.50    5.25       0(0)      0(0)       4(0)         0
+B2E    3      0    0.0%   11.00    6.00       0(0)      0(0)       3(0)         0
+B3E    3      0    0.0%   10.67    5.33       0(0)      0(0)       3(0)         0
+B4E    2      0    0.0%   12.00    6.50       0(0)      0(0)       2(0)         0
+CE    20      2   10.0%    6.95    5.60       2(2)      1(0)      17(0)         8
+DE     8      0    0.0%   11.62    5.75       0(0)      0(0)       8(0)         0
+EE    11      0    0.0%   10.91    5.73       0(0)      0(0)      11(0)         0
+FE    22      3   13.6%    7.27    5.23       3(3)      1(0)      18(0)         9
+  outdoor  R=17   M=0    (0.0%)  Cayley mean 11.12  raw/RO 5.35  d<=1 0 rec 0  d=2 0 rec 0  d>=3 17 rec 0  identitas 0
+  indoor   R=61   M=5    (8.2%)  Cayley mean 8.39  raw/RO 5.51  d<=1 5 rec 5  d=2 2 rec 0  d>=3 54 rec 0  identitas 17
+  all      R=78   M=5    (6.4%)  Cayley mean 8.99  raw/RO 5.47  d<=1 5 rec 5  d=2 2 rec 0  d>=3 71 rec 0  identitas 17
+
+=== bin 64 sampel (6.4 s indoor, 8 bin = 512 sampel/ronde) ===
+S      R  M Bob   yield  Cayley  raw/RO  d<=1(rec)  d=2(rec)  d>=3(rec) identitas
+A1E    1      0    0.0%   12.00    6.00       0(0)      0(0)       1(0)         0
+A2E    0
+A3E    1      0    0.0%   11.00    4.00       0(0)      0(0)       1(0)         0
+B1E    2      0    0.0%   11.50    6.50       0(0)      0(0)       2(0)         0
+B2E    1      0    0.0%   12.00    6.00       0(0)      0(0)       1(0)         0
+B3E    1      0    0.0%   11.00    6.00       0(0)      0(0)       1(0)         0
+B4E    1      0    0.0%   10.00    6.00       0(0)      0(0)       1(0)         0
+CE    11      2   18.2%    4.27    5.27       2(2)      2(0)       7(0)         6
+DE     4      0    0.0%    9.25    4.25       0(0)      0(0)       4(0)         0
+EE     6      0    0.0%    9.33    5.67       0(0)      0(0)       6(0)         0
+FE    12      3   25.0%    5.92    5.58       3(3)      0(0)       9(0)         6
+  outdoor  R=7    M=0    (0.0%)  Cayley mean 11.29  raw/RO 5.86  d<=1 0 rec 0  d=2 0 rec 0  d>=3 7 rec 0  identitas 0
+  indoor   R=33   M=5    (15.2%)  Cayley mean 6.39  raw/RO 5.33  d<=1 5 rec 5  d=2 2 rec 0  d>=3 26 rec 0  identitas 12
+  all      R=40   M=5    (12.5%)  Cayley mean 7.25  raw/RO 5.42  d<=1 5 rec 5  d=2 2 rec 0  d>=3 33 rec 0  identitas 12

@@ -1,0 +1,7 @@
+RE IN_KORIDOR  RE0_seperti_hidup  N= 5958   37.3s
+RE IN_KORIDOR  RE1_pi_off         N= 5958   82.7s
+RE IN_KORIDOR  RE2_tepi_off       N= 5809   29.1s
+RE IN_KORIDOR  RE3_tanpa_ma       N= 5958   22.8s
+PF IN_KORIDOR  PF0_setia_paper  jendela= 20  314.4s
+PF IN_KORIDOR  PF1_pi_off       jendela= 20  268.3s
+tersimpan <ALICE_BASE>/hasil/baseline_r2/No3/no3_per_kunci_p6.csv

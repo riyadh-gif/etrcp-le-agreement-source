@@ -1,0 +1,21 @@
+Seri pada fitur terkuantisasi dan RO identitas, per kampanye x kondisi (ronde Alice)
+kampanye kond     n  aq semua seri  tq semua seri median #aq median #tq  RO1=id  RO2=id  A&B 4 RO=id amp rerata
+outdoor  ON      94           0.0%           0.0%          5          6    1.1%    1.1%         0.0%      42.00
+outdoor  OFF     94           4.3%          38.3%          2          2    9.6%   50.0%         1.1%       4.43
+indoor   ON     420           0.0%           0.0%          5          6    0.5%    0.5%         0.0%      41.67
+indoor   OFF    420          51.9%          75.7%          1          1   58.6%   84.0%        45.5%       2.29
+
+Per sesi, kondisi OFF: fraksi ronde dengan keempat RO (Alice dan Bob) = identitas
+  A1  1/6
+  A2  0/12
+  A3  0/10
+  B1  0/19
+  B2  0/16
+  B3  0/13
+  B4  0/18
+  C   83/98
+  D   3/98
+  E   4/93
+  F   101/131
+
+Artefak: <ALICE_BASE>/hasil/ablasi_dither_layer1/seri.csv

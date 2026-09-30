@@ -1,0 +1,27 @@
+=== channel probe scenario ===
+run id      : Koridor
+host / role : charlie / sniffer
+monitor     : snif0
+iface / ip  : wlan1 / n/a
+peer        : n/a
+ssid / chan : (passive) / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on snif0
+pcap        : /tmp/channelprobe/Koridor_charlie_sniffer.pcapng
+csv         : /tmp/channelprobe/Koridor_charlie_sniffer.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 106008
+icmp rows csv  : 12296
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 12296 (echo request 6597, echo reply 5699)
+retries        : 2609
+rssi dBm (rx)  : min -68 / mean -42.31 / max -16  (n=12296 of 12296; own TX carries no RSSI)
+datarates Mbps : 5.5(x314) 1(x3) 2(x189) 11(x715) 24(x73) 36(x5472) 48(x212) 54(x5318) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 127.56 / min 26.49 / max 1219.63
+achieved rate  : 7.839 pps (requested 10.0) over 4712 gaps
+
+--- ping result ---

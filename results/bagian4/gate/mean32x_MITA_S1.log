@@ -1,0 +1,155 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Testing SSH to Bob...
+  Connection OK
+
+[SETUP] Verifying Bob environment...
+  Done
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: MITA Skenario 1 [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1211 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (960.8ms, peak 64KB)
+    Bob H-CAP: Done (971.0ms, peak 49KB)
+    Alice H-CAP signal: 911 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (205.3ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (388.1ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+    [R1.6 MAC OK B2A] bob_decapsulation_results.csv authenticated
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 1211
+    Bob success blocks:              [7]
+    Alice ETRCP bits (filtered):     256
+    Alice RO digest blob:            32 B
+    MR RO lengths:     {8: 301, 16: 150, 64: 36, 128: 17}
+    MR bits:           8192
+    Combined pre-PA:   8448 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.495s
+    Session metadata sent: 136 bit
+    [R1.6 MAC A2B] transcript tag sent: 128 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (211.3ms)
+    Bob combined pre-PA: 8448 bits
+    [σ_ss WARN] mismatch — Alice=0ead77258e4c57f0, Bob=e82a3e6509670197; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/MITA_S1.json)
+    [R1.6] k_i stored for next round (session_state/MITA_S1_k.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.411252  [PASS]
+      frequency             : 0.663422  [PASS]
+      block_frequency       : 0.358267  [PASS]
+      cusum_forward         : 0.954127  [PASS]
+      cusum_reverse         : 0.589084  [PASS]
+      runs                  : 0.600066  [PASS]
+      longest_runs          : 0.736436  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.411252  [PASS]
+      frequency             : 0.663422  [PASS]
+      block_frequency       : 0.358267  [PASS]
+      cusum_forward         : 0.954127  [PASS]
+      cusum_reverse         : 0.589084  [PASS]
+      runs                  : 0.600066  [PASS]
+      longest_runs          : 0.736436  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.993185 bit/bit  [PASS]
+    Min-entropy Bob:   0.993185 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: MITA Skenario 1
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       8448
+    ETRCP bits:      256
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       68.4866  [bits / (probing 119.89s + exec 3.46s)]
+  KGR (bit/sample):  9.2733
+  Pearson:           0.7049
+  Spearman:          0.7311
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.993185  [PASS]
+  Min-entropy Bob:   0.993185  [PASS]
+  Total time:        123.35s  (probing 119.89s + exec 3.46s)
+[HARVEST] MITA_S1: 21 berkas -> hasil/harvest/MITA_S1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+MITA_S1            BOB   0.0000%  8448           68.4866      9.2733       136        0.7049     0.7311     YES
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+  Kondisi                        Target                 Hasil                  Status
+  ------------------------------------------------------------------------------
+  1. KDR Mita                    < 1%                   0.0000%                PASS
+  1. KDR Aulia                   < 5%                   N/A                    FAIL
+  2. Key length Mita             >= 500 bit             8448 bit               PASS
+  2. Key length Aulia            >= 200 bit             N/A                    FAIL
+  3. NIST Alice                  PASS                   PASS                   PASS
+  3. NIST Bob                    PASS                   PASS                   PASS
+  3. Min-entropy                 > 0.9                  ~0.95+ HMAC-SHA256     PERLU UKUR
+  4. Overhead                    < 300 bit              136 bit                PASS
+  5. Pearson/Spearman            > No1-No4 baseline     lihat tabel            PERLU UKUR
+  6. KGR bit/s (min)             >= 48.78               68.4866                PASS
+  6. KGR bit/sample              >= 6.0 (Mita)          9.2733                 PERLU UKUR
+  7. Key Match                   100% all scenarios     ALL MATCH              PASS
+  8. Novelty                     Belum dipublikasi      CONFIRMED (Consensus MCP) PASS
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+  Jumlah skenario sah : 1
+  Kunci unik          : 1
+  Status              : SEMUA UNIK [OK]
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Sah (Alice <-> Bob):
+  Skenario           Alice Key (32 hex)...                Bob Key (32 hex)...                  Status
+  ------------------------------------------------------------------------------------------------
+  MITA_S1            3a1038e28fa4f8f76f7990d5ba64e232...  3a1038e28fa4f8f76f7990d5ba64e232...  MATCH [OK]
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

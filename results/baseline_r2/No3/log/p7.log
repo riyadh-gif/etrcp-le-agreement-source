@@ -1,0 +1,7 @@
+RE IN_NLOS1    RE0_seperti_hidup  N= 5931   43.1s
+RE IN_NLOS1    RE1_pi_off         N= 5931   81.7s
+RE IN_NLOS1    RE2_tepi_off       N= 5782   16.6s
+RE IN_NLOS1    RE3_tanpa_ma       N= 5931   25.2s
+PF IN_NLOS1    PF0_setia_paper  jendela= 20  303.4s
+PF IN_NLOS1    PF1_pi_off       jendela= 20  240.6s
+tersimpan <ALICE_BASE>/hasil/baseline_r2/No3/no3_per_kunci_p7.csv

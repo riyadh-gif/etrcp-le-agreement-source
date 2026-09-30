@@ -1,0 +1,155 @@
+  hidup_137 A1: R=6 M=2 pub-50=1 know-50=1 id=0
+  hidup_137 A2: R=12 M=6 pub-50=1 know-50=1 id=0
+  hidup_137 A3: R=10 M=2 pub-50=1 know-50=1 id=0
+  hidup_137 B1: R=19 M=6 pub-50=3 know-50=3 id=1
+  hidup_137 B2: R=16 M=2 pub-50=3 know-50=3 id=0
+  hidup_137 B3: R=13 M=3 pub-50=0 know-50=0 id=0
+  hidup_137 B4: R=18 M=3 pub-50=4 know-50=4 id=0
+  hidup_137 C: R=98 M=30 pub-50=35 know-50=35 id=1
+  hidup_137 D: R=98 M=6 pub-50=10 know-50=10 id=1
+  hidup_137 E: R=93 M=8 pub-50=9 know-50=9 id=0
+  hidup_137 F: R=131 M=68 pub-50=70 know-50=70 id=0
+== hidup_137          outdoor  R=94   M=24   | Cayley mean 3.47  d<=1 18 (rec 18)  d=2 13 (rec 6)  d>=3 48 (rec 0) | publik137: -50 13 kisi 17 | tahu-seed: -50 13 kisi 17 | identitas 1
+== hidup_137          indoor   R=420  M=112  | Cayley mean 3.55  d<=1 96 (rec 96)  d=2 60 (rec 16)  d>=3 221 (rec 0) | publik137: -50 124 kisi 200 | tahu-seed: -50 124 kisi 200 | identitas 2
+== hidup_137          all      R=514  M=136  | Cayley mean 3.54  d<=1 114 (rec 114)  d=2 73 (rec 22)  d>=3 269 (rec 0) | publik137: -50 137 kisi 217 | tahu-seed: -50 137 kisi 217 | identitas 3
+  hidup_137 A1E: R=15 M=0 pub-50=1 know-50=1 id=0
+  hidup_137 A2E: R=9 M=0 pub-50=1 know-50=1 id=0
+  hidup_137 A3E: R=12 M=0 pub-50=0 know-50=0 id=0
+  hidup_137 B1E: R=24 M=3 pub-50=5 know-50=5 id=0
+  hidup_137 B2E: R=19 M=1 pub-50=1 know-50=1 id=0
+  hidup_137 B3E: R=19 M=0 pub-50=2 know-50=2 id=0
+  hidup_137 B4E: R=17 M=0 pub-50=4 know-50=4 id=0
+  hidup_137 CE: R=125 M=1 pub-50=2 know-50=2 id=0
+  hidup_137 DE: R=122 M=0 pub-50=9 know-50=9 id=0
+  hidup_137 EE: R=118 M=2 pub-50=1 know-50=1 id=0
+  hidup_137 FE: R=146 M=38 pub-50=70 know-50=70 id=0
+== hidup_137          outdoor  R=115  M=4    | Cayley mean 6.47  d<=1 3 (rec 3)  d=2 1 (rec 1)  d>=3 91 (rec 0) | publik137: -50 14 kisi 17 | tahu-seed: -50 14 kisi 17 | identitas 0
+== hidup_137          indoor   R=511  M=41   | Cayley mean 4.68  d<=1 35 (rec 35)  d=2 52 (rec 6)  d>=3 296 (rec 0) | publik137: -50 82 kisi 132 | tahu-seed: -50 82 kisi 132 | identitas 0
+== hidup_137          all      R=626  M=45   | Cayley mean 5.04  d<=1 38 (rec 38)  d=2 53 (rec 7)  d>=3 387 (rec 0) | publik137: -50 96 kisi 149 | tahu-seed: -50 96 kisi 149 | identitas 0
+  skalar_x10 A1: R=6 M=0 pub-50=1 know-50=1 id=1
+  skalar_x10 A2: R=12 M=2 pub-50=1 know-50=1 id=1
+  skalar_x10 A3: R=10 M=2 pub-50=0 know-50=0 id=0
+  skalar_x10 B1: R=19 M=0 pub-50=1 know-50=1 id=1
+  skalar_x10 B2: R=16 M=1 pub-50=0 know-50=0 id=0
+  skalar_x10 B3: R=13 M=0 pub-50=0 know-50=0 id=0
+  skalar_x10 B4: R=18 M=0 pub-50=0 know-50=0 id=0
+  skalar_x10 C: R=98 M=0 pub-50=2 know-50=2 id=2
+  skalar_x10 D: R=98 M=0 pub-50=2 know-50=2 id=2
+  skalar_x10 E: R=93 M=0 pub-50=0 know-50=0 id=0
+  skalar_x10 F: R=131 M=0 pub-50=1 know-50=1 id=1
+== skalar_x10         outdoor  R=94   M=5    | Cayley mean 8.48  d<=1 2 (rec 2)  d=2 4 (rec 3)  d>=3 73 (rec 0) | publik137: -50 3 kisi 3 | tahu-seed: -50 3 kisi 3 | identitas 3
+== skalar_x10         indoor   R=420  M=0    | Cayley mean 10.34  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 377 (rec 0) | publik137: -50 5 kisi 5 | tahu-seed: -50 5 kisi 5 | identitas 5
+== skalar_x10         all      R=514  M=5    | Cayley mean 10.02  d<=1 2 (rec 2)  d=2 4 (rec 3)  d>=3 450 (rec 0) | publik137: -50 8 kisi 8 | tahu-seed: -50 8 kisi 8 | identitas 8
+  seed_kprev A1: R=6 M=1 pub-50=1 know-50=2 id=0
+  seed_kprev A2: R=12 M=3 pub-50=0 know-50=2 id=0
+  seed_kprev A3: R=10 M=2 pub-50=0 know-50=1 id=1
+  seed_kprev B1: R=19 M=3 pub-50=1 know-50=3 id=1
+  seed_kprev B2: R=16 M=4 pub-50=0 know-50=0 id=0
+  seed_kprev B3: R=13 M=2 pub-50=0 know-50=3 id=0
+  seed_kprev B4: R=18 M=3 pub-50=0 know-50=1 id=0
+  seed_kprev C: R=98 M=32 pub-50=1 know-50=51 id=1
+  seed_kprev D: R=98 M=4 pub-50=1 know-50=13 id=1
+  seed_kprev E: R=93 M=6 pub-50=0 know-50=16 id=0
+  seed_kprev F: R=131 M=56 pub-50=0 know-50=64 id=0
+== seed_kprev         outdoor  R=94   M=18   | Cayley mean 3.67  d<=1 15 (rec 15)  d=2 7 (rec 3)  d>=3 57 (rec 0) | publik137: -50 2 kisi 2 | tahu-seed: -50 12 kisi 17 | identitas 2
+== seed_kprev         indoor   R=420  M=98   | Cayley mean 3.61  d<=1 89 (rec 89)  d=2 54 (rec 9)  d>=3 234 (rec 0) | publik137: -50 2 kisi 2 | tahu-seed: -50 144 kisi 200 | identitas 2
+== seed_kprev         all      R=514  M=116  | Cayley mean 3.62  d<=1 104 (rec 104)  d=2 61 (rec 12)  d>=3 291 (rec 0) | publik137: -50 4 kisi 4 | tahu-seed: -50 156 kisi 217 | identitas 4
+  seed_kprev A1E: R=15 M=0 pub-50=0 know-50=1 id=0
+  seed_kprev A2E: R=9 M=0 pub-50=0 know-50=2 id=0
+  seed_kprev A3E: R=12 M=0 pub-50=0 know-50=0 id=0
+  seed_kprev B1E: R=24 M=1 pub-50=0 know-50=3 id=0
+  seed_kprev B2E: R=19 M=0 pub-50=0 know-50=2 id=0
+  seed_kprev B3E: R=19 M=0 pub-50=0 know-50=1 id=0
+  seed_kprev B4E: R=17 M=0 pub-50=0 know-50=0 id=0
+  seed_kprev CE: R=125 M=3 pub-50=0 know-50=2 id=0
+  seed_kprev DE: R=122 M=3 pub-50=0 know-50=6 id=0
+  seed_kprev EE: R=118 M=1 pub-50=0 know-50=1 id=0
+  seed_kprev FE: R=146 M=47 pub-50=0 know-50=58 id=0
+== seed_kprev         outdoor  R=115  M=1    | Cayley mean 6.35  d<=1 1 (rec 1)  d=2 2 (rec 0)  d>=3 92 (rec 0) | publik137: -50 0 kisi 0 | tahu-seed: -50 9 kisi 19 | identitas 0
+== seed_kprev         indoor   R=511  M=54   | Cayley mean 4.63  d<=1 50 (rec 50)  d=2 44 (rec 4)  d>=3 289 (rec 0) | publik137: -50 0 kisi 0 | tahu-seed: -50 67 kisi 131 | identitas 0
+== seed_kprev         all      R=626  M=55   | Cayley mean 4.97  d<=1 51 (rec 51)  d=2 46 (rec 4)  d>=3 381 (rec 0) | publik137: -50 0 kisi 0 | tahu-seed: -50 76 kisi 150 | identitas 0
+  seed_9001 A1: R=6 M=1 pub-50=0 know-50=1 id=0
+  seed_9001 A2: R=12 M=4 pub-50=0 know-50=1 id=0
+  seed_9001 A3: R=10 M=3 pub-50=0 know-50=1 id=0
+  seed_9001 B1: R=19 M=3 pub-50=1 know-50=3 id=1
+  seed_9001 B2: R=16 M=3 pub-50=0 know-50=1 id=0
+  seed_9001 B3: R=13 M=2 pub-50=0 know-50=1 id=0
+  seed_9001 B4: R=18 M=5 pub-50=0 know-50=5 id=0
+  seed_9001 C: R=98 M=31 pub-50=1 know-50=48 id=1
+  seed_9001 D: R=98 M=2 pub-50=1 know-50=6 id=1
+  seed_9001 E: R=93 M=1 pub-50=0 know-50=14 id=0
+  seed_9001 F: R=131 M=69 pub-50=0 know-50=61 id=0
+== seed_9001          outdoor  R=94   M=21   | Cayley mean 3.87  d<=1 13 (rec 13)  d=2 13 (rec 8)  d>=3 53 (rec 0) | publik137: -50 1 kisi 1 | tahu-seed: -50 13 kisi 19 | identitas 1
+== seed_9001          indoor   R=420  M=103  | Cayley mean 3.60  d<=1 90 (rec 90)  d=2 68 (rec 13)  d>=3 219 (rec 0) | publik137: -50 2 kisi 2 | tahu-seed: -50 129 kisi 196 | identitas 2
+== seed_9001          all      R=514  M=124  | Cayley mean 3.65  d<=1 103 (rec 103)  d=2 81 (rec 21)  d>=3 272 (rec 0) | publik137: -50 3 kisi 3 | tahu-seed: -50 142 kisi 215 | identitas 3
+  aditif_0.5_137 A1: R=6 M=1 pub-50=1 know-50=1 id=1
+  aditif_0.5_137 A2: R=12 M=0 pub-50=1 know-50=1 id=1
+  aditif_0.5_137 A3: R=10 M=1 pub-50=2 know-50=2 id=2
+  aditif_0.5_137 B1: R=19 M=2 pub-50=2 know-50=2 id=2
+  aditif_0.5_137 B2: R=16 M=1 pub-50=7 know-50=7 id=7
+  aditif_0.5_137 B3: R=13 M=3 pub-50=3 know-50=3 id=3
+  aditif_0.5_137 B4: R=18 M=2 pub-50=3 know-50=3 id=3
+  aditif_0.5_137 C: R=98 M=77 pub-50=85 know-50=85 id=85
+  aditif_0.5_137 D: R=98 M=7 pub-50=17 know-50=17 id=17
+  aditif_0.5_137 E: R=93 M=4 pub-50=26 know-50=26 id=26
+  aditif_0.5_137 F: R=131 M=90 pub-50=113 know-50=113 id=113
+== aditif_0.5_137     outdoor  R=94   M=10   | Cayley mean 5.71  d<=1 9 (rec 9)  d=2 4 (rec 1)  d>=3 66 (rec 0) | publik137: -50 19 kisi 19 | tahu-seed: -50 19 kisi 19 | identitas 19
+== aditif_0.5_137     indoor   R=420  M=178  | Cayley mean 3.68  d<=1 178 (rec 178)  d=2 14 (rec 0)  d>=3 185 (rec 0) | publik137: -50 241 kisi 241 | tahu-seed: -50 241 kisi 241 | identitas 241
+== aditif_0.5_137     all      R=514  M=188  | Cayley mean 4.03  d<=1 187 (rec 187)  d=2 18 (rec 1)  d>=3 251 (rec 0) | publik137: -50 260 kisi 260 | tahu-seed: -50 260 kisi 260 | identitas 260
+  aditif_1.0_137 A1: R=6 M=0 pub-50=1 know-50=1 id=1
+  aditif_1.0_137 A2: R=12 M=0 pub-50=1 know-50=1 id=1
+  aditif_1.0_137 A3: R=10 M=0 pub-50=1 know-50=1 id=1
+  aditif_1.0_137 B1: R=19 M=3 pub-50=3 know-50=3 id=3
+  aditif_1.0_137 B2: R=16 M=1 pub-50=3 know-50=3 id=3
+  aditif_1.0_137 B3: R=13 M=1 pub-50=2 know-50=2 id=2
+  aditif_1.0_137 B4: R=18 M=1 pub-50=3 know-50=3 id=3
+  aditif_1.0_137 C: R=98 M=62 pub-50=78 know-50=78 id=78
+  aditif_1.0_137 D: R=98 M=6 pub-50=16 know-50=16 id=16
+  aditif_1.0_137 E: R=93 M=5 pub-50=26 know-50=26 id=26
+  aditif_1.0_137 F: R=131 M=82 pub-50=111 know-50=111 id=112
+== aditif_1.0_137     outdoor  R=94   M=6    | Cayley mean 5.47  d<=1 6 (rec 6)  d=2 4 (rec 0)  d>=3 69 (rec 0) | publik137: -50 14 kisi 14 | tahu-seed: -50 14 kisi 14 | identitas 14
+== aditif_1.0_137     indoor   R=420  M=155  | Cayley mean 3.72  d<=1 155 (rec 155)  d=2 19 (rec 0)  d>=3 203 (rec 0) | publik137: -50 231 kisi 231 | tahu-seed: -50 231 kisi 231 | identitas 232
+== aditif_1.0_137     all      R=514  M=161  | Cayley mean 4.02  d<=1 161 (rec 161)  d=2 23 (rec 0)  d>=3 272 (rec 0) | publik137: -50 245 kisi 245 | tahu-seed: -50 245 kisi 245 | identitas 246
+  normalisasi_blok A1: R=6 M=0 pub-50=1 know-50=1 id=1
+  normalisasi_blok A2: R=12 M=1 pub-50=1 know-50=1 id=1
+  normalisasi_blok A3: R=10 M=1 pub-50=0 know-50=0 id=0
+  normalisasi_blok B1: R=19 M=1 pub-50=1 know-50=1 id=1
+  normalisasi_blok B2: R=16 M=0 pub-50=0 know-50=0 id=0
+  normalisasi_blok B3: R=13 M=0 pub-50=0 know-50=0 id=0
+  normalisasi_blok B4: R=18 M=0 pub-50=0 know-50=0 id=0
+  normalisasi_blok C: R=98 M=0 pub-50=2 know-50=2 id=2
+  normalisasi_blok D: R=98 M=0 pub-50=4 know-50=4 id=4
+  normalisasi_blok E: R=93 M=0 pub-50=3 know-50=3 id=3
+  normalisasi_blok F: R=131 M=0 pub-50=1 know-50=1 id=1
+== normalisasi_blok   outdoor  R=94   M=3    | Cayley mean 8.08  d<=1 2 (rec 2)  d=2 1 (rec 1)  d>=3 76 (rec 0) | publik137: -50 3 kisi 3 | tahu-seed: -50 3 kisi 3 | identitas 3
+== normalisasi_blok   indoor   R=420  M=0    | Cayley mean 10.14  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 377 (rec 0) | publik137: -50 10 kisi 10 | tahu-seed: -50 10 kisi 10 | identitas 10
+== normalisasi_blok   all      R=514  M=3    | Cayley mean 9.79  d<=1 2 (rec 2)  d=2 1 (rec 1)  d>=3 453 (rec 0) | publik137: -50 13 kisi 13 | tahu-seed: -50 13 kisi 13 | identitas 13
+  fitur_mean_x10 A1: R=6 M=1 pub-50=1 know-50=1 id=1
+  fitur_mean_x10 A2: R=12 M=5 pub-50=1 know-50=1 id=1
+  fitur_mean_x10 A3: R=10 M=2 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 B1: R=19 M=1 pub-50=1 know-50=1 id=1
+  fitur_mean_x10 B2: R=16 M=2 pub-50=1 know-50=1 id=1
+  fitur_mean_x10 B3: R=13 M=1 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 B4: R=18 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 C: R=98 M=1 pub-50=8 know-50=8 id=8
+  fitur_mean_x10 D: R=98 M=2 pub-50=1 know-50=1 id=1
+  fitur_mean_x10 E: R=93 M=0 pub-50=1 know-50=1 id=1
+  fitur_mean_x10 F: R=131 M=0 pub-50=10 know-50=10 id=10
+== fitur_mean_x10     outdoor  R=94   M=12   | Cayley mean 7.39  d<=1 6 (rec 6)  d=2 7 (rec 6)  d>=3 66 (rec 0) | publik137: -50 4 kisi 4 | tahu-seed: -50 4 kisi 4 | identitas 4
+== fitur_mean_x10     indoor   R=420  M=3    | Cayley mean 9.63  d<=1 3 (rec 3)  d=2 3 (rec 0)  d>=3 371 (rec 0) | publik137: -50 20 kisi 20 | tahu-seed: -50 20 kisi 20 | identitas 20
+== fitur_mean_x10     all      R=514  M=15   | Cayley mean 9.24  d<=1 9 (rec 9)  d=2 10 (rec 6)  d>=3 437 (rec 0) | publik137: -50 24 kisi 24 | tahu-seed: -50 24 kisi 24 | identitas 24
+  fitur_mean_x10 A1E: R=15 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 A2E: R=9 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 A3E: R=12 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 B1E: R=24 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 B2E: R=19 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 B3E: R=19 M=0 pub-50=1 know-50=1 id=1
+  fitur_mean_x10 B4E: R=17 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 CE: R=125 M=0 pub-50=3 know-50=3 id=3
+  fitur_mean_x10 DE: R=122 M=0 pub-50=2 know-50=2 id=2
+  fitur_mean_x10 EE: R=118 M=0 pub-50=0 know-50=0 id=0
+  fitur_mean_x10 FE: R=146 M=0 pub-50=20 know-50=20 id=20
+== fitur_mean_x10     outdoor  R=115  M=0    | Cayley mean 10.65  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 95 (rec 0) | publik137: -50 1 kisi 1 | tahu-seed: -50 1 kisi 1 | identitas 1
+== fitur_mean_x10     indoor   R=511  M=0    | Cayley mean 9.51  d<=1 0 (rec 0)  d=2 5 (rec 0)  d>=3 378 (rec 0) | publik137: -50 25 kisi 25 | tahu-seed: -50 25 kisi 25 | identitas 25
+== fitur_mean_x10     all      R=626  M=0    | Cayley mean 9.74  d<=1 0 (rec 0)  d=2 5 (rec 0)  d>=3 473 (rec 0) | publik137: -50 26 kisi 26 | tahu-seed: -50 26 kisi 26 | identitas 26
+SELESAI

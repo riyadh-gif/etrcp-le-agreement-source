@@ -1,0 +1,31 @@
+=== channel probe scenario ===
+run id      : 1Tembok-NLOS-AliceMobile-H1-26Sep
+host / role : alice / sender
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.1
+peer        : 10.10.0.2
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/1Tembok-NLOS-AliceMobile-H1-26Sep_alice_sender.pcapng
+csv         : /var/log/channelprobe/1Tembok-NLOS-AliceMobile-H1-26Sep_alice_sender.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 458306
+icmp rows csv  : 11821
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11821 (echo request 5914, echo reply 5907)
+retries        : 934
+rssi dBm (rx)  : min -77 / mean -58.91 / max -39  (n=5907 of 11821; own TX carries no RSSI)
+datarates Mbps : 48(x518) 2(x30) 11(x12) 36(x245) 1(x118) 12(x15) 54(x10515) 18(x33) 24(x309) 5.5(x26) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 101.79 / min 0.24 / max 505.68
+achieved rate  : 9.824 pps (requested 10.0) over 5913 gaps
+
+--- ping result ---
+
+--- 10.10.0.2 ping statistics ---
+6000 packets transmitted, 5877 received, 2.05% packet loss, time 610698ms
+rtt min/avg/max/mdev = 0.771/13.823/2109.927/100.270 ms, pipe 12

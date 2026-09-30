@@ -1,0 +1,114 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Eve-only scenarios — SSH tidak diperlukan
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: AULIA Skenario 2 — Eve [MR-ETRCP-SC | AULIA]
+======================================================================
+    [R1.6 BOOTSTRAP] round 1 for AULIA_EVE_S2, no prior key, transcript unauthenticated
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 1241 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (1011.3ms, peak 64KB)
+    Eve (Bob SSH) H-CAP: Done (1010.5ms, peak 49KB)
+    Alice H-CAP signal: 841 valid samples
+
+[3] Running Alice E-TRCP-LE (AULIA)...
+    Done (179.0ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Eve (Bob SSH)...
+    Transferred: alice_public_payload.csv
+    Transferred: alice_chain_idx.txt (0)
+
+[5] Running Eve E-TRCP-LE (Bob SSH)...
+    Done (175.4ms, peak 14KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    [Eve mode] Eve decrypted 0 blocks — Alice ETRCP loaded unfiltered: 256 bits
+    Alice raw RSSI samples (for MR): 1241
+    Eve success blocks:              []
+    Alice ETRCP bits (filtered):     256
+    Alice RO digest blob:            32 B
+    MR RO lengths:     {8: 309, 16: 154, 32: 76, 64: 37}
+    MR bits:           8192
+    Combined pre-PA:   8448 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      0.499s
+    Session metadata sent: 136 bit
+
+[8] Running Eve MR-ETRCP-SC (local)...
+    Eve CSV preprocessed: 807 samples -> <BOB_BASE>/files/output/eve_rssi_clean.csv
+    Done (281.3ms)
+    Eve combined pre-PA: 8192 bits
+
+[9] Computing metrics...
+
+============================================================
+RESULTS [EVE]: AULIA Skenario 2 — Eve
+============================================================
+  KDR (bit-level):   50.5859%  (MISMATCH)
+  Pre-PA bits:       8448
+    ETRCP bits:      256
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       71.1462  [bits / (probing 115.36s + exec 3.38s)]
+  KGR (bit/sample):  10.0452
+  Pearson:           -0.0579
+  Spearman:          -0.038
+  Total time:        118.74s  (probing 115.36s + exec 3.38s)
+[HARVEST] AULIA_EVE_S2: 21 berkas -> hasil/harvest/AULIA_EVE_S2/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+AULIA_EVE_S2       EVE   50.5859% 8448           71.1462      10.0452      136        -0.0579    -0.038     NO
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+
+
+================================================================================
+ANALISIS KEAMANAN — Eve Attack Simulation
+================================================================================
+  Skenario Eve           KDR Eve%     Pre-PA bits    Hasil
+  ------------------------------------------------------------
+  AULIA_EVE_S2           50.5859%      8448           AMAN (Eve gagal)
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Eve vs Skenario Sah (kunci HARUS berbeda):
+  Skenario Eve           Eve Key (32 hex)...                  Legit Key (32 hex)...                Verdict
+  ----------------------------------------------------------------------------------------------------
+  AULIA_EVE_S2           87c03983ffb86f1233b29a0f3c3901db...  N/A                                  N/A
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

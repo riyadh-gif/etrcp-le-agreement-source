@@ -1,0 +1,15 @@
+
+BUTIR 1: blok menurut state, dan ronde yang memuatnya
+  outdoor  DYNAMIC  blok dalam ronde    78  di ronde yang Bob pulihkan   26 (33.3%)  penyerang konstan    9 (11.5%)
+  outdoor  STATIC   blok dalam ronde     1  di ronde yang Bob pulihkan    0 ( 0.0%)  penyerang konstan    1 (100.0%)
+  outdoor  BYPASS   blok dalam ronde    40  di ronde yang Bob pulihkan    8 (20.0%)  penyerang konstan   10 (25.0%)
+  indoor   DYNAMIC  blok dalam ronde   157  di ronde yang Bob pulihkan   10 ( 6.4%)  penyerang konstan   25 (15.9%)
+  indoor   STATIC   blok dalam ronde   227  di ronde yang Bob pulihkan   99 (43.6%)  penyerang konstan  184 (81.1%)
+  indoor   BYPASS   blok dalam ronde    36  di ronde yang Bob pulihkan    3 ( 8.3%)  penyerang konstan   12 (33.3%)
+
+BUTIR 5: ronde menurut komposisi STATIC
+  outdoor  semua STATIC     R=   1 Bob=   0 konstan=   1 identitas=   0
+  outdoor  tanpa STATIC     R=  93 Bob=  24 konstan=  19 identitas=   1
+  indoor   semua STATIC     R= 227 Bob=  99 konstan= 184 identitas=   1
+  indoor   tanpa STATIC     R= 193 Bob=  13 konstan=  37 identitas=   1
+  per sesi (R/M/konst): A1:6/2/1 A2:12/6/1 A3:10/2/1 B1:19/6/4 B2:16/2/4 B3:13/3/1 B4:18/3/8 C:98/30/65 D:98/6/15 E:93/8/22 F:131/68/119

@@ -1,0 +1,16 @@
+sesi  skenario        R  Bob  Eve  Eve∩Bob  id Eve_id  catatan
+------------------------------------------------------------------------
+A1    HO_A1          46    5    5        2   0      0  8 blok Eve tak terpakai
+A2    HO_A2          52    0    6        0   0      0  1 blok Eve tak terpakai
+A3    HO_A3          50    0    4        0   0      0  4 blok Eve tak terpakai
+B1    HO_B1         106   10    5        2   0      0  19 blok Eve tak terpakai
+B2    HO_B2          88    6    3        0   0      0  21 blok Eve tak terpakai
+B3    HO_B3          95   10    7        1   0      0  14 blok Eve tak terpakai
+B4    HO_B4          92   12    6        0   0      0  19 blok Eve tak terpakai
+C     HO_LAB1        94   31    3        1   0      0  17 blok Eve tak terpakai
+D     HO_KORIDOR    105    7    0        0   0      0  5 blok Eve tak terpakai
+E     HO_NLOS1       92    6    2        0   0      0  7 blok Eve tak terpakai
+------------------------------------------------------------------------
+OUTDOOR           R=529  Bob=43  Eve=36  Eve∩Bob=5  ronde identitas=0  Eve lewat identitas=0
+INDOOR            R=291  Bob=44  Eve=5  Eve∩Bob=1  ronde identitas=0  Eve lewat identitas=0
+TOTAL             R=820  Bob=87  Eve=41  Eve∩Bob=6  ronde identitas=0  Eve lewat identitas=0

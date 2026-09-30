@@ -1,0 +1,31 @@
+=== channel probe scenario ===
+run id      : B3-Outdoor-MobileStatic-30m-H1-28Sep
+host / role : alice / sender
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.1
+peer        : 10.10.0.2
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.pcapng
+csv         : /var/log/channelprobe/B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 62015
+icmp rows csv  : 11881
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11881 (echo request 5906, echo reply 5975)
+retries        : 1509
+rssi dBm (rx)  : min -86 / mean -61.66 / max -19  (n=5975 of 11881; own TX carries no RSSI)
+datarates Mbps : 48(x454) 2(x77) 11(x568) 36(x5647) 1(x4) 12(x25) 54(x4545) 18(x59) 24(x402) 5.5(x100) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 101.92 / min 31.50 / max 169.15
+achieved rate  : 9.811 pps (requested 10.0) over 5905 gaps
+
+--- ping result ---
+
+--- 10.10.0.2 ping statistics ---
+6000 packets transmitted, 5915 received, 1.41667% packet loss, time 611407ms
+rtt min/avg/max/mdev = 0.725/1.867/69.790/2.731 ms

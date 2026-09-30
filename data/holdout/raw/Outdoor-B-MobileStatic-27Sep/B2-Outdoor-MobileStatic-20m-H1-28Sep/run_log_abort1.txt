@@ -1,0 +1,17 @@
+### run id : B2-Outdoor-MobileStatic-20m-H1-28Sep  (combined simultaneous launch)
+### plan   : 6000 pkt @ 10.0 pps (-i 0.1000), payload 56B
+### capture: ~604.0s on each node
+
+[17:30:42] ensuring HTTP servers are up on all nodes (sequential)...
+[17:31:02] bob: http server check failed (SSHException)
+[17:31:02] bob: http server attempt 1 failed, retrying
+[17:31:28] bob: http server check failed (TimeoutError)
+[17:31:28] bob: http server attempt 2 failed, retrying
+[17:31:43] bob: http server check failed (SSHException)
+[17:31:43] bob: http server attempt 3 failed, retrying
+[17:31:46] bob: http server FAILED
+[17:32:03] charlie: http server check failed (TimeoutError)
+[17:32:03] charlie: http server attempt 1 failed, retrying
+[17:32:07] charlie: http server OK
+[17:32:52] alice: http server OK
+ABORT: not all HTTP servers came up.

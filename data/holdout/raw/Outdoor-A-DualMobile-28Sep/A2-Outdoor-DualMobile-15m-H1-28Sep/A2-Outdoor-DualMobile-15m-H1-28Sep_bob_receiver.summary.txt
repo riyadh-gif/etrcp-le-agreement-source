@@ -1,0 +1,27 @@
+=== channel probe scenario ===
+run id      : A2-Outdoor-DualMobile-15m-H1-28Sep
+host / role : bob / receiver
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.2
+peer        : 10.10.0.1
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/A2-Outdoor-DualMobile-15m-H1-28Sep_bob_receiver.pcapng
+csv         : /var/log/channelprobe/A2-Outdoor-DualMobile-15m-H1-28Sep_bob_receiver.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 52942
+icmp rows csv  : 11875
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11875 (echo request 6096, echo reply 5779)
+retries        : 3681
+rssi dBm (rx)  : min -92 / mean -78.85 / max -54  (n=6096 of 11875; own TX carries no RSSI)
+datarates Mbps : 48(x781) 2(x66) 11(x202) 36(x1615) 1(x59) 12(x985) 18(x1446) 54(x3609) 24(x2951) 5.5(x161) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 248.30 / min 82.15 / max 10774.53
+achieved rate  : 4.027 pps (requested 10.0) over 2414 gaps
+
+--- ping result ---

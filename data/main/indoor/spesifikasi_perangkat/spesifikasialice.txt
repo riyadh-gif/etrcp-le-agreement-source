@@ -1,0 +1,46 @@
+================================================================
+SPESIFIKASI PERANGKAT - ALICE (SENDER / LEGITIMATE NODE A)
+Proyek: channelProbeIEEE  |  Peran: Pengirim probe (initiator)
+Dicatat: 2026-08-23  |  Waktu sistem: Asia/Jakarta (WIB, +0700)
+================================================================
+
+HOST
+  Hostname        : alice
+  Model           : Raspberry Pi 4 Model B Rev 1.5
+  SoC / CPU       : Broadcom BCM2711, quad-core Cortex-A72 (ARMv8) 64-bit
+  Core            : 4
+  RAM             : 3.7 GiB (LPDDR4)
+  Virtualisasi    : none (bare-metal)
+  OS              : Debian GNU/Linux 13 (trixie)
+  Kernel          : 6.18.34+rpt-rpi-v8
+  Arsitektur      : aarch64
+  Timezone        : Asia/Jakarta (WIB, +0700)  [NTP aktif]
+
+DONGLE WIFI (kanal probing)
+  USB ID          : 0cf3:9271
+  Chipset         : Qualcomm Atheros AR9271 802.11n
+  Driver          : ath9k_htc
+  Firmware        : 1.3 (htc_9271.fw)
+  Firmware SHA256 : b5c123f9a8f2b0388eddd630860c100b (16 byte awal)
+
+ANTARMUKA JARINGAN
+  eth0     bcmgenet   d8:3a:dd:7e:3b:86   (tidak dipakai)
+  wlan0    brcmfmac   d8:3a:dd:7e:3b:87   10.237.90.47/24   <- MANAJEMEN (A55, ch6)
+  wlan1    ath9k_htc  ec:08:6b:14:23:a5   10.10.0.1/24      <- LINK UKUR (dongle)
+  wlan1mon ath9k_htc  ec:08:6b:14:23:a5   (monitor)         <- CAPTURE vif
+
+LINK AD-HOC (kanal yang diukur)
+  Mode            : IBSS (ad-hoc)
+  SSID            : asmodeus
+  BSSID           : 02:12:34:56:78:9a (dipin)
+  Kanal           : 11 (2462 MHz), 20 MHz, no HT
+  IP link ukur    : 10.10.0.1/24  (peer bob = 10.10.0.2)
+
+PERAN DALAM SKENARIO
+  Sender: mengirim ICMP echo request ke bob (10.10.0.2) via wlan1 (dongle AR9271).
+  RSSI yang direkam alice = frame yang DITERIMA dari bob (arah bob->alice, h_BA).
+  Trigger sender via jalur manajemen wlan0/A55 (bukan kanal ukur).
+
+CATATAN
+  - wlan0 (A55) hanya untuk kontrol/SSH; traffic ukur murni lewat wlan1 (dongle).
+  - Interval sampel dipasangkan antar-node via icmp.seq, bukan timestamp.

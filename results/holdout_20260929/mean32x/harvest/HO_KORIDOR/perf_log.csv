@@ -1,0 +1,5 @@
+timestamp,scenario,side,stage,wall_ms,peak_kb,cpu_ms,extra
+2026-09-29T07:25:09,HO_KORIDOR,alice,hcap,2359.712,64,3.074,
+2026-09-29T07:25:11,HO_KORIDOR,bob,hcap,1416.833,49,9.581,
+2026-09-29T07:25:11,HO_KORIDOR,alice,etrcp_le,512.574,63,2.452,mita
+2026-09-29T07:25:17,HO_KORIDOR,bob,etrcp_le,5422.160,13,8.825,mita

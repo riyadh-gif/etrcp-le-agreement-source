@@ -1,0 +1,4 @@
+Capturing on 'wlan1mon'
+File: /var/log/channelprobe/Koridor_alice_sender.pcapng
+Packets captured: 97594
+Packets received/dropped on interface 'wlan1mon': 97594/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

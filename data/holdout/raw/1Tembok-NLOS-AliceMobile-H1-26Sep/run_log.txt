@@ -1,0 +1,96 @@
+### run id : 1Tembok-NLOS-AliceMobile-H1-26Sep  (combined simultaneous launch)
+### plan   : 6000 pkt @ 10.0 pps (-i 0.1000), payload 56B
+### capture: ~604.0s on each node
+
+[19:59:24] ensuring HTTP servers are up on all nodes (sequential)...
+[19:59:41] bob: http server check failed (TimeoutError)
+[19:59:41] bob: http server attempt 1 failed, retrying
+[19:59:46] bob: http server OK
+[20:00:02] charlie: http server check failed (TimeoutError)
+[20:00:02] charlie: http server attempt 1 failed, retrying
+[20:00:07] charlie: http server OK
+[20:00:42] alice: http server OK
+[20:00:42] preflight: verifying each monitor radio is alive...
+[20:00:47] bob: preflight OK - wlan1mon ch11, 3248 frames/4s
+[20:00:52] charlie: preflight OK - snif0 ch11, 1997 frames/4s
+[20:00:59] alice: preflight OK - wlan1mon ch11, 2026 frames/4s
+[20:00:59] firing all three launches simultaneously...
+[20:01:01] alice: launch OK
+[20:01:01] bob: launch OK
+[20:01:01] charlie: launch OK
+[20:01:01] launch skew window: 1.95s
+[20:01:02] alice: capture running, polling for completion...
+[20:01:02] bob: capture running, polling for completion...
+[20:01:02] charlie: capture running, polling for completion...
+[20:11:30] charlie: done, fetching artifacts...
+[20:12:15] bob: done, fetching artifacts...
+[20:13:04] alice: done, fetching artifacts...
+
+============================================================
+  alice    OK - 5 files
+    1Tembok-NLOS-AliceMobile-H1-26Sep_alice_sender.summary.txt (1301 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_alice_sender.csv (1632628 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_alice_sender.ping.txt (348604 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_alice_sender.dumpcap.log (241 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_alice_sender.pcapng (165765008 bytes)
+  bob      OK - 5 files
+    1Tembok-NLOS-AliceMobile-H1-26Sep_bob_receiver.summary.txt (1128 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_bob_receiver.csv (1639388 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_bob_receiver.ping.txt (0 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_bob_receiver.dumpcap.log (241 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_bob_receiver.pcapng (224727700 bytes)
+  charlie  OK - 5 files
+    1Tembok-NLOS-AliceMobile-H1-26Sep_charlie_sniffer.summary.txt (1113 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_charlie_sniffer.csv (1670337 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_charlie_sniffer.ping.txt (0 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_charlie_sniffer.dumpcap.log (234 bytes)
+    1Tembok-NLOS-AliceMobile-H1-26Sep_charlie_sniffer.pcapng (150124756 bytes)
+============================================================
+artifacts -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\1Tembok-NLOS-AliceMobile-H1-26Sep
+==================================================================
+GATE G3 - Kualitas Kanal (pairing per icmp.seq)
+==================================================================
+  rho_AB_pearson_per_seq          : 0.9614
+  paired_seqs                     : 5791
+  mean_abs_diff_dB                : 1.008
+  pct_within_1dB                  : 81.5
+  unique_rssi_alice(h_BA)         : 39
+  unique_rssi_bob(h_AB)           : 43
+  var_alice(h_BA)                 : 35.6068
+  var_bob(h_AB)                   : 36.7444
+  var_ratio_bob_over_alice        : 1.032
+  verdict                         : PASS
+
+==================================================================
+GATE G6 - Integritas Capture (Charlie dipisah per arah)
+==================================================================
+  samples_alice_h_BA              : 5791
+  samples_bob_h_AB                : 5831
+  samples_charlie_h_AE(alice->E)  : 4589
+  samples_charlie_h_BE(bob->E)    : 4569
+  packets_sent                    : 6000
+  pairing_rate_AB_pct             : 96.5
+  coverage_alice_pct              : 96.5
+  coverage_bob_pct                : 97.2
+  coverage_charlie_AE_pct         : 76.5
+  coverage_charlie_BE_pct         : 76.2
+  interval_ms_alice               : {'median': 101.01, 'p10': 97.25, 'p90': 105.51, 'max': 505.68}
+  interval_ms_charlie             : {'median': 102.39, 'max': 2143.35}
+  packet_loss_pct                 : 2.05
+  verdict                         : PASS
+
+==================================================================
+FIELD QC
+==================================================================
+  bob_csv_nonempty                : OK
+  alice_samples>=90pct            : OK
+  bob_samples>=90pct              : OK
+  charlie_both_directions         : OK
+  pairing_AB>=95pct               : OK
+  packet_loss<=5pct               : OK
+  mobility_swing(sd>=4dB)         : OK
+  rssi_sd_dB alice/bob            : 5.97 / 6.06
+
+>>> LULUS: boleh bongkar setup.
+
+saved -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\1Tembok-NLOS-AliceMobile-H1-26Sep\gate_report.json

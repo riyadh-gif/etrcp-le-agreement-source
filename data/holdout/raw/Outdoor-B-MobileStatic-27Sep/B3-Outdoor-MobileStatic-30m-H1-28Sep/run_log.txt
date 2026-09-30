@@ -1,0 +1,96 @@
+### run id : B3-Outdoor-MobileStatic-30m-H1-28Sep  (combined simultaneous launch)
+### plan   : 6000 pkt @ 10.0 pps (-i 0.1000), payload 56B
+### capture: ~604.0s on each node
+
+[22:13:28] ensuring HTTP servers are up on all nodes (sequential)...
+[22:13:45] bob: http server check failed (TimeoutError)
+[22:13:45] bob: http server attempt 1 failed, retrying
+[22:13:49] bob: http server OK
+[22:14:06] charlie: http server check failed (TimeoutError)
+[22:14:06] charlie: http server attempt 1 failed, retrying
+[22:14:10] charlie: http server OK
+[22:14:45] alice: http server OK
+[22:14:45] preflight: verifying each monitor radio is alive...
+[22:14:51] bob: preflight OK - wlan1mon ch11, 180 frames/4s
+[22:14:56] charlie: preflight OK - snif0 ch11, 137 frames/4s
+[22:15:02] alice: preflight OK - wlan1mon ch11, 50 frames/4s
+[22:15:02] firing all three launches simultaneously...
+[22:15:04] alice: launch OK
+[22:15:04] bob: launch OK
+[22:15:04] charlie: launch OK
+[22:15:04] launch skew window: 1.70s
+[22:15:05] alice: capture running, polling for completion...
+[22:15:05] bob: capture running, polling for completion...
+[22:15:05] charlie: capture running, polling for completion...
+[22:25:16] charlie: done, fetching artifacts...
+[22:25:20] bob: done, fetching artifacts...
+[22:25:52] alice: done, fetching artifacts...
+
+============================================================
+  alice    OK - 5 files
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.summary.txt (1300 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.csv (1629468 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.ping.txt (351502 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.dumpcap.log (242 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_alice_sender.pcapng (12551188 bytes)
+  bob      OK - 5 files
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_bob_receiver.summary.txt (1138 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_bob_receiver.csv (1644527 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_bob_receiver.ping.txt (0 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_bob_receiver.dumpcap.log (242 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_bob_receiver.pcapng (7070024 bytes)
+  charlie  OK - 5 files
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_charlie_sniffer.summary.txt (1127 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_charlie_sniffer.csv (2428021 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_charlie_sniffer.ping.txt (0 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_charlie_sniffer.dumpcap.log (235 bytes)
+    B3-Outdoor-MobileStatic-30m-H1-28Sep_charlie_sniffer.pcapng (9095316 bytes)
+============================================================
+artifacts -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\Outdoor-B-MobileStatic-27Sep\B3-Outdoor-MobileStatic-30m-H1-28Sep
+==================================================================
+GATE G3 - Kualitas Kanal (pairing per icmp.seq)
+==================================================================
+  rho_AB_pearson_per_seq          : 0.9725
+  paired_seqs                     : 5823
+  mean_abs_diff_dB                : 2.466
+  pct_within_1dB                  : 40.0
+  unique_rssi_alice(h_BA)         : 68
+  unique_rssi_bob(h_AB)           : 73
+  var_alice(h_BA)                 : 189.5755
+  var_bob(h_AB)                   : 222.3324
+  var_ratio_bob_over_alice        : 1.173
+  verdict                         : PASS
+
+==================================================================
+GATE G6 - Integritas Capture (Charlie dipisah per arah)
+==================================================================
+  samples_alice_h_BA              : 5823
+  samples_bob_h_AB                : 5903
+  samples_charlie_h_AE(alice->E)  : 5322
+  samples_charlie_h_BE(bob->E)    : 5845
+  packets_sent                    : 6000
+  pairing_rate_AB_pct             : 97.0
+  coverage_alice_pct              : 97.0
+  coverage_bob_pct                : 98.4
+  coverage_charlie_AE_pct         : 88.7
+  coverage_charlie_BE_pct         : 97.4
+  interval_ms_alice               : {'median': 101.89, 'p10': 99.02, 'p90': 104.52, 'max': 169.15}
+  interval_ms_charlie             : {'median': 103.28, 'max': 2020.15}
+  packet_loss_pct                 : 1.41667
+  verdict                         : PASS
+
+==================================================================
+FIELD QC
+==================================================================
+  bob_csv_nonempty                : OK
+  alice_samples>=90pct            : OK
+  bob_samples>=90pct              : OK
+  charlie_both_directions         : OK
+  pairing_AB>=95pct               : OK
+  packet_loss<=5pct               : OK
+  mobility_swing(sd>=4dB)         : OK
+  rssi_sd_dB alice/bob            : 13.77 / 14.91
+
+>>> LULUS: boleh bongkar setup.
+
+saved -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\Outdoor-B-MobileStatic-27Sep\B3-Outdoor-MobileStatic-30m-H1-28Sep\gate_report.json

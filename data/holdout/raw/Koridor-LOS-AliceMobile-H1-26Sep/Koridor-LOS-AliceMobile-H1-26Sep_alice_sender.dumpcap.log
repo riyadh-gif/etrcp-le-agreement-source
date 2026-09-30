@@ -1,0 +1,4 @@
+Capturing on 'wlan1mon'
+File: /var/log/channelprobe/Koridor-LOS-AliceMobile-H1-26Sep_alice_sender.pcapng
+Packets captured: 327082
+Packets received/dropped on interface 'wlan1mon': 327082/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

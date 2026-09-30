@@ -1,0 +1,26 @@
+--- analisis/bagian4_penyerang_holdout.py	2026-09-29 07:13:28.437351308 +0000
++++ hasil/holdout_20260929/eksploratori/penyerang_eve_arahalice.py	2026-09-29 07:48:52.685503413 +0000
+@@ -1,3 +1,5 @@
++# EKSPLORATORI (tidak dipraregistrasi): Eve memakai trace arah-ALICE (eve_alice.csv -> alice_hcap_output.csv
++# panen HO_EVE_*), bukan arah-Bob seperti prosedur baku. Selain baris itu dan path HERE, identik dengan sumbernya.
+ #!/usr/bin/env python3
+ """Bagian 4 butir 4: tiga penyerang lawan payload HIDUP mean32 (bukan replika Alice).
+ 
+@@ -17,7 +19,7 @@
+ """
+ import csv, glob, json, os, sys
+ import numpy as np
+-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
++HERE = '<ALICE_BASE>/analisis'; ROOT = os.path.dirname(HERE)
+ sys.path.insert(0, ROOT); sys.path.insert(0, HERE)
+ import ETRCP_LE_Alice as A
+ import m4_gerbang_bob as B
+@@ -43,7 +45,7 @@
+         name = os.path.basename(d.rstrip('/')).rsplit('_', 1)[0]
+         prof = 'aulia' if name.startswith('HO_A') else 'mita'; tmax = B.PROFILES[prof]['TMAX']
+         gt = {r['block_idx']: r for r in rows(os.path.join(d, 'alice_groundtruth_PINs.csv'))}
+-        ed = eve_dir(d); esig = A.load_hcap_signal(os.path.join(ed, 'bob_hcap_output.csv')) if ed else None
++        ed = eve_dir(d); esig = A.load_hcap_signal(os.path.join(ed, 'alice_hcap_output.csv')) if ed else None
+         res = {}; dump[name] = dict(prof=prof, tmax=tmax, eve_dir=ed, rounds=[])
+         for p in rows(os.path.join(d, 'alice_public_payload.csv')):
+             g = gt[p['block_idx']]; spin, hsh = p['masked_PIN_binary'], p['hash_ascon']

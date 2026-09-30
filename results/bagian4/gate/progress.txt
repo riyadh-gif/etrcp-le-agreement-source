@@ -1,0 +1,10 @@
+=== GATE0 orig AULIA_S1 18:09:30
+orig AULIA_S1 rc=0 M/R/unavail=2 6 0 wall=12s
+mean32x AULIA_S1 rc=0 M/R/unavail=1 1 0 wall=7s
+mean32x AULIA_S2 rc=0 M/R/unavail=2 3 0 wall=7s
+mean32x AULIA_S3 rc=0 M/R/unavail=1 2 0 wall=8s
+mean32x MITA_S1 rc=0 M/R/unavail=1 3 1 wall=8s
+mean32x MITA_S2 rc=0 M/R/unavail=1 2 0 wall=7s
+mean32x MITA_S3 rc=0 M/R/unavail=0 2 0 wall=6s
+mean32x MITA_S4 rc=0 M/R/unavail=1 2 0 wall=7s
+GATE_DONE 18:10:32

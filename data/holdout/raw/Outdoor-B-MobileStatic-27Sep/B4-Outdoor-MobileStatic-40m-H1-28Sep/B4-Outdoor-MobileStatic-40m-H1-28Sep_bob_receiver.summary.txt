@@ -1,0 +1,27 @@
+=== channel probe scenario ===
+run id      : B4-Outdoor-MobileStatic-40m-H1-28Sep
+host / role : bob / receiver
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.2
+peer        : 10.10.0.1
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/B4-Outdoor-MobileStatic-40m-H1-28Sep_bob_receiver.pcapng
+csv         : /var/log/channelprobe/B4-Outdoor-MobileStatic-40m-H1-28Sep_bob_receiver.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 45893
+icmp rows csv  : 11919
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11919 (echo request 6037, echo reply 5882)
+retries        : 1565
+rssi dBm (rx)  : min -91 / mean -64.00 / max -18  (n=6037 of 11919; own TX carries no RSSI)
+datarates Mbps : 48(x499) 2(x149) 11(x941) 36(x5470) 1(x6) 12(x66) 54(x3936) 18(x141) 24(x528) 5.5(x183) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 134.49 / min 74.16 / max 1609.17
+achieved rate  : 7.435 pps (requested 10.0) over 4471 gaps
+
+--- ping result ---

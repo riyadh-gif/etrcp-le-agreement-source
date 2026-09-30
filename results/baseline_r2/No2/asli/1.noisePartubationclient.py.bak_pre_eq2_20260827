@@ -1,0 +1,66 @@
+import pandas as pd
+import numpy as np
+import os
+import socket
+import time
+
+INPUT_CSV = 'files/hcap_filtered/MITA_S4_hcap_alice.csv'  # akan di-patch
+BOB_IP    = "<BOB_HOST>"
+PORT      = 5005
+SIGMA     = 0.01
+
+
+def receive_seed_from_bob(bob_ip, port=5005, max_retries=100, delay=0.1):
+    for attempt in range(max_retries):
+        try:
+            with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+                s.settimeout(5)
+                s.connect((bob_ip, port))
+                data = b''
+                while True:
+                    chunk = s.recv(64)
+                    if not chunk:
+                        break
+                    data += chunk
+            seed = int(data.strip().decode())
+            return seed
+        except ConnectionRefusedError:
+            if attempt % 10 == 0 and attempt > 0:
+                print(f"Bob belum siap di port {port}, retry {attempt+1}...")
+            time.sleep(delay)
+        except Exception as e:
+            print(f"Gagal menerima seed: {e}")
+            return None
+    print(f"Gagal terhubung ke Bob setelah {max_retries} percobaan.")
+    return None
+
+
+if __name__ == "__main__":
+    if not os.path.exists('output'):
+        os.makedirs('output')
+
+    if not os.path.exists(INPUT_CSV):
+        print(f"Error: {INPUT_CSV} tidak ditemukan.")
+        exit(1)
+
+    df = pd.read_csv(INPUT_CSV)
+    S = df['wlan_radio.signal_dbm'].values.astype(float)
+    frame_numbers = df['frame.number'].values
+    N = len(S)
+
+    # Terima seed dari Bob via TCP
+    seed = receive_seed_from_bob(BOB_IP, PORT)
+    if seed is None:
+        print("Gagal mendapatkan shared seed dari Bob.")
+        exit(1)
+
+    print(f"Shared seed diterima: {seed}")
+
+    # Noise perturbation: P = r (shared seed → identical sort order di Alice & Bob)
+    rng = np.random.default_rng(seed)
+    P   = rng.normal(0, SIGMA, N)
+
+    df_out = pd.DataFrame({'frame.number': frame_numbers, 'perturbed_rss': P})
+    df_out.to_csv('output/alice_perturbed_rss.csv', index=False)
+    print(f"Noise perturbation selesai. N={N}, sigma={SIGMA}")
+    print(f"Disimpan ke output/alice_perturbed_rss.csv")

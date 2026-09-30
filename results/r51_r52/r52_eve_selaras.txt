@@ -1,0 +1,17 @@
+sesi  skenario        R  Bob  Eve  Eve∩Bob  id Eve_id  catatan
+------------------------------------------------------------------------
+A1    AULIA_S1        6    2    0        0   0      0  
+A2    AULIA_S2       12    6    0        0   0      0  10 blok Eve tak terpakai
+A3    AULIA_S3       10    2    0        0   0      0  6 blok Eve tak terpakai
+B1    MITA_S1        19    6    1        0   1      0  
+B2    MITA_S2        16    2    0        0   0      0  2 blok Eve tak terpakai
+B3    MITA_S3        13    3    0        0   0      0  
+B4    MITA_S4        18    3    0        0   0      0  1 blok Eve tak terpakai
+C     IN_LAB1        98   30    0        0   1      0  
+D     IN_KORIDOR     98    6    2        0   1      0  55 blok Eve tak terpakai
+E     IN_NLOS1       93    8    0        0   0      0  37 blok Eve tak terpakai
+F     IN_NLOS2      131   68   40       27   0      0  10 blok Eve tak terpakai
+------------------------------------------------------------------------
+OUTDOOR           R=94  Bob=24  Eve=1  Eve∩Bob=0  ronde identitas=1  Eve lewat identitas=0
+INDOOR            R=420  Bob=112  Eve=42  Eve∩Bob=27  ronde identitas=2  Eve lewat identitas=0
+TOTAL             R=514  Bob=136  Eve=43  Eve∩Bob=27  ronde identitas=3  Eve lewat identitas=0

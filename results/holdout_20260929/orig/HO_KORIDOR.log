@@ -1,0 +1,155 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Testing SSH to Bob...
+  Connection OK
+
+[SETUP] Verifying Bob environment...
+  Done
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: Hold-out indoor LOS Koridor, Alice bergerak (26 Sep) [MR-ETRCP-SC | MITA]
+======================================================================
+    [R1.6 BOOTSTRAP] round 1 for HO_KORIDOR, no prior key, transcript unauthenticated
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6239 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (1119.9ms, peak 64KB)
+    Bob H-CAP: Done (1172.2ms, peak 49KB)
+    Alice H-CAP signal: 5239 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (623.9ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+    Transferred: alice_chain_idx.txt (0)
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (19395.9ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 6239
+    Bob success blocks:              [2, 4, 16, 59, 62, 71, 72]
+    Alice ETRCP bits (filtered):     1792
+    Alice RO digest blob:            224 B
+    MR RO lengths:     {8: 1558, 16: 778, 32: 388, 64: 193}
+    MR bits:           8192
+    Combined pre-PA:   9984 bits
+    Overhead:          136 bit (session metadata only)
+    Compute time:      1.748s
+    Session metadata sent: 136 bit
+
+[8] Running Bob MR-ETRCP-SC (SSH)...
+    Done (464.0ms)
+    Bob combined pre-PA: 9984 bits
+    [σ_ss WARN] mismatch — Alice=23ded37752b71a58, Bob=8e33e449389d0e98; continuing (informational only, not key material).
+
+[9] Computing metrics...
+    Forward secrecy: K_i evolved and stored (session_state/HO_KORIDOR.json)
+    [R43] k_i stored at chain index 1 (session_state/HO_KORIDOR_kidx.json)
+
+[10] Running NIST SP 800-22 tests (C-based)...
+    Alice NIST: PASS
+      approx_entropy        : 0.449574  [PASS]
+      frequency             : 0.659682  [PASS]
+      block_frequency       : 0.625349  [PASS]
+      cusum_forward         : 0.889402  [PASS]
+      cusum_reverse         : 0.990770  [PASS]
+      runs                  : 0.576490  [PASS]
+      longest_runs          : 0.406303  [PASS]
+    Bob NIST:   PASS
+      approx_entropy        : 0.449574  [PASS]
+      frequency             : 0.659682  [PASS]
+      block_frequency       : 0.625349  [PASS]
+      cusum_forward         : 0.889402  [PASS]
+      cusum_reverse         : 0.990770  [PASS]
+      runs                  : 0.576490  [PASS]
+      longest_runs          : 0.406303  [PASS]
+
+[11] Quality Metrics (post-timing, not counted in KGR)...
+    Min-entropy Alice: 0.993656 bit/bit  [PASS]
+    Min-entropy Bob:   0.993656 bit/bit  [PASS]
+
+============================================================
+RESULTS [BOB]: Hold-out indoor LOS Koridor, Alice bergerak (26 Sep)
+============================================================
+  KDR (bit-level):   0.0000%  (MATCH)
+  Pre-PA bits:       9984
+    ETRCP bits:      1792
+    MR bits:         8192
+  Post-PA bits:      256 (Ascon-XOF fixed)
+  Overhead:          136 bit
+  KGR (bit/s):       15.9339  [bits / (probing 601.81s + exec 24.78s)]
+  KGR (bit/sample):  1.9057
+  Pearson:           0.3253
+  Spearman:          0.3352
+  NIST Alice:        PASS
+  NIST Bob:          PASS
+  Min-entropy Alice: 0.993656  [PASS]
+  Min-entropy Bob:   0.993656  [PASS]
+  Total time:        626.59s  (probing 601.81s + exec 24.78s)
+[HARVEST] HO_KORIDOR: 20 berkas -> hasil/harvest/HO_KORIDOR/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+HO_KORIDOR         BOB   0.0000%  9984           15.9339      1.9057       136        0.3253     0.3352     YES
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+  Kondisi                        Target                 Hasil                  Status
+  ------------------------------------------------------------------------------
+  1. KDR Mita                    < 1%                   0.0000%                PASS
+  1. KDR Aulia                   < 5%                   N/A                    FAIL
+  2. Key length Mita             >= 500 bit             9984 bit               PASS
+  2. Key length Aulia            >= 200 bit             N/A                    FAIL
+  3. NIST Alice                  PASS                   PASS                   PASS
+  3. NIST Bob                    PASS                   PASS                   PASS
+  3. Min-entropy                 > 0.9                  ~0.95+ HMAC-SHA256     PERLU UKUR
+  4. Overhead                    < 300 bit              136 bit                PASS
+  5. Pearson/Spearman            > No1-No4 baseline     lihat tabel            PERLU UKUR
+  6. KGR bit/s (min)             >= 48.78               15.9339                FAIL
+  6. KGR bit/sample              >= 6.0 (Mita)          1.9057                 PERLU UKUR
+  7. Key Match                   100% all scenarios     ALL MATCH              PASS
+  8. Novelty                     Belum dipublikasi      CONFIRMED (Consensus MCP) PASS
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+  Jumlah skenario sah : 1
+  Kunci unik          : 1
+  Status              : SEMUA UNIK [OK]
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+  Skenario Sah (Alice <-> Bob):
+  Skenario           Alice Key (32 hex)...                Bob Key (32 hex)...                  Status
+  ------------------------------------------------------------------------------------------------
+  HO_KORIDOR         7d32a6136f190174761c003443f758fc...  7d32a6136f190174761c003443f758fc...  MATCH [OK]
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

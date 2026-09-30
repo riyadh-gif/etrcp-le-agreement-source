@@ -1,0 +1,171 @@
+simskg_r2 — reimplementasi kami atas [Du et al. 2025], 11 sesi. L=5 seed_Pi=20260828
+
+=== pemasangan: pos
+  AULIA_S1    N= 1164 pearson=0.421 {}
+  AULIA_S2    N= 1091 pearson=0.824 {}
+  AULIA_S3    N= 1071 pearson=0.751 {}
+  MITA_S1     N= 1177 pearson=0.705 {}
+  MITA_S2     N= 1180 pearson=0.829 {}
+  MITA_S3     N= 1187 pearson=0.675 {}
+  MITA_S4     N= 1182 pearson=0.252 {}
+  IN_LAB1     N= 5961 pearson=0.384 {}
+  IN_KORIDOR  N= 5958 pearson=0.401 {}
+  IN_NLOS1    N= 5931 pearson=0.363 {}
+  IN_NLOS2    N= 6959 pearson=0.459 {}
+
+=== pemasangan: probe
+  AULIA_S1    N= 1137 pearson=0.797 {'nA': 1164, 'nB': 1170, 'offset_rel_ms': np.float64(-1.9999020732939243), 'med_abs_dt_ms': 1.1577606201171875}
+  AULIA_S2    N= 1079 pearson=0.987 {'nA': 1182, 'nB': 1091, 'offset_rel_ms': np.float64(-2.499902155250311), 'med_abs_dt_ms': 1.255035400390625}
+  AULIA_S3    N= 1046 pearson=0.990 {'nA': 1149, 'nB': 1071, 'offset_rel_ms': np.float64(-2.499902155250311), 'med_abs_dt_ms': 1.4017820358276367}
+  MITA_S1     N= 1156 pearson=0.992 {'nA': 1211, 'nB': 1177, 'offset_rel_ms': np.float64(-2.499902155250311), 'med_abs_dt_ms': 0.9660720825195312}
+  MITA_S2     N= 1168 pearson=0.969 {'nA': 1193, 'nB': 1180, 'offset_rel_ms': np.float64(-2.499902155250311), 'med_abs_dt_ms': 1.2726783752441406}
+  MITA_S3     N= 1167 pearson=0.949 {'nA': 1195, 'nB': 1187, 'offset_rel_ms': np.float64(-2.499902155250311), 'med_abs_dt_ms': 1.0442733764648438}
+  MITA_S4     N= 1157 pearson=0.943 {'nA': 1195, 'nB': 1182, 'offset_rel_ms': np.float64(-1.9999020732939243), 'med_abs_dt_ms': 0.7257461547851562}
+  IN_LAB1     N= 5907 pearson=0.763 {'nA': 5924, 'nB': 5921}
+  IN_KORIDOR  N= 5889 pearson=0.980 {'nA': 5896, 'nB': 5899}
+  IN_NLOS1    N= 5877 pearson=0.919 {'nA': 5881, 'nB': 5887}
+  IN_NLOS2    N= 6888 pearson=0.684 {'nA': 6888, 'nB': 6931}
+
+=== pair=pos mode=eq2
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1164   232   0.421  0.009              2            4            1            2            0            0   False  (31s)
+AULIA_S2     1091   218   0.824  0.017              1            0            1            1            1            1   False  (4s)
+AULIA_S3     1071   214   0.751  0.009              0            1            0            0            1            1   False  (3s)
+MITA_S1      1177   235   0.705  0.014              0            1            3            2            2            2   False  (4s)
+MITA_S2      1180   236   0.829  0.018              3            2            1            2            2            2   False  (5s)
+MITA_S3      1187   237   0.675  0.009              0            0            0            0            1            0   False  (5s)
+MITA_S4      1182   236   0.252  0.007              2            1            0            1            0            1   False  (3s)
+IN_LAB1      5961  1192   0.384  0.002              0            2            2            1            1            1   False  (100s)
+IN_KORIDOR   5958  1191   0.401  0.001              1            1            1            3            2            1   False  (72s)
+IN_NLOS1     5931  1186   0.363  0.002              1            1            1            1            1            1   False  (49s)
+IN_NLOS2     6959  1391   0.459  0.001              4            2            1            0            0            0   False  (70s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=8/1608 (p=0.401); bob_seed_beda=9/1608 (p=0.271); konstan=6/1608 (p=0.699); imitasi_seed=8/1608 (p=0.401); imitasi_nonseed=7/1608 (p=0.55); identitas=7/1608 (p=0.55); kunci bob cocok 0/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=6/4960 (p=0.215); bob_seed_beda=6/4960 (p=0.215); konstan=5/4960 (p=0.371); imitasi_seed=5/4960 (p=0.371); imitasi_nonseed=4/4960 (p=0.567); identitas=3/4960 (p=0.762); kunci bob cocok 0/4
+
+=== pair=pos mode=none
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1164   232   0.421  0.024              3            3            3            0            0            0   False  (3s)
+AULIA_S2     1091   218   0.824  0.037              1            1            4            2            2            1   False  (1s)
+AULIA_S3     1071   214   0.751  0.027              2            2            4            2            2            1   False  (1s)
+MITA_S1      1177   235   0.705  0.020              1            1            0            2            2            2   False  (2s)
+MITA_S2      1180   236   0.829  0.021              2            2            1            0            0            2   False  (2s)
+MITA_S3      1187   237   0.675  0.013              3            3            0            3            3            0   False  (2s)
+MITA_S4      1182   236   0.252  0.003              3            3            4            1            1            1   False  (2s)
+IN_LAB1      5961  1192   0.384  0.005              5            5           36            1            1            1   False  (29s)
+IN_KORIDOR   5958  1191   0.401  0.002              6            6            9            1            1            1   False  (36s)
+IN_NLOS1     5931  1186   0.363  0.001              2            2            2            0            0            1   False  (40s)
+IN_NLOS2     6959  1391   0.459  0.005              1            1           17            1            1            0   False  (65s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=15/1608 (p=0.00572); bob_seed_beda=15/1608 (p=0.00572); konstan=16/1608 (p=0.00241); imitasi_seed=10/1608 (p=0.17); imitasi_nonseed=10/1608 (p=0.17); identitas=7/1608 (p=0.55); kunci bob cocok 0/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=14/4960 (p=7.63e-05); bob_seed_beda=14/4960 (p=7.63e-05); konstan=64/4960 (p=5.23e-53); imitasi_seed=3/4960 (p=0.762); imitasi_nonseed=3/4960 (p=0.762); identitas=3/4960 (p=0.762); kunci bob cocok 0/4
+
+=== pair=pos mode=diag
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1164   232   0.421  0.024              1            3            1            0            3            0   False  (3s)
+AULIA_S2     1091   218   0.824  0.047              5            1            0            1            2            1   False  (3s)
+AULIA_S3     1071   214   0.751  0.028              2            3            1            2            3            1   False  (3s)
+MITA_S1      1177   235   0.705  0.030              0            1            1            1            0            2   False  (3s)
+MITA_S2      1180   236   0.829  0.048              2            1            1            1            1            2   False  (3s)
+MITA_S3      1187   237   0.675  0.013              1            0            2            0            0            0   False  (3s)
+MITA_S4      1182   236   0.252  0.002              2            3            2            0            4            1   False  (3s)
+IN_LAB1      5961  1192   0.384  0.007              3            3            0            0            4            1   False  (98s)
+IN_KORIDOR   5958  1191   0.401  0.004              3            3            1            0            1            1   False  (99s)
+IN_NLOS1     5931  1186   0.363  0.003              3            2            2            1            1            1   False  (98s)
+IN_NLOS2     6959  1391   0.459  0.003              6            2            0            0            1            0   False  (100s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=13/1608 (p=0.027); bob_seed_beda=12/1608 (p=0.0533); konstan=8/1608 (p=0.401); imitasi_seed=5/1608 (p=0.827); imitasi_nonseed=13/1608 (p=0.027); identitas=7/1608 (p=0.55); kunci bob cocok 0/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=15/4960 (p=1.99e-05); bob_seed_beda=10/4960 (p=0.00813); konstan=3/4960 (p=0.762); imitasi_seed=1/4960 (p=0.982); imitasi_nonseed=7/4960 (p=0.111); identitas=3/4960 (p=0.762); kunci bob cocok 0/4
+
+=== pair=pos mode=seed_only
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1164   232   0.421  1.000            232            1          232          232            1            0   True  (1s)
+AULIA_S2     1091   218   0.824  1.000            218            1          218          218            1            1   True  (1s)
+AULIA_S3     1071   214   0.751  1.000            214            3          214          214            3            1   True  (1s)
+MITA_S1      1177   235   0.705  1.000            235            1          235          235            1            2   True  (1s)
+MITA_S2      1180   236   0.829  1.000            236            1          236          236            1            2   True  (1s)
+MITA_S3      1187   237   0.675  1.000            237            0          237          237            0            0   True  (1s)
+MITA_S4      1182   236   0.252  1.000            236            0          236          236            0            1   True  (1s)
+IN_LAB1      5961  1192   0.384  1.000           1192            2         1192         1192            2            1   True  (24s)
+IN_KORIDOR   5958  1191   0.401  1.000           1191            1         1191         1191            1            1   True  (23s)
+IN_NLOS1     5931  1186   0.363  1.000           1186            0         1186         1186            0            1   True  (23s)
+IN_NLOS2     6959  1391   0.459  1.000           1391            1         1391         1391            1            0   True  (35s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=1608/1608 (p=0); bob_seed_beda=7/1608 (p=0.55); konstan=1608/1608 (p=0); imitasi_seed=1608/1608 (p=0); imitasi_nonseed=7/1608 (p=0.55); identitas=7/1608 (p=0.55); kunci bob cocok 7/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=4960/4960 (p=0); bob_seed_beda=4/4960 (p=0.567); konstan=4960/4960 (p=0); imitasi_seed=4960/4960 (p=0); imitasi_nonseed=4/4960 (p=0.567); identitas=3/4960 (p=0.762); kunci bob cocok 4/4
+
+=== pair=probe mode=eq2
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1137   227   0.797  0.012              0            2            2            2            0            1   False  (2s)
+AULIA_S2     1079   215   0.987  0.067              0            0            0            1            0            0   False  (2s)
+AULIA_S3     1046   209   0.990  0.083              2            1            0            4            1            2   False  (2s)
+MITA_S1      1156   231   0.992  0.069              3            0            0            2            1            1   False  (2s)
+MITA_S2      1168   233   0.969  0.035              2            1            0            1            0            0   False  (2s)
+MITA_S3      1167   233   0.949  0.036              1            2            2            2            1            1   False  (2s)
+MITA_S4      1157   231   0.943  0.040              0            1            1            1            1            0   False  (2s)
+IN_LAB1      5907  1181   0.763  0.003              2            1            0            3            0            2   False  (64s)
+IN_KORIDOR   5889  1177   0.980  0.011              6            1            2            2            1            0   False  (70s)
+IN_NLOS1     5877  1175   0.919  0.004              0            1            0            0            2            0   False  (40s)
+IN_NLOS2     6888  1377   0.684  0.002              0            2            1            1            1            3   False  (50s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=8/1579 (p=0.401); bob_seed_beda=7/1579 (p=0.55); konstan=5/1579 (p=0.827); imitasi_seed=13/1579 (p=0.027); imitasi_nonseed=4/1579 (p=0.918); identitas=5/1579 (p=0.827); kunci bob cocok 0/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=8/4910 (p=0.0511); bob_seed_beda=5/4910 (p=0.371); konstan=3/4910 (p=0.762); imitasi_seed=6/4910 (p=0.215); imitasi_nonseed=4/4910 (p=0.567); identitas=5/4910 (p=0.371); kunci bob cocok 0/4
+
+=== pair=probe mode=none
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1137   227   0.797  0.039              1            1            2            1            1            1   False  (1s)
+AULIA_S2     1079   215   0.987  0.076              4            4            0            1            1            0   False  (1s)
+AULIA_S3     1046   209   0.990  0.058              3            3            1            2            2            2   False  (1s)
+MITA_S1      1156   231   0.992  0.087              6            6            0            1            1            1   False  (1s)
+MITA_S2      1168   233   0.969  0.065              1            1            1            1            1            0   False  (1s)
+MITA_S3      1167   233   0.949  0.045              2            2            0            3            3            1   False  (1s)
+MITA_S4      1157   231   0.943  0.026              1            1            0            4            4            0   False  (1s)
+IN_LAB1      5907  1181   0.763  0.012             11           11            8            0            0            2   False  (27s)
+IN_KORIDOR   5889  1177   0.980  0.017              2            2            4            0            0            0   False  (33s)
+IN_NLOS1     5877  1175   0.919  0.007              1            1            3            3            3            0   False  (38s)
+IN_NLOS2     6888  1377   0.684  0.010             17           17           24            2            2            3   False  (37s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=18/1579 (p=0.000362); bob_seed_beda=18/1579 (p=0.000362); konstan=4/1579 (p=0.918); imitasi_seed=13/1579 (p=0.027); imitasi_nonseed=13/1579 (p=0.027); identitas=5/1579 (p=0.827); kunci bob cocok 0/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=31/4910 (p=1.17e-17); bob_seed_beda=31/4910 (p=1.17e-17); konstan=39/4910 (p=3.01e-25); imitasi_seed=5/4910 (p=0.371); imitasi_nonseed=5/4910 (p=0.371); identitas=5/4910 (p=0.371); kunci bob cocok 0/4
+
+=== pair=probe mode=diag
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1137   227   0.797  0.066              3            1            1            0            0            1   False  (1s)
+AULIA_S2     1079   215   0.987  0.153              3            2            2            1            0            0   False  (1s)
+AULIA_S3     1046   209   0.990  0.089              5            5            2            2            1            2   False  (1s)
+MITA_S1      1156   231   0.992  0.087              3            4            2            2            1            1   False  (1s)
+MITA_S2      1168   233   0.969  0.156              1            5            3            2            3            0   False  (1s)
+MITA_S3      1167   233   0.949  0.054              0            0            2            2            1            1   False  (1s)
+MITA_S4      1157   231   0.943  0.024              1            1            2            0            2            0   False  (1s)
+IN_LAB1      5907  1181   0.763  0.007              1            2            1            2            1            2   False  (34s)
+IN_KORIDOR   5889  1177   0.980  0.037              5            5            1            0            0            0   False  (37s)
+IN_NLOS1     5877  1175   0.919  0.009              4            2            1            1            0            0   False  (38s)
+IN_NLOS2     6888  1377   0.684  0.008              3            4            1            0            1            3   False  (49s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=16/1579 (p=0.00241); bob_seed_beda=18/1579 (p=0.000362); konstan=14/1579 (p=0.0128); imitasi_seed=9/1579 (p=0.271); imitasi_nonseed=8/1579 (p=0.401); identitas=5/1579 (p=0.827); kunci bob cocok 0/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=13/4910 (p=0.000274); bob_seed_beda=13/4910 (p=0.000274); konstan=4/4910 (p=0.567); imitasi_seed=3/4910 (p=0.762); imitasi_nonseed=2/4910 (p=0.908); identitas=5/4910 (p=0.371); kunci bob cocok 0/4
+
+=== pair=probe mode=seed_only
+sesi            N     M pearson  blok=            bob bob_seed_bed      konstan imitasi_seed imitasi_nons    identitas   (benar pasca-AEC; kunci cocok bob)
+AULIA_S1     1137   227   0.797  1.000            227            1          227          227            1            1   True  (0s)
+AULIA_S2     1079   215   0.987  1.000            215            1          215          215            1            0   True  (0s)
+AULIA_S3     1046   209   0.990  1.000            209            1          209          209            1            2   True  (0s)
+MITA_S1      1156   231   0.992  1.000            231            2          231          231            2            1   True  (0s)
+MITA_S2      1168   233   0.969  1.000            233            1          233          233            1            0   True  (0s)
+MITA_S3      1167   233   0.949  1.000            233            0          233          233            0            1   True  (1s)
+MITA_S4      1157   231   0.943  1.000            231            3          231          231            3            0   True  (0s)
+IN_LAB1      5907  1181   0.763  1.000           1181            1         1181         1181            1            2   True  (14s)
+IN_KORIDOR   5889  1177   0.980  1.000           1177            2         1177         1177            2            0   True  (14s)
+IN_NLOS1     5877  1175   0.919  1.000           1175            1         1175         1175            1            0   True  (14s)
+IN_NLOS2     6888  1377   0.684  1.000           1377            0         1377         1377            0            3   True  (21s)
+  [outdoor] acuan kebetulan 7 (Poisson). bob=1579/1579 (p=0); bob_seed_beda=9/1579 (p=0.271); konstan=1579/1579 (p=0); imitasi_seed=1579/1579 (p=0); imitasi_nonseed=9/1579 (p=0.271); identitas=5/1579 (p=0.827); kunci bob cocok 7/7
+  [indoor] acuan kebetulan 4 (Poisson). bob=4910/4910 (p=0); bob_seed_beda=4/4910 (p=0.567); konstan=4910/4910 (p=0); imitasi_seed=4910/4910 (p=0); imitasi_nonseed=4/4910 (p=0.567); identitas=5/4910 (p=0.371); kunci bob cocok 4/4
+
+=== sapuan L, mode=eq2 & none, pair=probe (hanya bob)
+  eq2   L=  3: bob benar 20/10821, acuan 11, p=0.00929
+  eq2   L=  4: bob benar 18/8114, acuan 11, p=0.0322
+  eq2   L=  5: bob benar 16/6489, acuan 11, p=0.0926
+  eq2   L=  6: bob benar 15/5406, acuan 11, p=0.146
+  eq2   L= 10: bob benar 6/3239, acuan 11, p=0.962
+  eq2   L= 25: bob benar 18/1294, acuan 11, p=0.0322
+  eq2   L= 50: bob benar 16/644, acuan 11, p=0.0926
+  none  L=  3: bob benar 71/10821, acuan 11, p=2.01e-33
+  none  L=  4: bob benar 59/8114, acuan 11, p=4.08e-24
+  none  L=  5: bob benar 49/6489, acuan 11, p=3.75e-17
+  none  L=  6: bob benar 58/5406, acuan 11, p=2.2e-23
+  none  L= 10: bob benar 39/3239, acuan 11, p=4.63e-11
+  none  L= 25: bob benar 35/1294, acuan 11, p=6.51e-09
+  none  L= 50: bob benar 37/644, acuan 11, p=5.78e-10

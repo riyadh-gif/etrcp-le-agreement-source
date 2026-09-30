@@ -1,0 +1,57 @@
+====================================================================
+CATATAN HASIL CAPTURE - SKENARIO LAB1
+Dibuat: 2026-08-23 13:48:37 WIB
+====================================================================
+
+PARAMETER PROBING
+  Paket dikirim         : 6000
+  Paket diterima        : 5936
+  Packet loss           : 1.07%  (64 paket hilang)
+  RTT min/avg/max       : 1.003 / 1.893 / 63.807 ms
+  Interval terukur      : mean 100.50 ms (min 20.63 / max 185.78)
+  Laju tercapai         : 9.951 pps  (target 10 pps / -i 0.1)
+                          diukur dari 5937 selang echo request, retransmisi dikecualikan
+
+JUMLAH SAMPEL RSSI  (target minimum 5400)
+  Hanya frame yang DITERIMA yang punya RSSI; transmisi sendiri tidak diukur.
+
+  stream                      sampel   status       keterangan
+  --------------------------------------------------------------------
+  alice  h_BA (dari bob)        5924   TERPENUHI    diukur di alice
+  bob    h_AB (dari alice)      5921   TERPENUHI    diukur di bob
+  charlie h_AE (alice->E)       5641   95% vs A/B   arah alice, pasif
+  charlie h_BE (bob->E)         5593   94% vs A/B   arah bob, pasif
+
+  Total sampel charlie      : 11234  (dua arah, TIDAK digabung untuk analisis)
+  Perbandingan Eve vs A/B   : total 190%, per arah 94%
+    Target 5400 berlaku untuk link sah (alice/bob). Charlie pihak ketiga pasif:
+    per arah wajar lebih rendah, tapi totalnya justru lebih besar karena dua arah.
+  Efisiensi alice           : 98.7% dari 6000 paket dikirim
+  Efisiensi bob             : 98.7% dari 6000 paket dikirim
+
+STATISTIK RSSI (dBm)
+  stream                          n    min     mean    max     sd  nilai unik
+  ---------------------------------------------------------------------------
+  alice  h_BA (dari bob)       5924    -58   -50.21    -43   1.40          16
+  bob    h_AB (dari alice)     5921    -67   -48.34    -40   1.82          25
+  charlie h_AE (alice->E)      5641    -29   -15.96    -13   0.89           8
+  charlie h_BE (bob->E)        5593    -45   -39.29    -33   0.75          13
+
+RESIPROSITAS ALICE-BOB (pasangan per icmp.seq, bukan timestamp)
+  Seq cocok di kedua node   : 5907
+  Pairing rate              : 98.5% dari 6000 paket
+  Korelasi Pearson rho_AB   : 0.7632
+  Selisih |RSSI_A - RSSI_B| : mean 1.949 dB
+  Sampel selisih <= 1 dB    : 31.4%
+  Rasio variansi bob/alice  : 1.694
+
+CATATAN
+  - Packet loss 1.07% terjadi di KANAL UKUR (bagian dari fenomena yang diteliti,
+    bukan kegagalan alat). Frame yang hilang tidak menghasilkan sampel RSSI.
+  - Semua stream memenuhi target 5400 sampel.
+  - Charlie merekam kedua arah sehingga totalnya sekitar dua kali alice/bob.
+    Kedua arah dianalisis TERPISAH (h_AE dan h_BE), tidak pernah digabung.
+  - Pemasangan antar-node memakai icmp.seq, sehingga drift jam antar perangkat
+    tidak mempengaruhi hasil.
+
+====================================================================

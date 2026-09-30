@@ -1,0 +1,95 @@
+### run id : LAB1-LOS-Statis-H1-26Sep  (combined simultaneous launch)
+### plan   : 6000 pkt @ 10.0 pps (-i 0.1000), payload 56B
+### capture: ~604.0s on each node
+
+[20:35:28] ensuring HTTP servers are up on all nodes (sequential)...
+[20:35:44] bob: http server check failed (TimeoutError)
+[20:35:44] bob: http server attempt 1 failed, retrying
+[20:35:49] bob: http server OK
+[20:36:06] charlie: http server check failed (TimeoutError)
+[20:36:06] charlie: http server attempt 1 failed, retrying
+[20:36:10] charlie: http server OK
+[20:36:44] alice: http server OK
+[20:36:44] preflight: verifying each monitor radio is alive...
+[20:36:50] bob: preflight OK - wlan1mon ch11, 424 frames/4s
+[20:36:55] charlie: preflight OK - snif0 ch11, 336 frames/4s
+[20:37:02] alice: preflight OK - wlan1mon ch11, 591 frames/4s
+[20:37:02] firing all three launches simultaneously...
+[20:37:04] alice: launch OK
+[20:37:04] bob: launch OK
+[20:37:04] charlie: launch OK
+[20:37:04] launch skew window: 2.06s
+[20:37:05] alice: capture running, polling for completion...
+[20:37:05] bob: capture running, polling for completion...
+[20:37:05] charlie: capture running, polling for completion...
+[20:47:17] charlie: done, fetching artifacts...
+[20:47:35] bob: done, fetching artifacts...
+[20:47:59] alice: done, fetching artifacts...
+
+============================================================
+  alice    OK - 5 files
+    LAB1-LOS-Statis-H1-26Sep_alice_sender.summary.txt (1211 bytes)
+    LAB1-LOS-Statis-H1-26Sep_alice_sender.csv (1633831 bytes)
+    LAB1-LOS-Statis-H1-26Sep_alice_sender.ping.txt (357327 bytes)
+    LAB1-LOS-Statis-H1-26Sep_alice_sender.dumpcap.log (232 bytes)
+    LAB1-LOS-Statis-H1-26Sep_alice_sender.pcapng (28054568 bytes)
+  bob      OK - 5 files
+    LAB1-LOS-Statis-H1-26Sep_bob_receiver.summary.txt (1051 bytes)
+    LAB1-LOS-Statis-H1-26Sep_bob_receiver.csv (1626958 bytes)
+    LAB1-LOS-Statis-H1-26Sep_bob_receiver.ping.txt (0 bytes)
+    LAB1-LOS-Statis-H1-26Sep_bob_receiver.dumpcap.log (232 bytes)
+    LAB1-LOS-Statis-H1-26Sep_bob_receiver.pcapng (27514664 bytes)
+  charlie  OK - 5 files
+    LAB1-LOS-Statis-H1-26Sep_charlie_sniffer.summary.txt (1038 bytes)
+    LAB1-LOS-Statis-H1-26Sep_charlie_sniffer.csv (1494575 bytes)
+    LAB1-LOS-Statis-H1-26Sep_charlie_sniffer.ping.txt (0 bytes)
+    LAB1-LOS-Statis-H1-26Sep_charlie_sniffer.dumpcap.log (225 bytes)
+    LAB1-LOS-Statis-H1-26Sep_charlie_sniffer.pcapng (23672080 bytes)
+============================================================
+artifacts -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\LAB1-LOS-Statis-H1-26Sep
+==================================================================
+GATE G3 - Kualitas Kanal (pairing per icmp.seq)
+==================================================================
+  rho_AB_pearson_per_seq          : 0.9354
+  paired_seqs                     : 5885
+  mean_abs_diff_dB                : 0.785
+  pct_within_1dB                  : 87.3
+  unique_rssi_alice(h_BA)         : 23
+  unique_rssi_bob(h_AB)           : 24
+  var_alice(h_BA)                 : 8.4073
+  var_bob(h_AB)                   : 8.5841
+  var_ratio_bob_over_alice        : 1.021
+  verdict                         : PASS
+
+==================================================================
+GATE G6 - Integritas Capture (Charlie dipisah per arah)
+==================================================================
+  samples_alice_h_BA              : 5889
+  samples_bob_h_AB                : 5888
+  samples_charlie_h_AE(alice->E)  : 4901
+  samples_charlie_h_BE(bob->E)    : 4973
+  packets_sent                    : 6000
+  pairing_rate_AB_pct             : 98.1
+  coverage_alice_pct              : 98.2
+  coverage_bob_pct                : 98.1
+  coverage_charlie_AE_pct         : 81.7
+  coverage_charlie_BE_pct         : 82.9
+  interval_ms_alice               : {'median': 102.89, 'p10': 100.01, 'p90': 104.14, 'max': 133.77}
+  interval_ms_charlie             : {'median': 103.52, 'max': 1015.93}
+  packet_loss_pct                 : 0.05
+  verdict                         : PASS
+
+==================================================================
+FIELD QC
+==================================================================
+  bob_csv_nonempty                : OK
+  alice_samples>=90pct            : OK
+  bob_samples>=90pct              : OK
+  charlie_both_directions         : OK
+  pairing_AB>=95pct               : OK
+  packet_loss<=5pct               : OK
+  rssi_sd_dB alice/bob            : 2.90 / 2.93
+
+>>> LULUS: boleh bongkar setup.
+
+saved -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\LAB1-LOS-Statis-H1-26Sep\gate_report.json

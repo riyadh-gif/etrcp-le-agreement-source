@@ -1,0 +1,26 @@
+--- analisis/r52_eve_selaras_asli_holdout.py	2026-09-29 07:14:15.507069490 +0000
++++ hasil/holdout_20260929/eksploratori/r52_eve_arahalice.py	2026-09-29 07:48:52.685503413 +0000
+@@ -1,3 +1,5 @@
++# EKSPLORATORI (tidak dipraregistrasi): Eve memakai trace arah-ALICE (eve_alice.csv -> alice_hcap_output.csv
++# panen HO_EVE_*), bukan arah-Bob seperti prosedur baku. Selain baris itu dan path HERE, identik dengan sumbernya.
+ #!/usr/bin/env python3
+ """R52 - uji Eve SELARAS untuk konfigurasi ASLI (bukan mean/bin-32).
+ 
+@@ -21,7 +23,7 @@
+ """
+ import csv, json, os, sys
+ import numpy as np
+-HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE)
++HERE='<ALICE_BASE>/analisis'; ROOT=os.path.dirname(HERE)
+ sys.path.insert(0,ROOT); sys.path.insert(0,HERE)
+ import ETRCP_LE_Alice as A
+ import m4_gerbang_bob as B
+@@ -66,7 +68,7 @@
+ for lbl,scen,prof in SESS:
+     d=os.path.join(H,scen); ed=os.path.join(H,eve_name(scen))
+     if not os.path.isdir(d): print(f"{lbl:<6}{scen:<12}  panen tak ada"); continue
+-    esig=A.load_hcap_signal(os.path.join(ed,'bob_hcap_output.csv')) if os.path.isdir(ed) else None
++    esig=A.load_hcap_signal(os.path.join(ed,'alice_hcap_output.csv')) if os.path.isdir(ed) else None
+     gt={r['block_idx']:r for r in rows(os.path.join(d,'alice_groundtruth_PINs.csv'))}
+     bob={r['block_idx']:r['reason'] for r in rows(os.path.join(d,'bob_decapsulation_results.csv'))}
+     tmax=B.PROFILES[prof]['TMAX']

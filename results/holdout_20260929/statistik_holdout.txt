@@ -1,0 +1,71 @@
+<ALICE_HOME>/.local/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+<ALICE_HOME>/.local/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Acuan analitik pasangan acak (permutasi seragam n=8, RO1+RO2): 2(8-H_8) = 10.56
+
+=== MODE orig ===
+sesi        R  rek  M_Bob  ident  k-16 k-30 k-40 k-50 k-60 k-75 k_any  Eve(avail)  dAB(n)      dAE(n)      dRand(n)       p(Bob,id) p(Bob,Eve) p(Bob,k_any)
+HO_A1       46   26     5      1     2    4    7    8    8   10    14    0(  4)    5.46( 26)   7.25(  4)  10.33( 1144)      0.203    0.0557    0.0375
+HO_A2       52   17     0      0     1    6    7    7    7   10    14    0(  7)    5.65( 17)   5.71(  7)  10.38(  850)          1         1  4.45e-05
+HO_A3       50   23     0      0     0    4    6    6    7    6    11    0( 13)    6.13( 23)   6.08( 13)  10.32( 1127)          1         1  0.000527
+HO_B1      106   88    10      0     3    8   13   13   11   11    24    9(106)    4.55( 88)   5.04(106)  10.26( 9240)    0.00156         1    0.0141
+HO_B2       88   71     6      0     2   11   11   11   12   11    20    6( 81)    5.31( 71)   5.20( 81)  10.14( 6177)     0.0286         1   0.00498
+HO_B3       95   88    10      0     2    8   15   12   15   14    26    3( 95)    5.19( 88)   5.78( 95)  10.25( 8272)    0.00152    0.0812   0.00499
+HO_B4       92   82    12      0     2    8    8   13   15   17    27    4( 92)    4.18( 82)   5.66( 92)  10.24( 7462)   0.000333    0.0642    0.0109
+HO_LAB1     94   77    31      0     5   18   33   34   42   39    63   23( 68)    2.36( 77)   2.76( 68)  10.12( 7161)   4.77e-11     0.259  5.06e-06
+HO_KORIDOR 105   90     7      0     4   11   12   11   14   13    22    5( 54)    5.32( 90)   4.33( 54)  10.29( 9360)     0.0141     0.768   0.00444
+HO_NLOS1    92   73     6      0     2    9   12   11   13    5    20    6( 59)    5.04( 73)   4.47( 59)  10.21( 6643)     0.0287         1   0.00514
+  OUTDOOR gabungan ronde: R=529 rek=395 Bob=43 ident=1 k_any=136 Eve=22 (Eve tersedia 398)
+    cluster bootstrap Bob/diumumkan              0.081  95% CI [0.045, 0.108]  (k=7 sesi)
+    cluster bootstrap Bob/terekonstruksi         0.109  95% CI [0.075, 0.133]  (k=7 sesi)
+    cluster bootstrap identitas/diumumkan        0.002  95% CI [0.000, 0.007]  (k=7 sesi)
+    cluster bootstrap konstanta-any/diumumkan    0.257  95% CI [0.235, 0.281]  (k=7 sesi)
+    cluster bootstrap Eve/diumumkan              0.042  95% CI [0.016, 0.063]  (k=7 sesi)
+    cluster bootstrap selisih (Bob - ident)/R        +0.079  95% CI [+0.045, +0.105]
+    cluster bootstrap selisih (Bob - k_any)/R        -0.176  95% CI [-0.211, -0.153]
+    cluster bootstrap selisih (Bob - eve)/R        +0.040  95% CI [+0.012, +0.071]
+    rerata antar-sesi proporsi Bob/R = 0.072; sesi dengan Bob>0: 5/7; sesi dengan penyerang-terbatas (ident|k_any) >0: 7/7; sesi dengan Eve>0: 4/7
+  INDOOR gabungan ronde: R=291 rek=240 Bob=44 ident=0 k_any=105 Eve=34 (Eve tersedia 181)
+    cluster bootstrap Bob/diumumkan              0.151  95% CI [0.065, 0.330]  (k=3 sesi)
+    cluster bootstrap Bob/terekonstruksi         0.183  95% CI [0.078, 0.403]  (k=3 sesi)
+    cluster bootstrap identitas/diumumkan        0.000  95% CI [0.000, 0.000]  (k=3 sesi)
+    cluster bootstrap konstanta-any/diumumkan    0.361  95% CI [0.210, 0.670]  (k=3 sesi)
+    cluster bootstrap Eve/diumumkan              0.117  95% CI [0.048, 0.245]  (k=3 sesi)
+    cluster bootstrap selisih (Bob - ident)/R        +0.151  95% CI [+0.065, +0.330]
+    cluster bootstrap selisih (Bob - k_any)/R        -0.210  95% CI [-0.340, -0.143]
+    cluster bootstrap selisih (Bob - eve)/R        +0.034  95% CI [+0.000, +0.085]
+    rerata antar-sesi proporsi Bob/R = 0.154; sesi dengan Bob>0: 3/3; sesi dengan penyerang-terbatas (ident|k_any) >0: 3/3; sesi dengan Eve>0: 3/3
+
+=== MODE mean32x ===
+sesi        R  rek  M_Bob  ident  k-16 k-30 k-40 k-50 k-60 k-75 k_any  Eve(avail)  dAB(n)      dAE(n)      dRand(n)       p(Bob,id) p(Bob,Eve) p(Bob,k_any)
+HO_A1       12   11     1      0     0    0    0    0    0    0     0    0(  0)    9.42( 12)    nan(  0)  10.63(  132)          1         1         1
+HO_A2       11    8     0      0     0    0    0    0    0    0     0    0(  1)    9.73( 11)  10.00(  1)  10.33(  110)          1         1         1
+HO_A3       11   10     0      0     0    0    0    0    0    0     0    0(  1)    9.82( 11)   4.00(  1)  10.13(  110)          1         1         1
+HO_B1       14   14     3      0     0    0    0    0    0    0     0    0( 14)    5.71( 14)  10.64( 14)  10.37(  182)      0.222     0.222     0.222
+HO_B2       11   11     0      0     0    0    0    0    0    0     0    0(  7)    7.73( 11)   9.29(  7)   9.76(  110)          1         1         1
+HO_B3       14   14     0      1     1    1    1    1    1    1     1    1( 14)    8.86( 14)   9.86( 14)  10.16(  182)          1         1         1
+HO_B4       13   13     5      3     3    3    3    3    3    3     3    3( 13)    3.85( 13)   7.46( 13)   9.96(  156)      0.673     0.673     0.673
+HO_LAB1     13   12     0      0     0    0    0    0    0    0     0    0(  6)    6.23( 13)   9.50(  6)  10.37(  156)          1         1         1
+HO_KORIDOR  15   15     0      0     0    0    0    0    0    0     0    0(  0)    6.73( 15)    nan(  0)  10.22(  210)          1         1         1
+HO_NLOS1    12   12     0      0     0    0    0    0    0    0     0    0(  2)   10.50( 12)   9.00(  2)  10.95(  132)          1         1         1
+  OUTDOOR gabungan ronde: R=86 rek=81 Bob=9 ident=4 k_any=4 Eve=4 (Eve tersedia 50)
+    cluster bootstrap Bob/diumumkan              0.105  95% CI [0.011, 0.211]  (k=7 sesi)
+    cluster bootstrap Bob/terekonstruksi         0.111  95% CI [0.012, 0.221]  (k=7 sesi)
+    cluster bootstrap identitas/diumumkan        0.047  95% CI [0.000, 0.115]  (k=7 sesi)
+    cluster bootstrap konstanta-any/diumumkan    0.047  95% CI [0.000, 0.115]  (k=7 sesi)
+    cluster bootstrap Eve/diumumkan              0.047  95% CI [0.000, 0.115]  (k=7 sesi)
+    cluster bootstrap selisih (Bob - ident)/R        +0.058  95% CI [-0.012, +0.135]
+    cluster bootstrap selisih (Bob - k_any)/R        +0.058  95% CI [-0.012, +0.135]
+    cluster bootstrap selisih (Bob - eve)/R        +0.058  95% CI [-0.012, +0.135]
+    rerata antar-sesi proporsi Bob/R = 0.097; sesi dengan Bob>0: 3/7; sesi dengan penyerang-terbatas (ident|k_any) >0: 2/7; sesi dengan Eve>0: 2/7
+  INDOOR gabungan ronde: R=40 rek=39 Bob=0 ident=0 k_any=0 Eve=0 (Eve tersedia 8)
+    cluster bootstrap Bob/diumumkan              0.000  95% CI [0.000, 0.000]  (k=3 sesi)
+    cluster bootstrap Bob/terekonstruksi         0.000  95% CI [0.000, 0.000]  (k=3 sesi)
+    cluster bootstrap identitas/diumumkan        0.000  95% CI [0.000, 0.000]  (k=3 sesi)
+    cluster bootstrap konstanta-any/diumumkan    0.000  95% CI [0.000, 0.000]  (k=3 sesi)
+    cluster bootstrap Eve/diumumkan              0.000  95% CI [0.000, 0.000]  (k=3 sesi)
+    cluster bootstrap selisih (Bob - ident)/R        +0.000  95% CI [+0.000, +0.000]
+    cluster bootstrap selisih (Bob - k_any)/R        +0.000  95% CI [+0.000, +0.000]
+    cluster bootstrap selisih (Bob - eve)/R        +0.000  95% CI [+0.000, +0.000]
+    rerata antar-sesi proporsi Bob/R = 0.000; sesi dengan Bob>0: 0/3; sesi dengan penyerang-terbatas (ident|k_any) >0: 0/3; sesi dengan Eve>0: 0/3

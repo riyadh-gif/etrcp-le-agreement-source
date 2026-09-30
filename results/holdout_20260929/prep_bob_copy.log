@@ -1,0 +1,21 @@
+HO_A1/Bob/A1-Outdoor-DualMobile-10m-H1-28Sep_bob_receiver.csv: OK
+HO_A2/Bob/A2-Outdoor-DualMobile-15m-H1-28Sep_bob_receiver.csv: OK
+HO_A3/Bob/A3-Outdoor-DualMobile-Perimeter-H1-28Sep_bob_receiver.csv: OK
+HO_B1/Bob/B1-Outdoor-MobileStatic-10m-H1-28Sep_bob_receiver.csv: OK
+HO_B2/Bob/B2-Outdoor-MobileStatic-20m-H1-28Sep_bob_receiver.csv: OK
+HO_B3/Bob/B3-Outdoor-MobileStatic-30m-H1-28Sep_bob_receiver.csv: OK
+HO_B4/Bob/B4-Outdoor-MobileStatic-40m-H1-28Sep_bob_receiver.csv: OK
+HO_KORIDOR/Bob/Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.csv: OK
+HO_LAB1/Bob/LAB1-LOS-Statis-H1-26Sep_bob_receiver.csv: OK
+HO_NLOS1/Bob/1Tembok-NLOS-AliceMobile-H1-26Sep_bob_receiver.csv: OK
+HO_A1/Eve/A1-Outdoor-DualMobile-10m-H1-28Sep_eve_bob.csv: OK
+HO_A2/Eve/A2-Outdoor-DualMobile-15m-H1-28Sep_eve_bob.csv: OK
+HO_A3/Eve/A3-Outdoor-DualMobile-Perimeter-H1-28Sep_eve_bob.csv: OK
+HO_B1/Eve/B1-Outdoor-MobileStatic-10m-H1-28Sep_eve_bob.csv: OK
+HO_B2/Eve/B2-Outdoor-MobileStatic-20m-H1-28Sep_eve_bob.csv: OK
+HO_B3/Eve/B3-Outdoor-MobileStatic-30m-H1-28Sep_eve_bob.csv: OK
+HO_B4/Eve/B4-Outdoor-MobileStatic-40m-H1-28Sep_eve_bob.csv: OK
+HO_KORIDOR/Eve/Koridor-LOS-AliceMobile-H1-26Sep_eve_bob.csv: OK
+HO_LAB1/Eve/LAB1-LOS-Statis-H1-26Sep_eve_bob.csv: OK
+HO_NLOS1/Eve/1Tembok-NLOS-AliceMobile-H1-26Sep_eve_bob.csv: OK
+2026-09-29T07:10:25Z salinan Bob diverifikasi sha256; semua csv data_holdout dibuat read-only di kedua mesin

@@ -1,0 +1,4482 @@
+{
+ "HO_A1": {
+  "prof": "aulia",
+  "tmax": 500,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_A1_run1",
+  "rounds": [
+   {
+    "block_idx": "6",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "18",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "30",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "47",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "56",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "62",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "75",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "85",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "96",
+    "konstan-16": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     7,
+     "exhausted*"
+    ],
+    "identitas": [
+     7,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "105",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "113",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "123",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   }
+  ]
+ },
+ "HO_A2": {
+  "prof": "aulia",
+  "tmax": 500,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_A2_run1",
+  "rounds": [
+   {
+    "block_idx": "17",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "25",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     10,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "43",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "58",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "70",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "83",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "94",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "107",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "124",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "131",
+    "konstan-16": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     6,
+     "exhausted*"
+    ],
+    "identitas": [
+     6,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "138",
+    "konstan-16": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     4,
+     "exhausted*"
+    ],
+    "identitas": [
+     4,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   }
+  ]
+ },
+ "HO_A3": {
+  "prof": "aulia",
+  "tmax": 500,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_A3_run1",
+  "rounds": [
+   {
+    "block_idx": "19",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     4,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "26",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "34",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "57",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "73",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "82",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "92",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "100",
+    "konstan-16": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     4,
+     "exhausted*"
+    ],
+    "identitas": [
+     4,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "106",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "116",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "124",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   }
+  ]
+ },
+ "HO_B1": {
+  "prof": "mita",
+  "tmax": 100,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_B1_run1",
+  "rounds": [
+   {
+    "block_idx": "6",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "13",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     10,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "22",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     13,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "33",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "42",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     7,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "48",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     10,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "55",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     10,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "64",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     9,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "71",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     9,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "80",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "87",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "99",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "107",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "113",
+    "konstan-16": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     14,
+     "exhausted*"
+    ],
+    "identitas": [
+     14,
+     "exhausted*"
+    ],
+    "eve": [
+     13,
+     "exhausted*"
+    ]
+   }
+  ]
+ },
+ "HO_B2": {
+  "prof": "mita",
+  "tmax": 100,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_B2_run1",
+  "rounds": [
+   {
+    "block_idx": "5",
+    "konstan-16": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     14,
+     "exhausted*"
+    ],
+    "identitas": [
+     14,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "11",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "18",
+    "konstan-16": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     3,
+     "exhausted*"
+    ],
+    "identitas": [
+     3,
+     "exhausted*"
+    ],
+    "eve": [
+     7,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "26",
+    "konstan-16": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     6,
+     "exhausted*"
+    ],
+    "identitas": [
+     6,
+     "exhausted*"
+    ],
+    "eve": [
+     8,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "36",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     8,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "44",
+    "konstan-16": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     6,
+     "exhausted*"
+    ],
+    "identitas": [
+     6,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "54",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "63",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "74",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "89",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     8,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "102",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   }
+  ]
+ },
+ "HO_B3": {
+  "prof": "mita",
+  "tmax": 100,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_B3_run1",
+  "rounds": [
+   {
+    "block_idx": "6",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     7,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "13",
+    "konstan-16": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     14,
+     "exhausted*"
+    ],
+    "identitas": [
+     14,
+     "exhausted*"
+    ],
+    "eve": [
+     13,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "23",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     9,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "33",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     10,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "39",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "48",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "55",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     9,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "68",
+    "konstan-16": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     6,
+     "exhausted*"
+    ],
+    "identitas": [
+     6,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "74",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "82",
+    "konstan-16": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     7,
+     "exhausted*"
+    ],
+    "identitas": [
+     7,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "90",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     9,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "99",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "105",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "115",
+    "konstan-16": [
+     0,
+     "direct"
+    ],
+    "konstan-30": [
+     0,
+     "direct"
+    ],
+    "konstan-40": [
+     0,
+     "direct"
+    ],
+    "konstan-50": [
+     0,
+     "direct"
+    ],
+    "konstan-60": [
+     0,
+     "direct"
+    ],
+    "konstan-75": [
+     0,
+     "direct"
+    ],
+    "identitas": [
+     0,
+     "direct"
+    ],
+    "eve": [
+     0,
+     "direct"
+    ]
+   }
+  ]
+ },
+ "HO_B4": {
+  "prof": "mita",
+  "tmax": 100,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_B4_run1",
+  "rounds": [
+   {
+    "block_idx": "6",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "18",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     9,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "24",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "33",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     10,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "39",
+    "konstan-16": [
+     2,
+     "exhausted"
+    ],
+    "konstan-30": [
+     2,
+     "exhausted"
+    ],
+    "konstan-40": [
+     2,
+     "exhausted"
+    ],
+    "konstan-50": [
+     2,
+     "exhausted"
+    ],
+    "konstan-60": [
+     2,
+     "exhausted"
+    ],
+    "konstan-75": [
+     2,
+     "exhausted"
+    ],
+    "identitas": [
+     2,
+     "exhausted"
+    ],
+    "eve": [
+     2,
+     "exhausted"
+    ]
+   },
+   {
+    "block_idx": "50",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     13,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "56",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     8,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "69",
+    "konstan-16": [
+     0,
+     "direct"
+    ],
+    "konstan-30": [
+     0,
+     "direct"
+    ],
+    "konstan-40": [
+     0,
+     "direct"
+    ],
+    "konstan-50": [
+     0,
+     "direct"
+    ],
+    "konstan-60": [
+     0,
+     "direct"
+    ],
+    "konstan-75": [
+     0,
+     "direct"
+    ],
+    "identitas": [
+     0,
+     "direct"
+    ],
+    "eve": [
+     0,
+     "direct"
+    ]
+   },
+   {
+    "block_idx": "76",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "87",
+    "konstan-16": [
+     1,
+     "depth1"
+    ],
+    "konstan-30": [
+     1,
+     "depth1"
+    ],
+    "konstan-40": [
+     1,
+     "depth1"
+    ],
+    "konstan-50": [
+     1,
+     "depth1"
+    ],
+    "konstan-60": [
+     1,
+     "depth1"
+    ],
+    "konstan-75": [
+     1,
+     "depth1"
+    ],
+    "identitas": [
+     1,
+     "depth1"
+    ],
+    "eve": [
+     1,
+     "depth1"
+    ]
+   },
+   {
+    "block_idx": "98",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "105",
+    "konstan-16": [
+     0,
+     "direct"
+    ],
+    "konstan-30": [
+     0,
+     "direct"
+    ],
+    "konstan-40": [
+     0,
+     "direct"
+    ],
+    "konstan-50": [
+     0,
+     "direct"
+    ],
+    "konstan-60": [
+     0,
+     "direct"
+    ],
+    "konstan-75": [
+     0,
+     "direct"
+    ],
+    "identitas": [
+     0,
+     "direct"
+    ],
+    "eve": [
+     0,
+     "direct"
+    ]
+   },
+   {
+    "block_idx": "112",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     9,
+     "exhausted*"
+    ]
+   }
+  ]
+ },
+ "HO_LAB1": {
+  "prof": "mita",
+  "tmax": 100,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_LAB1_run1",
+  "rounds": [
+   {
+    "block_idx": "6",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "12",
+    "konstan-16": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     4,
+     "exhausted*"
+    ],
+    "identitas": [
+     4,
+     "exhausted*"
+    ],
+    "eve": [
+     7,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "19",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "27",
+    "konstan-16": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     4,
+     "exhausted*"
+    ],
+    "identitas": [
+     4,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "38",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "54",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     12,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "61",
+    "konstan-16": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     3,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     3,
+     "exhausted*"
+    ],
+    "identitas": [
+     3,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "74",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "87",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     5,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "93",
+    "konstan-16": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     14,
+     "exhausted*"
+    ],
+    "identitas": [
+     14,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "105",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     11,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "113",
+    "konstan-16": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     7,
+     "exhausted*"
+    ],
+    "identitas": [
+     7,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "119",
+    "konstan-16": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     14,
+     "exhausted*"
+    ],
+    "identitas": [
+     14,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   }
+  ]
+ },
+ "HO_KORIDOR": {
+  "prof": "mita",
+  "tmax": 100,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_KORIDOR_run1",
+  "rounds": [
+   {
+    "block_idx": "6",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "13",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "24",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "34",
+    "konstan-16": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     14,
+     "exhausted*"
+    ],
+    "identitas": [
+     14,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "43",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "50",
+    "konstan-16": [
+     5,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     5,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     5,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     5,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     5,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     5,
+     "exhausted*"
+    ],
+    "identitas": [
+     5,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "56",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "65",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "75",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "84",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "91",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "99",
+    "konstan-16": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     6,
+     "exhausted*"
+    ],
+    "identitas": [
+     6,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "107",
+    "konstan-16": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     8,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     8,
+     "exhausted*"
+    ],
+    "identitas": [
+     8,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "114",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "124",
+    "konstan-16": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     4,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     4,
+     "exhausted*"
+    ],
+    "identitas": [
+     4,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   }
+  ]
+ },
+ "HO_NLOS1": {
+  "prof": "mita",
+  "tmax": 100,
+  "eve_dir": "hasil/holdout_20260929/mean32x/harvest_sfx/HO_EVE_NLOS1_run1",
+  "rounds": [
+   {
+    "block_idx": "9",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "22",
+    "konstan-16": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     9,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     9,
+     "exhausted*"
+    ],
+    "identitas": [
+     9,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "31",
+    "konstan-16": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     11,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     11,
+     "exhausted*"
+    ],
+    "identitas": [
+     11,
+     "exhausted*"
+    ],
+    "eve": [
+     10,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "44",
+    "konstan-16": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     7,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     7,
+     "exhausted*"
+    ],
+    "identitas": [
+     7,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "53",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "62",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "71",
+    "konstan-16": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     12,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     12,
+     "exhausted*"
+    ],
+    "identitas": [
+     12,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "79",
+    "konstan-16": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     14,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     14,
+     "exhausted*"
+    ],
+    "identitas": [
+     14,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "92",
+    "konstan-16": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     6,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     6,
+     "exhausted*"
+    ],
+    "identitas": [
+     6,
+     "exhausted*"
+    ],
+    "eve": [
+     8,
+     "exhausted*"
+    ]
+   },
+   {
+    "block_idx": "100",
+    "konstan-16": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     13,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     13,
+     "exhausted*"
+    ],
+    "identitas": [
+     13,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "107",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   },
+   {
+    "block_idx": "114",
+    "konstan-16": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-30": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-40": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-50": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-60": [
+     10,
+     "exhausted*"
+    ],
+    "konstan-75": [
+     10,
+     "exhausted*"
+    ],
+    "identitas": [
+     10,
+     "exhausted*"
+    ],
+    "eve": [
+     -1,
+     "blok_eve_tak_ada"
+    ]
+   }
+  ]
+ }
+}

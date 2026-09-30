@@ -1,0 +1,7 @@
+RE MITA_S1     RE0_seperti_hidup  N= 1177    3.6s
+RE MITA_S1     RE1_pi_off         N= 1177    7.9s
+RE MITA_S1     RE2_tepi_off       N= 1028    3.4s
+RE MITA_S1     RE3_tanpa_ma       N= 1177    1.9s
+PF MITA_S1     PF0_setia_paper  jendela=  4   29.5s
+PF MITA_S1     PF1_pi_off       jendela=  4  139.8s
+tersimpan <ALICE_BASE>/hasil/baseline_r2/No3/no3_per_kunci_p4.csv

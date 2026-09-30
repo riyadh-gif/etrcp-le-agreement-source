@@ -1,0 +1,24 @@
+per sesi: pasangan blok berlabel, beda label, ronde terdampak
+
+  A1  pasangan  24 beda   3 ( 12.5%)  ronde bin-32  1 terdampak  0  |  ronde hidup   5 terdampak   0
+  A2  pasangan  22 beda   0 (  0.0%)  ronde bin-32  3 terdampak  0  |  ronde hidup  11 terdampak   0
+  A3  pasangan  22 beda   5 ( 22.7%)  ronde bin-32  2 terdampak  1  |  ronde hidup   9 terdampak   4
+  B1  pasangan  24 beda   9 ( 37.5%)  ronde bin-32  2 terdampak  0  |  ronde hidup  19 terdampak   4
+  B2  pasangan  24 beda   4 ( 16.7%)  ronde bin-32  2 terdampak  0  |  ronde hidup  16 terdampak   3
+  B3  pasangan  24 beda   4 ( 16.7%)  ronde bin-32  2 terdampak  0  |  ronde hidup  13 terdampak   1
+  B4  pasangan  24 beda   9 ( 37.5%)  ronde bin-32  2 terdampak  1  |  ronde hidup  18 terdampak   5
+  C   pasangan 120 beda  14 ( 11.7%)  ronde bin-32 15 terdampak  2  |  ronde hidup  98 terdampak   9
+  D   pasangan 120 beda  38 ( 31.7%)  ronde bin-32 14 terdampak  9  |  ronde hidup  98 terdampak  21
+  E   pasangan 119 beda  42 ( 35.3%)  ronde bin-32 13 terdampak  9  |  ronde hidup  93 terdampak  25
+  F   pasangan 140 beda  16 ( 11.4%)  ronde bin-32 19 terdampak  0  |  ronde hidup 131 terdampak  11
+
+outdoor  pasangan blok 164  beda  34  disagreement 0.2073
+         blok di ronde bin-32  84, beda   3 (0.0357)
+         ronde bin-32 14, memuat >=1 blok beda:  2 (14%)
+         ronde konfigurasi asli  91, memuat >=1 blok beda:  17 (19%)
+indoor   pasangan blok 499  beda 110  disagreement 0.2204
+         blok di ronde bin-32 366, beda  26 (0.0710)
+         ronde bin-32 61, memuat >=1 blok beda: 20 (33%)
+         ronde konfigurasi asli 420, memuat >=1 blok beda:  66 (16%)
+
+GABUNGAN pasangan 663 beda 144 disagreement 0.2172  (naskah lama: 134/666 = 0,2012)

@@ -1,0 +1,29 @@
+Serah terima untuk agen No3 (KeyCome). Ditulis agen No1/No4 sebelum lingkup dipersempit, 29 Sep 2026.
+Tidak ada yang dijalankan di luar yang tercatat di bawah. Pakai atau abaikan.
+
+Berkas (di hasil/baseline_r2/, BUKAN di No3/):
+  keycome_replica.py     replika luring. Sisi Alice disalin dari ../No3 (01, 02, 03, skg_preprocessing),
+                         algoritma identik dengan arsip/baselines/keycome_du2024; 03 hanya beda transport
+                         (paramiko) dari .bak_pre_paramiko_20260827. Sisi Bob (04/05) TIDAK ada lokal
+                         (hanya di mesin Bob); dekapsulasi disusun ulang dari [5] Sec. IV-F (ADMM box-LS
+                         domain FFT, pembulatan, BCH(63,30) de-interleave).
+  keycome_diagnostic.py  kerangka probe (V0..V4, bob/const_L/imit/ident) + gerbang terhadap
+                         hasil/logs/baseline_paramiko/No3_<S>_full.log. BELUM DIJALANKAN.
+
+Yang sudah terukur:
+  1. Gerbang tingkat-byte terhadap artefak run hidup terakhir (No3/output = IN_NLOS2_hcap):
+     S_A, S_B (EVAL_04_Bob_Adjusted_RSSI.csv), baris sirkulan A, dan b_A direproduksi dengan
+     selisih maks 2.7e-12; dekapsulasi rekonstruksi pada b_A hidup: 0 galat pra-BCH, 0 tak-pasti,
+     kunci cocok. rho otomatis log (5.005e7) TIDAK cocok dengan rumus saya (mean|R|^2 = 3.66e8);
+     masalahnya konveks sehingga titik tetap ADMM tidak bergantung rho, tapi rumus rho hidup belum
+     direkonstruksi.
+  2. Angka gerbang hidup (log full): 11/11 kunci cocok; galat pra-BCH 0/567 kecuali MITA_S1 1/567
+     (6 bit tak-pasti, IR dijalankan). Korelasi S_A-S_B hidup 0.924-0.9997.
+  3. DUGAAN kuat, belum diuji dengan dekapsulasi: MA(150) mode='same' (pilihan kami, tidak ada di
+     paper [5]) mengisi tepi dengan nol, sehingga jejak konstan menghasilkan bentuk trapesium yang
+     sama di semua node. Kosinus antara jejak Alice ter-MA-tersentral dan MA dari konstanta -45 dBm:
+     AULIA_S1 0.976, MITA_S1 0.833, IN_LAB1 0.919. Kosinus A-B bagian interior (tanpa 150 sampel
+     tepi): 0.987 / 0.927 / 0.931. Artinya penyerang tanpa kanal dengan grid level konstan kemungkinan
+     besar ikut membuka b_A pada V0, dan ablasi tepi (MA 'valid') adalah pembeda yang relevan.
+     Pi saja tidak menciptakan kesepakatan (transformasi linear yang sama); ia menyebarkan komponen
+     bersama berdimensi rendah ke semua frekuensi.

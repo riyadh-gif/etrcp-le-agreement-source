@@ -1,0 +1,40 @@
+=== TABEL KGR GABUNGAN (LaTeX rows) ===
+Trial & Probing\,(s) & ETRCP\,(bit) & MR\,(bit) & Pre-PA\,(bit) & Pool\,(bit/s) & Delivery\,(bit/s) \\
+A1 & 119.92 & 512 & 8{,}192 & 8{,}704 & 69.86 & 4.11 \\
+A2 & 115.36 & 1{,}536 & 8{,}192 & 9{,}728 & 80.57 & 12.72 \\
+A3 & 112.06 & 512 & 8{,}192 & 8{,}704 & 74.49 & 4.38 \\
+B1 & 119.89 & 1{,}536 & 8{,}192 & 9{,}728 & 77.15 & 12.18 \\
+B2 & 119.99 & 512 & 8{,}192 & 8{,}704 & 69.22 & 4.07 \\
+B3 & 119.95 & 768 & 8{,}192 & 8{,}960 & 71.54 & 6.13 \\
+B4 & 119.91 & 768 & 8{,}192 & 8{,}960 & 71.03 & 6.09 \\
+MIDRULE
+C & 596.65 & 7{,}680 & 8{,}192 & 15{,}872 & 25.76 & 12.46 \\
+D & 601.85 & 1{,}536 & 8{,}192 & 9{,}728 & 15.53 & 2.45 \\
+E & 601.87 & 2{,}048 & 8{,}192 & 10{,}240 & 16.44 & 3.29 \\
+F & 701.88 & 17{,}408 & 8{,}192 & 25{,}600 & 35.50 & 24.14 \\
+Mean outdoor & 118.15$\pm$3.18 & 878$\pm$464 & 8{,}192 & 9070$\pm$464 & 73.41$\pm$4.20 & 7.10$\pm$3.76 \\
+Mean indoor & 625.56$\pm$50.94 & 7168$\pm$7372 & 8{,}192 & 15360$\pm$7372 & 23.31$\pm$9.35 & 10.59$\pm$10.11 \\
+
+exec ETRCP-LE per sesi (s): {'A1': 4.67, 'A2': 5.38, 'A3': 4.79, 'B1': 6.2, 'B2': 5.76, 'B3': 5.29, 'B4': 6.24, 'C': 19.51, 'D': 24.67, 'E': 21.18, 'F': 19.26}
+  exec outdoor: mean 5.48 sd 0.63 min 4.67 max 6.24; fraksi exec/T: 4.4%
+  pool outdoor: mean 73.41 sd 4.20; deliv mean 7.10 sd 3.76 min 4.07 max 12.72
+  exec indoor: mean 21.16 sd 2.49 min 19.26 max 24.67; fraksi exec/T: 3.3%
+  pool indoor: mean 23.31 sd 9.35; deliv mean 10.59 sd 10.11 min 2.45 max 24.14
+
+=== WAKTU EKSEKUSI (paramiko, kondisi full) ===
+MCQSG+Cascade   outdoor n=7 mean= 17.63 sd= 0.48 min= 17.11 max= 18.42  indoor n=4 mean= 27.38 sd= 2.99 min= 24.50 max= 30.13
+SIM-SKG         outdoor n=7 mean=  3.54 sd= 0.35 min=  3.30 max=  4.25  indoor n=4 mean= 14.65 sd= 2.43 min= 12.66 max= 18.02
+KeyCome         outdoor n=7 mean= 24.61 sd= 4.78 min= 21.64 max= 35.33  indoor n=4 mean= 24.08 sd= 2.27 min= 21.37 max= 26.86
+TRCP+BCH        outdoor n=7 mean=  7.64 sd= 0.21 min=  7.45 max=  7.99  indoor n=4 mean=  9.55 sd= 1.13 min=  8.34 max= 10.98
+
+=== MATCHED YIELD (paramiko), kedua kampanye ===
+-- outdoor
+  MCQSG+Cascade  full: kdr 14.64 [10.99-21.66]  key   3450.9   hcap: kdr 15.59 [11.40-24.63]  key   2422.7   key loss  29.8%
+  SIM-SKG        full: kdr 49.06 [48.36-50.70]  key    367.7   hcap: kdr 48.08 [43.65-49.30]  key    367.4   key loss   0.1%
+  KeyCome        full: kdr  0.03 [0.00-0.18]  key    256.0   hcap: kdr  0.00 [0.00-0.00]  key    256.0   key loss   0.0%
+  TRCP+BCH       full: kdr 27.79 [21.05-40.00]  key    283.6   hcap: kdr 31.97 [16.00-40.00]  key    197.9   key loss  30.2%
+-- indoor
+  MCQSG+Cascade  full: kdr 14.07 [4.69-22.45]  key  18606.8   hcap: kdr 13.86 [3.50-23.66]  key  15546.0   key loss  16.4%
+  SIM-SKG        full: kdr 47.28 [46.87-47.72]  key    372.0   hcap: kdr 49.57 [48.41-50.28]  key    371.2   key loss   0.2%
+  KeyCome        full: kdr  0.00 [0.00-0.00]  key    256.0   hcap: kdr  0.22 [0.00-0.88]  key    256.0   key loss   0.0%
+  TRCP+BCH       full: kdr 45.58 [43.65-48.16]  key   1880.0   hcap: kdr 45.94 [43.98-47.35]  key   1500.0   key loss  20.2%

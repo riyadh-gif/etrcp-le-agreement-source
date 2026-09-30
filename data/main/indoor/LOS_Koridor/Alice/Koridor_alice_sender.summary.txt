@@ -1,0 +1,31 @@
+=== channel probe scenario ===
+run id      : Koridor
+host / role : alice / sender
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.1
+peer        : 10.10.0.2
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/Koridor_alice_sender.pcapng
+csv         : /var/log/channelprobe/Koridor_alice_sender.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 97594
+icmp rows csv  : 11932
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11932 (echo request 5919, echo reply 6013)
+retries        : 509
+rssi dBm (rx)  : min -68 / mean -46.50 / max -15  (n=6013 of 11932; own TX carries no RSSI)
+datarates Mbps : 48(x126) 2(x174) 11(x437) 36(x5148) 1(x4) 54(x5803) 24(x36) 5.5(x204) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 101.70 / min 32.63 / max 165.14
+achieved rate  : 9.833 pps (requested 10.0) over 5918 gaps
+
+--- ping result ---
+
+--- 10.10.0.2 ping statistics ---
+6000 packets transmitted, 5976 received, 0.4% packet loss, time 610129ms
+rtt min/avg/max/mdev = 0.765/2.137/72.552/2.927 ms

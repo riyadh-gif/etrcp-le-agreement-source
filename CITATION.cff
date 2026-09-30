@@ -1,0 +1,98 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or data, please cite the manuscript listed under
+  preferred-citation and this repository.
+title: >-
+  ETRCP-LE agreement-source artifact: code, RSSI traces and per-round results
+type: software
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/riyadh-gif/etrcp-le-agreement-source"
+keywords:
+  - physical-layer key generation
+  - rank-order key transport
+  - Wi-Fi RSSI
+  - no-channel adversary
+  - public multiplier
+  - agreement-source testing
+authors: &authors
+  - given-names: Riyadh Hadinah Ahtar
+    family-names: Lakadimu
+    affiliation: >-
+      Department of Information Technology and Computer Engineering,
+      Politeknik Elektronika Negeri Surabaya, Surabaya, Indonesia
+  - given-names: Mike
+    family-names: Yuliana
+    affiliation: >-
+      Department of Electrical Engineering, Politeknik Elektronika Negeri
+      Surabaya, Surabaya, Indonesia
+    email: mieke@pens.ac.id
+  - given-names: Tita
+    family-names: Karlita
+    affiliation: >-
+      Department of Information Technology and Computer Engineering,
+      Politeknik Elektronika Negeri Surabaya, Surabaya, Indonesia
+  - given-names: Nailul
+    family-names: Muna
+    affiliation: >-
+      Department of Electrical Engineering, Politeknik Elektronika Negeri
+      Surabaya, Surabaya, Indonesia
+  - given-names: Hendri
+    family-names: Darmawan
+    affiliation: >-
+      Department of Electrical Engineering, Politeknik Elektronika Negeri
+      Surabaya, Surabaya, Indonesia
+  - given-names: Mochammad Zen Samsono
+    family-names: Hadi
+    affiliation: >-
+      Department of Electrical Engineering, Politeknik Elektronika Negeri
+      Surabaya, Surabaya, Indonesia
+  - given-names: Gallyndra Fatkhu
+    family-names: Dinata
+    affiliation: >-
+      Department of Agricultural Production, Politeknik Negeri Jember,
+      Jember, Indonesia
+  - given-names: Refa
+    family-names: Firgiyanto
+    affiliation: >-
+      Department of Information Technology, Politeknik Negeri Jember,
+      Jember, Indonesia
+  - given-names: Muhammad
+    family-names: Attamimi
+    affiliation: >-
+      Department of Electrical Engineering, Institut Teknologi Sepuluh
+      Nopember, Surabaya, Indonesia
+  - given-names: Rudy
+    family-names: Dikairono
+    affiliation: >-
+      Department of Electrical Engineering, Institut Teknologi Sepuluh
+      Nopember, Surabaya, Indonesia
+  - given-names: Hendra Yufit
+    family-names: Riskiawan
+    affiliation: >-
+      Department of Information Technology, Politeknik Negeri Jember,
+      Jember, Indonesia
+  - given-names: Dwi Putro Sarwo
+    family-names: Setyohadi
+    affiliation: >-
+      Department of Information Technology, Politeknik Negeri Jember,
+      Jember, Indonesia
+  - given-names: Ronny
+    family-names: Mardiyanto
+    affiliation: >-
+      Department of Electrical Engineering, Institut Teknologi Sepuluh
+      Nopember, Surabaya, Indonesia
+  - given-names: Aqshal Nur
+    family-names: Ikhsan
+    affiliation: >-
+      Department of Electrical Engineering, Institut Teknologi Sepuluh
+      Nopember, Surabaya, Indonesia
+preferred-citation:
+  type: article
+  status: submitted
+  title: >-
+    Where Does the Agreement Come From? An Agreement-Source Test for
+    Rank-Order Key Transport on Commodity Wi-Fi RSSI
+  authors: *authors
+  year: 2026

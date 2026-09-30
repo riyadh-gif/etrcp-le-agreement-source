@@ -1,0 +1,155 @@
+
+==========================================================================================
+SESI SAH (penerima = Bob)
+==========================================================================================
+
+[butir 1] RO pra-pengali lawan pasca-pengali (ronde Alice)
+  outdoor  n=529  identik 0 (0.0%)  pra=identitas 97  pasca=identitas 0  Cayley median 10 mean 9.96  d<=1 1  d=2 0  d>=3 528
+  indoor   n=291  identik 0 (0.0%)  pra=identitas 83  pasca=identitas 0  Cayley median 10 mean 9.89  d<=1 0  d=2 0  d>=3 291
+  all      n=820  identik 0 (0.0%)  pra=identitas 180  pasca=identitas 0  Cayley median 10.0 mean 9.93  d<=1 1  d=2 0  d>=3 819
+
+[butir 2] pasangan bin, kelas menurut pra-pengali; 'balik' = urutan pasca berlawanan dengan pra; 'post_seri' = pasca menjadi seri
+  amp outdoor  seri: n=7991  balik=0   ( 0.0%) post_seri=0   | dekat: n=952   balik=384 (40.3%) post_seri=138 | jelas: n=5825  balik=2282(39.2%) post_seri=837 |
+  amp indoor   seri: n=4929  balik=0   ( 0.0%) post_seri=0   | dekat: n=442   balik=177 (40.0%) post_seri=65  | jelas: n=2777  balik=1011(36.4%) post_seri=431 |
+  tv  outdoor  seri: n=11752 balik=0   ( 0.0%) post_seri=0   | dekat: n=767   balik=345 (45.0%) post_seri=60  | jelas: n=2249  balik=884 (39.3%) post_seri=191 |
+  tv  indoor   seri: n=6795  balik=0   ( 0.0%) post_seri=0   | dekat: n=403   balik=156 (38.7%) post_seri=42  | jelas: n=950   balik=323 (34.0%) post_seri=93  |
+
+[mekanisme] fitur amplitudo: suku pengali |level|*range(u) lawan suku kanal (range blok mentah), per bin; 'urutan ditetapkan u saja' = |dU_ij| > 2*max(kanal_i, kanal_j)
+  outdoor  rerata suku pengali 48.01  rerata suku kanal 4.11  rasio 11.7x  pasangan ditetapkan u saja 6252/14768 (42.3%)
+  indoor   rerata suku pengali 38.81  rerata suku kanal 3.15  rasio 12.3x  pasangan ditetapkan u saja 4289/8148 (52.6%)
+
+[acuan acak] dua permutasi n=8, 10^4 sampel: mean 10.53, P(d<=1) 0.00%, P(d<=2) 0.00%  (analitik 2(8-H8)=10.56)
+
+[butir 3] penyerang tanpa kanal: JARAK (petunjuk) dan DEKAPSULASI (jawaban). M_rx = penerima sebenarnya (Bob / Eve) dari harvest
+  -- outdoor n=529, M_rx=43
+     identitas   d mean  9.70 median  10  d<=1    1 ( 0.2%)  d=2    0  | M_const    1 ( 0.2%)  irisan dgn M_rx 0
+     const_-50   d mean  4.35 median   4  d<=1   55 (10.4%)  d=2   58  | M_const   70 (13.2%)  irisan dgn M_rx 14
+     const_sesi  d mean  4.25 median   4  d<=1   63 (11.9%)  d=2   60  | M_const   86 (16.3%)  irisan dgn M_rx 16
+     const_blok  d mean  4.00 median   4  d<=1   69 (13.0%)  d=2   72  | M_const  106 (20.0%)  irisan dgn M_rx 22
+     grid_-16    d mean  6.36 median   6  d<=1   11 ( 2.1%)  d=2   11  | M_const   12 ( 2.3%)  irisan dgn M_rx 1
+     grid_-30    d mean  4.79 median   5  d<=1   31 ( 5.9%)  d=2   60  | M_const   49 ( 9.3%)  irisan dgn M_rx 7
+     grid_-40    d mean  4.58 median   4  d<=1   50 ( 9.5%)  d=2   60  | M_const   67 (12.7%)  irisan dgn M_rx 12
+     grid_-50    d mean  4.35 median   4  d<=1   55 (10.4%)  d=2   58  | M_const   70 (13.2%)  irisan dgn M_rx 14
+     grid_-60    d mean  4.34 median   4  d<=1   58 (11.0%)  d=2   58  | M_const   75 (14.2%)  irisan dgn M_rx 16
+     grid_-75    d mean  4.31 median   4  d<=1   50 ( 9.5%)  d=2   67  | M_const   79 (14.9%)  irisan dgn M_rx 12
+     grid_any    d mean  3.31 median   3  d<=1  102 (19.3%)  d=2  100  | M_const  136 (25.7%)  irisan dgn M_rx 20
+  -- indoor n=291, M_rx=44
+     identitas   d mean  9.68 median  10  d<=1    0 ( 0.0%)  d=2    0  | M_const    0 ( 0.0%)  irisan dgn M_rx 0
+     const_-50   d mean  3.55 median   3  d<=1   50 (17.2%)  d=2   48  | M_const   56 (19.2%)  irisan dgn M_rx 25
+     const_sesi  d mean  3.48 median   3  d<=1   55 (18.9%)  d=2   46  | M_const   65 (22.3%)  irisan dgn M_rx 24
+     const_blok  d mean  3.45 median   3  d<=1   54 (18.6%)  d=2   48  | M_const   62 (21.3%)  irisan dgn M_rx 23
+     grid_-16    d mean  5.83 median   6  d<=1    6 ( 2.1%)  d=2   14  | M_const   11 ( 3.8%)  irisan dgn M_rx 4
+     grid_-30    d mean  4.16 median   4  d<=1   32 (11.0%)  d=2   41  | M_const   38 (13.1%)  irisan dgn M_rx 13
+     grid_-40    d mean  3.83 median   4  d<=1   48 (16.5%)  d=2   42  | M_const   57 (19.6%)  irisan dgn M_rx 18
+     grid_-50    d mean  3.55 median   3  d<=1   50 (17.2%)  d=2   48  | M_const   56 (19.2%)  irisan dgn M_rx 25
+     grid_-60    d mean  3.46 median   3  d<=1   57 (19.6%)  d=2   51  | M_const   69 (23.7%)  irisan dgn M_rx 31
+     grid_-75    d mean  3.53 median   3  d<=1   44 (15.1%)  d=2   60  | M_const   57 (19.6%)  irisan dgn M_rx 23
+     grid_any    d mean  2.57 median   2  d<=1   92 (31.6%)  d=2   62  | M_const  105 (36.1%)  irisan dgn M_rx 36
+  -- all n=820, M_rx=87
+     identitas   d mean  9.69 median 10.0  d<=1    1 ( 0.1%)  d=2    0  | M_const    1 ( 0.1%)  irisan dgn M_rx 0
+     const_-50   d mean  4.07 median 4.0  d<=1  105 (12.8%)  d=2  106  | M_const  126 (15.4%)  irisan dgn M_rx 39
+     const_sesi  d mean  3.97 median 4.0  d<=1  118 (14.4%)  d=2  106  | M_const  151 (18.4%)  irisan dgn M_rx 40
+     const_blok  d mean  3.81 median 4.0  d<=1  123 (15.0%)  d=2  120  | M_const  168 (20.5%)  irisan dgn M_rx 45
+     grid_-16    d mean  6.17 median 6.0  d<=1   17 ( 2.1%)  d=2   25  | M_const   23 ( 2.8%)  irisan dgn M_rx 5
+     grid_-30    d mean  4.57 median 5.0  d<=1   63 ( 7.7%)  d=2  101  | M_const   87 (10.6%)  irisan dgn M_rx 20
+     grid_-40    d mean  4.31 median 4.0  d<=1   98 (12.0%)  d=2  102  | M_const  124 (15.1%)  irisan dgn M_rx 30
+     grid_-50    d mean  4.07 median 4.0  d<=1  105 (12.8%)  d=2  106  | M_const  126 (15.4%)  irisan dgn M_rx 39
+     grid_-60    d mean  4.03 median 4.0  d<=1  115 (14.0%)  d=2  109  | M_const  144 (17.6%)  irisan dgn M_rx 47
+     grid_-75    d mean  4.03 median 4.0  d<=1   94 (11.5%)  d=2  127  | M_const  136 (16.6%)  irisan dgn M_rx 35
+     grid_any    d mean  3.05 median 3.0  d<=1  194 (23.7%)  d=2  162  | M_const  241 (29.4%)  irisan dgn M_rx 56
+
+[per sesi] M_rx | M_identitas | M_const-50 | M_const_sesi | M_grid_any  (irisan dgn M_rx dalam kurung)
+  A1   R=46   M_rx=5    identitas=1(0)     const-50=8(2)     const_sesi=12(3)    grid_any=14(3)   
+  A2   R=52   M_rx=0    identitas=0(0)     const-50=7(0)     const_sesi=11(0)    grid_any=14(0)   
+  A3   R=50   M_rx=0    identitas=0(0)     const-50=6(0)     const_sesi=7(0)     grid_any=11(0)   
+  B1   R=106  M_rx=10   identitas=0(0)     const-50=13(3)    const_sesi=10(3)    grid_any=24(5)   
+  B2   R=88   M_rx=6    identitas=0(0)     const-50=11(2)    const_sesi=12(3)    grid_any=20(4)   
+  B3   R=95   M_rx=10   identitas=0(0)     const-50=12(3)    const_sesi=20(5)    grid_any=26(4)   
+  B4   R=92   M_rx=12   identitas=0(0)     const-50=13(4)    const_sesi=14(2)    grid_any=27(4)   
+  C    R=94   M_rx=31   identitas=0(0)     const-50=34(21)   const_sesi=39(21)   grid_any=63(29)  
+  D    R=105  M_rx=7    identitas=0(0)     const-50=11(2)    const_sesi=14(2)    grid_any=22(4)   
+  E    R=92   M_rx=6    identitas=0(0)     const-50=11(2)    const_sesi=12(1)    grid_any=20(3)   
+
+[butir 4 / pembanding] jarak RO penerima sebenarnya (trace sendiri x u) lawan konstanta-saja, pada ronde yang bloknya tersedia
+  outdoor  n=395 d_rx mean 4.95  d_const-50 mean 4.31  d_grid_min mean 3.24  ronde konstanta lebih dekat dari penerima 197  sama 75  penerima lebih dekat 123
+  indoor   n=240 d_rx mean 4.29  d_const-50 mean 3.57  d_grid_min mean 2.61  ronde konstanta lebih dekat dari penerima 120  sama 59  penerima lebih dekat 61
+  all      n=635 d_rx mean 4.70  d_const-50 mean 4.03  d_grid_min mean 3.00  ronde konstanta lebih dekat dari penerima 317  sama 134  penerima lebih dekat 184
+
+==========================================================================================
+SESI EVE (penerima = Eve)
+==========================================================================================
+
+[butir 1] RO pra-pengali lawan pasca-pengali (ronde Alice)
+  outdoor  n=832  identik 0 (0.0%)  pra=identitas 330  pasca=identitas 0  Cayley median 10.0 mean 9.82  d<=1 0  d=2 1  d>=3 831
+  indoor   n=346  identik 0 (0.0%)  pra=identitas 117  pasca=identitas 0  Cayley median 10.0 mean 9.55  d<=1 0  d=2 0  d>=3 346
+  all      n=1178 identik 0 (0.0%)  pra=identitas 447  pasca=identitas 0  Cayley median 10.0 mean 9.74  d<=1 0  d=2 1  d>=3 1177
+
+[butir 2] pasangan bin, kelas menurut pra-pengali; 'balik' = urutan pasca berlawanan dengan pra; 'post_seri' = pasca menjadi seri
+  amp outdoor  seri: n=15497 balik=0   ( 0.0%) post_seri=0   | dekat: n=979   balik=331 (33.8%) post_seri=163 | jelas: n=6776  balik=2488(36.7%) post_seri=953 |
+  amp indoor   seri: n=5959  balik=0   ( 0.0%) post_seri=0   | dekat: n=433   balik=157 (36.3%) post_seri=64  | jelas: n=3296  balik=1207(36.6%) post_seri=519 |
+  tv  outdoor  seri: n=19382 balik=0   ( 0.0%) post_seri=0   | dekat: n=1012  balik=396 (39.1%) post_seri=96  | jelas: n=2858  balik=1045(36.6%) post_seri=227 |
+  tv  indoor   seri: n=8149  balik=0   ( 0.0%) post_seri=0   | dekat: n=434   balik=175 (40.3%) post_seri=58  | jelas: n=1105  balik=366 (33.1%) post_seri=119 |
+
+[mekanisme] fitur amplitudo: suku pengali |level|*range(u) lawan suku kanal (range blok mentah), per bin; 'urutan ditetapkan u saja' = |dU_ij| > 2*max(kanal_i, kanal_j)
+  outdoor  rerata suku pengali 42.32  rerata suku kanal 3.17  rasio 13.4x  pasangan ditetapkan u saja 11170/23252 (48.0%)
+  indoor   rerata suku pengali 25.26  rerata suku kanal 3.18  rasio 8.0x  pasangan ditetapkan u saja 3591/9688 (37.1%)
+
+[acuan acak] dua permutasi n=8, 10^4 sampel: mean 10.55, P(d<=1) 0.00%, P(d<=2) 0.00%  (analitik 2(8-H8)=10.56)
+
+[butir 3] penyerang tanpa kanal: JARAK (petunjuk) dan DEKAPSULASI (jawaban). M_rx = penerima sebenarnya (Bob / Eve) dari harvest
+  -- outdoor n=832, M_rx=23
+     identitas   d mean  9.65 median 10.0  d<=1    0 ( 0.0%)  d=2    1  | M_const    1 ( 0.1%)  irisan dgn M_rx 0
+     const_-50   d mean  3.98 median 4.0  d<=1  146 (17.5%)  d=2  105  | M_const  188 (22.6%)  irisan dgn M_rx 9
+     const_sesi  d mean  3.93 median 4.0  d<=1  141 (16.9%)  d=2  119  | M_const  191 (23.0%)  irisan dgn M_rx 7
+     const_blok  d mean  3.55 median 3.0  d<=1  196 (23.6%)  d=2  110  | M_const  235 (28.2%)  irisan dgn M_rx 8
+     grid_-16    d mean  6.09 median 6.0  d<=1   20 ( 2.4%)  d=2   25  | M_const   27 ( 3.2%)  irisan dgn M_rx 3
+     grid_-30    d mean  4.56 median 4.0  d<=1   90 (10.8%)  d=2   73  | M_const  120 (14.4%)  irisan dgn M_rx 6
+     grid_-40    d mean  4.05 median 4.0  d<=1  148 (17.8%)  d=2   89  | M_const  180 (21.6%)  irisan dgn M_rx 10
+     grid_-50    d mean  3.98 median 4.0  d<=1  146 (17.5%)  d=2  105  | M_const  188 (22.6%)  irisan dgn M_rx 9
+     grid_-60    d mean  4.03 median 4.0  d<=1  123 (14.8%)  d=2  113  | M_const  169 (20.3%)  irisan dgn M_rx 8
+     grid_-75    d mean  4.04 median 4.0  d<=1  123 (14.8%)  d=2  122  | M_const  172 (20.7%)  irisan dgn M_rx 7
+     grid_any    d mean  2.73 median 2.0  d<=1  290 (34.9%)  d=2  139  | M_const  339 (40.7%)  irisan dgn M_rx 15
+  -- indoor n=346, M_rx=5
+     identitas   d mean  9.21 median 9.0  d<=1    0 ( 0.0%)  d=2    0  | M_const    0 ( 0.0%)  irisan dgn M_rx 0
+     const_-50   d mean  5.36 median 5.0  d<=1    7 ( 2.0%)  d=2   25  | M_const    8 ( 2.3%)  irisan dgn M_rx 1
+     const_sesi  d mean  4.97 median 5.0  d<=1   29 ( 8.4%)  d=2   36  | M_const   32 ( 9.2%)  irisan dgn M_rx 2
+     const_blok  d mean  4.75 median 5.0  d<=1   35 (10.1%)  d=2   32  | M_const   37 (10.7%)  irisan dgn M_rx 1
+     grid_-16    d mean  5.80 median 6.0  d<=1   22 ( 6.4%)  d=2   23  | M_const   23 ( 6.6%)  irisan dgn M_rx 2
+     grid_-30    d mean  5.29 median 5.0  d<=1   15 ( 4.3%)  d=2   28  | M_const   17 ( 4.9%)  irisan dgn M_rx 2
+     grid_-40    d mean  5.30 median 5.0  d<=1   10 ( 2.9%)  d=2   34  | M_const   10 ( 2.9%)  irisan dgn M_rx 2
+     grid_-50    d mean  5.36 median 5.0  d<=1    7 ( 2.0%)  d=2   25  | M_const    8 ( 2.3%)  irisan dgn M_rx 1
+     grid_-60    d mean  5.38 median 5.0  d<=1    6 ( 1.7%)  d=2   20  | M_const    7 ( 2.0%)  irisan dgn M_rx 0
+     grid_-75    d mean  5.49 median 5.0  d<=1    3 ( 0.9%)  d=2   22  | M_const    6 ( 1.7%)  irisan dgn M_rx 1
+     grid_any    d mean  3.83 median 4.0  d<=1   44 (12.7%)  d=2   55  | M_const   48 (13.9%)  irisan dgn M_rx 4
+  -- all n=1178, M_rx=28
+     identitas   d mean  9.52 median 10.0  d<=1    0 ( 0.0%)  d=2    1  | M_const    1 ( 0.1%)  irisan dgn M_rx 0
+     const_-50   d mean  4.39 median 4.0  d<=1  153 (13.0%)  d=2  130  | M_const  196 (16.6%)  irisan dgn M_rx 10
+     const_sesi  d mean  4.23 median 4.0  d<=1  170 (14.4%)  d=2  155  | M_const  223 (18.9%)  irisan dgn M_rx 9
+     const_blok  d mean  3.90 median 4.0  d<=1  231 (19.6%)  d=2  142  | M_const  272 (23.1%)  irisan dgn M_rx 9
+     grid_-16    d mean  6.00 median 6.0  d<=1   42 ( 3.6%)  d=2   48  | M_const   50 ( 4.2%)  irisan dgn M_rx 5
+     grid_-30    d mean  4.78 median 5.0  d<=1  105 ( 8.9%)  d=2  101  | M_const  137 (11.6%)  irisan dgn M_rx 8
+     grid_-40    d mean  4.42 median 4.0  d<=1  158 (13.4%)  d=2  123  | M_const  190 (16.1%)  irisan dgn M_rx 12
+     grid_-50    d mean  4.39 median 4.0  d<=1  153 (13.0%)  d=2  130  | M_const  196 (16.6%)  irisan dgn M_rx 10
+     grid_-60    d mean  4.43 median 4.0  d<=1  129 (11.0%)  d=2  133  | M_const  176 (14.9%)  irisan dgn M_rx 8
+     grid_-75    d mean  4.47 median 4.0  d<=1  126 (10.7%)  d=2  144  | M_const  178 (15.1%)  irisan dgn M_rx 8
+     grid_any    d mean  3.05 median 3.0  d<=1  334 (28.4%)  d=2  194  | M_const  387 (32.9%)  irisan dgn M_rx 19
+
+[per sesi] M_rx | M_identitas | M_const-50 | M_const_sesi | M_grid_any  (irisan dgn M_rx dalam kurung)
+  A1E  R=125  M_rx=0    identitas=0(0)     const-50=36(0)    const_sesi=37(0)    grid_any=69(0)   
+  A2E  R=159  M_rx=0    identitas=1(0)     const-50=65(0)    const_sesi=70(0)    grid_any=100(0)  
+  A3E  R=133  M_rx=1    identitas=0(0)     const-50=35(0)    const_sesi=36(0)    grid_any=77(1)   
+  B1E  R=99   M_rx=10   identitas=0(0)     const-50=8(4)     const_sesi=8(4)     grid_any=16(6)   
+  B2E  R=90   M_rx=4    identitas=0(0)     const-50=9(2)     const_sesi=9(1)     grid_any=16(3)   
+  B3E  R=108  M_rx=5    identitas=0(0)     const-50=17(2)    const_sesi=13(1)    grid_any=28(2)   
+  B4E  R=118  M_rx=3    identitas=0(0)     const-50=18(1)    const_sesi=18(1)    grid_any=33(3)   
+  CE   R=102  M_rx=4    identitas=0(0)     const-50=1(1)     const_sesi=25(2)    grid_any=28(4)   
+  DE   R=128  M_rx=0    identitas=0(0)     const-50=3(0)     const_sesi=5(0)     grid_any=11(0)   
+  EE   R=116  M_rx=1    identitas=0(0)     const-50=4(0)     const_sesi=2(0)     grid_any=9(0)    
+
+[butir 4 / pembanding] jarak RO penerima sebenarnya (trace sendiri x u) lawan konstanta-saja, pada ronde yang bloknya tersedia
+  outdoor  n=447 d_rx mean 5.51  d_const-50 mean 4.31  d_grid_min mean 3.18  ronde konstanta lebih dekat dari penerima 271  sama 88  penerima lebih dekat 88
+  indoor   n=218 d_rx mean 5.53  d_const-50 mean 5.29  d_grid_min mean 3.62  ronde konstanta lebih dekat dari penerima 79  sama 77  penerima lebih dekat 62
+  all      n=665 d_rx mean 5.51  d_const-50 mean 4.63  d_grid_min mean 3.32  ronde konstanta lebih dekat dari penerima 350  sama 165  penerima lebih dekat 150
+
+[butir 4] 28 ronde yang Eve pulihkan: dipulihkan juga oleh identitas 0, const-50 10, const_sesi 9, grid_any 19; per sesi: {'A3E': 1, 'B1E': 10, 'B2E': 4, 'B3E': 5, 'B4E': 3, 'CE': 4, 'EE': 1}
+  FE: R=0 Eve=0 identitas=0 const-50=0 const_sesi=0 grid_any=0; ronde Eve yang TIDAK dipulihkan penyerang tanpa kanal mana pun: 0

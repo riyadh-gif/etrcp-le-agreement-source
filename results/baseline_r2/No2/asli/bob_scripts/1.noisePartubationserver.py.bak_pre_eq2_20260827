@@ -1,0 +1,49 @@
+import pandas as pd
+import numpy as np
+import os
+import socket
+import secrets
+
+INPUT_CSV = 'files/hcap_filtered/MITA_S4_hcap_bob.csv'  # akan di-patch
+PORT      = 5005
+SIGMA     = 0.01
+
+
+def send_seed_to_alice(seed, port=5005):
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        s.bind(('0.0.0.0', port))
+        s.listen(1)
+        print(f"Menunggu koneksi dari Alice di port {port}...")
+        conn, addr = s.accept()
+        with conn:
+            print(f"Alice terhubung dari {addr[0]}")
+            conn.sendall(str(seed).encode() + b'\n')
+    print(f"Seed {seed} dikirim ke Alice.")
+
+
+if __name__ == "__main__":
+    if not os.path.exists('output'):
+        os.makedirs('output')
+
+    if not os.path.exists(INPUT_CSV):
+        print(f"Error: {INPUT_CSV} tidak ditemukan.")
+        exit(1)
+
+    df = pd.read_csv(INPUT_CSV)
+    S = df['wlan_radio.signal_dbm'].values.astype(float)
+    frame_numbers = df['frame.number'].values
+    N = len(S)
+
+    # Generate shared seed lalu kirim ke Alice
+    seed = secrets.randbelow(1000000)
+    send_seed_to_alice(seed, PORT)
+
+    # Noise perturbation: P = r (shared seed → identical sort order di Alice & Bob)
+    rng = np.random.default_rng(seed)
+    P   = rng.normal(0, SIGMA, N)
+
+    df_out = pd.DataFrame({'frame.number': frame_numbers, 'perturbed_rss': P})
+    df_out.to_csv('output/bob_perturbed_rss.csv', index=False)
+    print(f"Noise perturbation selesai. N={N}, sigma={SIGMA}")
+    print(f"Disimpan ke output/bob_perturbed_rss.csv")

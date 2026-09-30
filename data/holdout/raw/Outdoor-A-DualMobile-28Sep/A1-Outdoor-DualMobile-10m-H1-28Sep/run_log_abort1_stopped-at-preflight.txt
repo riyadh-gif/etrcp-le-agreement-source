@@ -1,0 +1,13 @@
+### run id : A1-Outdoor-DualMobile-10m-H1-28Sep  (combined simultaneous launch)
+### plan   : 6000 pkt @ 10.0 pps (-i 0.1000), payload 56B
+### capture: ~604.0s on each node
+
+[22:54:50] ensuring HTTP servers are up on all nodes (sequential)...
+[22:55:07] bob: http server check failed (TimeoutError)
+[22:55:07] bob: http server attempt 1 failed, retrying
+[22:55:12] bob: http server OK
+[22:55:29] charlie: http server check failed (TimeoutError)
+[22:55:29] charlie: http server attempt 1 failed, retrying
+[22:55:33] charlie: http server OK
+[22:56:09] alice: http server OK
+[22:56:09] preflight: verifying each monitor radio is alive...

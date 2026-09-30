@@ -1,0 +1,13 @@
+S,cond,round,blocks,kind,attempts,cayley
+A1,ON,0,0-1,direct,0,0
+A1,ON,1,2-6,depth2,87,2
+A1,ON,2,8-10,exhausted,212,5
+A1,ON,3,16-18,exhausted,212,7
+A1,ON,4,19-22,exhausted,212,6
+A1,ON,5,23-23,exhausted,78,4
+A1,OFF,0,0-1,exhausted,212,5
+A1,OFF,1,2-6,exhausted,212,11
+A1,OFF,2,8-10,exhausted,212,9
+A1,OFF,3,16-18,exhausted,212,3
+A1,OFF,4,19-22,exhausted,212,6
+A1,OFF,5,23-23,direct,0,0

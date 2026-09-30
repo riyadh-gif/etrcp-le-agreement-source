@@ -1,0 +1,8 @@
+AULIA_EVE_S1_181247      R=4   M=0   draw=4.12 dq=9.00  [0-7:6b d=7 x:EXHAUSTED (212 attempts)] [8-13:6b d=10 x:EXHAUSTED (212 attempts)] [16-21:6b d=13 x:EXHAUSTED (212 attempts)] [22-29:6b d=6 x:BLOCK_UNAVAILABLE]
+AULIA_EVE_S2_181254      R=1   M=0   draw=5.00 dq=11.00  [1-19:6b d=11 x:BLOCK_UNAVAILABLE]
+AULIA_EVE_S3_181302      R=3   M=0   draw=5.50 dq=10.00  [1-8:6b d=9 x:EXHAUSTED (212 attempts)] [11-18:6b d=10 x:EXHAUSTED (212 attempts)] [19-26:6b d=11 x:BLOCK_UNAVAILABLE]
+MITA_EVE_S1_181309       R=4   M=0   draw=5.50 dq=10.50  [0-5:6b d=11 x:EXHAUSTED (100 attempts)] [6-12:6b d=8 x:EXHAUSTED (100 attempts)] [13-18:6b d=10 x:EXHAUSTED (100 attempts)] [19-24:6b d=13 x:EXHAUSTED (100 attempts)]
+MITA_EVE_S2_181316       R=3   M=0   draw=5.33 dq=10.00  [0-8:6b d=11 x:EXHAUSTED (100 attempts)] [9-16:6b d=9 x:EXHAUSTED (100 attempts)] [17-24:6b d=10 x:EXHAUSTED (100 attempts)]
+MITA_EVE_S3_181323       R=3   M=0   draw=5.33 dq=9.33  [0-5:6b d=9 x:EXHAUSTED (100 attempts)] [6-12:6b d=10 x:EXHAUSTED (100 attempts)] [13-21:6b d=9 x:EXHAUSTED (100 attempts)]
+MITA_EVE_S4_181331       R=2   M=0   draw=6.00 dq=12.00  [0-8:6b d=12 x:EXHAUSTED (100 attempts)] [9-18:6b d=12 x:EXHAUSTED (100 attempts)]
+TOTAL R=20 M=0 (0.0%) Cayley mentah/RO 5.20 kuantisasi RO1+RO2 10.05  d<=1 0 (rec 0)  d=2 0 (rec 0)  d>=3 20 (rec 0)

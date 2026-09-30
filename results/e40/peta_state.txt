@@ -1,0 +1,13 @@
+per sesi: pola state Alice lawan Bob, dan blok STATIC
+  A1  blok A/B  24/ 24 label sama  21/ 24  STATIC A   1 B   0 keduanya   0
+  A2  blok A/B  24/ 22 label sama  22/ 22  STATIC A   0 B   0 keduanya   0
+  A3  blok A/B  23/ 22 label sama  17/ 22  STATIC A   0 B   0 keduanya   0
+  B1  blok A/B  25/ 24 label sama  15/ 24  STATIC A   0 B   0 keduanya   0
+  B2  blok A/B  24/ 24 label sama  20/ 24  STATIC A   0 B   0 keduanya   0
+  B3  blok A/B  24/ 24 label sama  20/ 24  STATIC A   0 B   0 keduanya   0
+  B4  blok A/B  24/ 24 label sama  15/ 24  STATIC A   0 B   0 keduanya   0
+  C   blok A/B 121/120 label sama 106/120  STATIC A  96 B  87 keduanya  87
+  D   blok A/B 121/120 label sama  82/120  STATIC A   0 B   0 keduanya   0
+  E   blok A/B 119/119 label sama  77/119  STATIC A   2 B   3 keduanya   1
+  F   blok A/B 141/140 label sama 124/140  STATIC A 129 B 120 keduanya 118
+  TOTAL label sama 519 beda 144

@@ -1,0 +1,5 @@
+timestamp,scenario,side,stage,wall_ms,peak_kb,cpu_ms,extra
+2026-09-29T06:48:03,IN_NLOS1,alice,hcap,1075.318,64,4.979,
+2026-09-29T06:48:05,IN_NLOS1,bob,hcap,1148.659,49,7.561,
+2026-09-29T06:48:05,IN_NLOS1,alice,etrcp_le,188.083,63,1.408,mita
+2026-09-29T06:48:08,IN_NLOS1,bob,etrcp_le,3114.755,13,4.651,mita

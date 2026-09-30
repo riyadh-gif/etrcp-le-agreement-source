@@ -1,0 +1,4 @@
+Capturing on 'wlan1mon'
+File: /var/log/channelprobe/B4-Outdoor-MobileStatic-40m-H1-28Sep_bob_receiver.pcapng
+Packets captured: 45893
+Packets received/dropped on interface 'wlan1mon': 45893/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

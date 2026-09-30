@@ -1,0 +1,31 @@
+varian,n_le1,rec_le1,n_eq2,rec_eq2,n_ge3,rec_ge3
+E36 hidup_137 outdoor,18,18,13,6,48,0
+E36 hidup_137 indoor,96,96,60,16,221,0
+E36 skalar_x10 outdoor,2,2,4,3,73,0
+E36 skalar_x10 indoor,0,0,0,0,377,0
+E36 seed_kprev outdoor,15,15,7,3,57,0
+E36 seed_kprev indoor,89,89,54,9,234,0
+E36 seed_9001 outdoor,13,13,13,8,53,0
+E36 seed_9001 indoor,90,90,68,13,219,0
+E36 aditif_0.5_137 outdoor,9,9,4,1,66,0
+E36 aditif_0.5_137 indoor,178,178,14,0,185,0
+E36 aditif_1.0_137 outdoor,6,6,4,0,69,0
+E36 aditif_1.0_137 indoor,155,155,19,0,203,0
+E36 normalisasi_blok outdoor,2,2,1,1,76,0
+E36 normalisasi_blok indoor,0,0,0,0,377,0
+E36 fitur_mean_x10 outdoor,6,6,7,6,66,0
+E36 fitur_mean_x10 indoor,3,3,3,0,371,0
+ablasi OFF (11 sesi),204,204,22,0,230,0
+E37 mean/bin-32 replika outdoor,6,6,1,1,7,0
+Bagian 4 mean/bin-32 HIDUP outdoor,6,6,1,1,7,0
+E36 hidup_137,114,114,73,22,269,0
+E36 skalar_x10,2,2,4,3,450,0
+E36 seed_kprev,104,104,61,12,291,0
+E36 seed_9001,103,103,81,21,272,0
+E36 aditif_0.5_137,187,187,18,1,251,0
+E36 aditif_1.0_137,161,161,23,0,272,0
+E36 normalisasi_blok,2,2,1,1,453,0
+E36 fitur_mean_x10,9,9,10,6,437,0
+ablasi OFF (11 sesi),204,204,22,0,230,0
+E37 mean/bin-32 replika,6,6,1,1,7,0
+Bagian 4 mean/bin-32 HIDUP,6,6,1,1,7,0

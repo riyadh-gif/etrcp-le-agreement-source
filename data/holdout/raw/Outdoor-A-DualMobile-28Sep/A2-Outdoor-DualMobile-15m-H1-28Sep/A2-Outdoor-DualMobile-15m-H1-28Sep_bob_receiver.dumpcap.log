@@ -1,0 +1,4 @@
+Capturing on 'wlan1mon'
+File: /var/log/channelprobe/A2-Outdoor-DualMobile-15m-H1-28Sep_bob_receiver.pcapng
+Packets captured: 52942
+Packets received/dropped on interface 'wlan1mon': 52942/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

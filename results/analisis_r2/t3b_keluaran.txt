@@ -1,0 +1,20 @@
+ruang (8!)^2 = 1,625,702,400 = 2^30.60; populasi = transkrip mean/bin-32 (78 ronde diumumkan)
+  outdoor  n=15  median uji sampai pulih 2^19.7  maks 2^29.33  total 2^29.60  pulih 100%
+  indoor   n=63  median uji sampai pulih 2^22.0  maks 2^30.58  total 2^34.07  pulih 100%
+  semua    n=78  median uji sampai pulih 2^20.9  maks 2^30.58  total 2^34.13  pulih 100%
+  enumerasi dengan anggaran           1 uji/ronde: pulih 5/78 (outdoor 0/15)
+  enumerasi dengan anggaran         101 uji/ronde: pulih 6/78 (outdoor 1/15)
+  enumerasi dengan anggaran         213 uji/ronde: pulih 6/78 (outdoor 1/15)
+  enumerasi dengan anggaran         303 uji/ronde: pulih 6/78 (outdoor 1/15)
+  enumerasi dengan anggaran         606 uji/ronde: pulih 6/78 (outdoor 1/15)
+  enumerasi dengan anggaran         639 uji/ronde: pulih 6/78 (outdoor 1/15)
+  enumerasi dengan anggaran       1,278 uji/ronde: pulih 6/78 (outdoor 1/15)
+  enumerasi dengan anggaran 100,000,000 uji/ronde: pulih 57/78 (outdoor 14/15)
+
+laju enumerate.c per utas: R33 (78 ronde paralel OpenMP, ronde >=1e6 uji) 15,526 uji/s; R51 (4 proses budget=0) 36,626 uji/s
+ruang penuh satu utas: 29.1 jam (laju R33) / 12.3 jam (laju R51); median ronde (2^20.9) 127 s / 54 s
+R51 terverifikasi empiris: 4 ronde, 1,346,804,051 uji, 36772 s
+
+Bob mean/bin-32 hidup (host Bob saat replay):
+  outdoor  R=15 RB=14 pulih=7  uji/ronde rerata 81.8 maks 213  total 1145  ms/ronde rerata 195.3
+  indoor   R=63 RB=61 pulih=1  uji/ronde rerata 99.4 maks 101  total 6061  ms/ronde rerata 266.2

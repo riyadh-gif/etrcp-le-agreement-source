@@ -1,0 +1,48 @@
+==============================================================================
+R45 (hold-out) — validasi resiprositas tingkat-MAC, sepuluh sesi hold-out
+==============================================================================
+
+sesi          A rec  B rec berpasangan  rho_AB retry dibuang  dt median   dt p95
+HO_LAB1        5620   5668        5420  0.9426           658     47.5ms   49.4ms
+HO_KORIDOR     4987   4798        4145  0.9830          2724      9.7ms   16.8ms
+HO_NLOS1       4973   4994        4337  0.9691          1965     13.1ms   23.6ms
+HO_A1          4142   3672        3159  0.8705          4575      6.8ms   20.4ms
+HO_A2          2996   2415        1766  0.9155          7925      5.8ms   20.9ms
+HO_A3          3304   2910        2172  0.9223          6266     21.3ms   25.5ms
+HO_B1          4761   4709        4021  0.9553          2611     28.1ms   34.1ms
+HO_B2          4839   5436        4566  0.9963          1680     73.9ms   81.0ms
+HO_B3          4466   4937        3972  0.9736          2656      7.2ms   45.3ms
+HO_B4          4081   4472        3597  0.9923          3535     33.9ms   42.8ms
+
+Verifikasi pemetaan direktori ke label (rentang epoch lawan PROBING_TIMES):
+  HO_LAB1      rentang 601.88s lawan 601.88s  COCOK
+  HO_KORIDOR   rentang 601.81s lawan 601.81s  COCOK
+  HO_NLOS1     rentang 601.59s lawan 601.89s  COCOK
+  HO_A1        rentang 601.63s lawan 601.83s  COCOK
+  HO_A2        rentang 599.61s lawan 601.83s  COCOK
+  HO_A3        rentang 601.08s lawan 601.90s  COCOK
+  HO_B1        rentang 601.81s lawan 601.82s  COCOK
+  HO_B2        rentang 601.85s lawan 601.85s  COCOK
+  HO_B3        rentang 601.75s lawan 601.85s  COCOK
+  HO_B4        rentang 601.73s lawan 601.83s  COCOK
+
+Total pasangan resiprokal teridentifikasi: 37155 (84.1% dari sampel ber-RSSI sisi Alice)
+Retry dibuang seluruhnya: 34595
+rho_AB berpasangan-MAC: 0.8705 sampai 0.9963
+
+==============================================================================
+OUTDOOR — kenapa validasi yang sama tidak bisa dijalankan
+==============================================================================
+
+  AULIA  kolom: frame.number,frame.time,ip.src,ip.dst,wlan_radio.signal_dbm
+    stempel waktu pertama Alice : Sep 18
+    stempel waktu pertama Bob   : Oct  3
+
+  MITA  kolom: frame.number,frame.time,ip.src,ip.dst,wlan_radio.signal_dbm
+    stempel waktu pertama Alice : Sep 18
+    stempel waktu pertama Bob   : Oct  3
+
+  Tak ada icmp.seq, tak ada wlan.ta/ra, tak ada wlan.fc.retry.
+  frame.number bersifat lokal per tangkapan, bukan pengenal bersama.
+  Jam dinding kedua tangkapan tidak berbagi acuan, jadi pemasangan
+  hanya mungkin lewat indeks sampel relatif -- persis yang butir 6 tolak.

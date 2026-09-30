@@ -1,0 +1,27 @@
+=== channel probe scenario ===
+run id      : 1Tembok
+host / role : charlie / sniffer
+monitor     : snif0
+iface / ip  : wlan1 / n/a
+peer        : n/a
+ssid / chan : (passive) / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on snif0
+pcap        : /tmp/channelprobe/1Tembok_charlie_sniffer.pcapng
+csv         : /tmp/channelprobe/1Tembok_charlie_sniffer.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 122404
+icmp rows csv  : 11288
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11288 (echo request 6275, echo reply 5013)
+retries        : 2104
+rssi dBm (rx)  : min -67 / mean -43.13 / max -16  (n=11288 of 11288; own TX carries no RSSI)
+datarates Mbps : 5.5(x292) 2(x104) 11(x591) 24(x101) 36(x5392) 48(x135) 54(x4673) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 127.43 / min 42.77 / max 3983.12
+achieved rate  : 7.847 pps (requested 10.0) over 4711 gaps
+
+--- ping result ---

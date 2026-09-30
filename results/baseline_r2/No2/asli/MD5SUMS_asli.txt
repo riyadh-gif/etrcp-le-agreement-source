@@ -1,0 +1,10 @@
+030d10d2dfd2fe1bf8dfaf21d70ecea1  0.SyncData.py
+35cc7593cb3dd5ddd7b40880158ed70f  1.noisePartubationclient.py
+683b798cc03c8d46ab48b2425e9c5729  2.SortingSegmentation.py
+aa0939e0999edaae5555e1c9c573055c  3.FinalKeyAlice.py
+b8985c74e9944af7eadc78cf7b690027  test_eq2_perturbation.py
+12054183cdca55eaeeabe8af3f5eb6f5  1.noisePartubationclient.py.bak_pre_eq2_20260827
+5c359fd74bbfbcde6a7299f1e4da2229  bob_scripts/1.noisePartubationserver.py
+b3e566b97b28ebe1f0d37f8a4179defd  bob_scripts/1.noisePartubationserver.py.bak_pre_eq2_20260827
+a9fa56c850b00829be00633ee6080514  bob_scripts/2.SortingSegmentation.py
+63a28e5784807c0670fbd5f1f72d4435  bob_scripts/3.MatchingAndCorrectionBob.py

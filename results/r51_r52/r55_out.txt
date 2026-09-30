@@ -1,0 +1,21 @@
+
+sesi skenario        R  Bob  Eve  konst   E∩B   E∩k   E∩B∩k  gap
+----------------------------------------------------------------------
+A1   AULIA_S1        6    2    1      1     0     1       0    0
+A2   AULIA_S2       12    6    0      1     0     0       0   10
+A3   AULIA_S3       10    2    0      1     0     0       0    6
+B1   MITA_S1        19    6    2      4     0     2       0    0
+B2   MITA_S2        16    2    0      4     0     0       0    2
+B3   MITA_S3        13    3    0      1     0     0       0    0
+B4   MITA_S4        18    3    0      8     0     0       0    1
+C    IN_LAB1        98   30   38     65    17    35      17    0
+D    IN_KORIDOR     98    6    2     15     0     2       0   55
+E    IN_NLOS1       93    8    4     22     1     2       1   37
+F    IN_NLOS2      131   68   40    119    27    39      27   10
+----------------------------------------------------------------------
+OUTDOOR             94   24    3     20     0     3       0   19
+INDOOR             420  112   84    221    45    78      45  102
+TOTAL              514  136   87    241    45    81      45  121
+
+kontrol identitas RO Alice: 3/514   (E35: 3/514)
+kontrol silang konstan: 241 pulih, irisan Bob 45+   (E35: 241 pulih, irisan 103)

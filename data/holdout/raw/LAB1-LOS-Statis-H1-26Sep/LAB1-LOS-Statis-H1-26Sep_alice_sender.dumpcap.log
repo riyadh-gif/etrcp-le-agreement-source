@@ -1,0 +1,4 @@
+Capturing on 'wlan1mon'
+File: /var/log/channelprobe/LAB1-LOS-Statis-H1-26Sep_alice_sender.pcapng
+Packets captured: 119664
+Packets received/dropped on interface 'wlan1mon': 119664/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

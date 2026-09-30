@@ -1,0 +1,27 @@
+=== channel probe scenario ===
+run id      : 1Tembok
+host / role : bob / receiver
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.2
+peer        : 10.10.0.1
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/1Tembok_bob_receiver.pcapng
+csv         : /var/log/channelprobe/1Tembok_bob_receiver.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 93818
+icmp rows csv  : 11818
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 11818 (echo request 5931, echo reply 5887)
+retries        : 806
+rssi dBm (rx)  : min -75 / mean -51.94 / max -30  (n=5931 of 11818; own TX carries no RSSI)
+datarates Mbps : 48(x83) 2(x72) 11(x267) 36(x5497) 54(x5655) 24(x89) 5.5(x155) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 117.38 / min 55.76 / max 705.54
+achieved rate  : 8.519 pps (requested 10.0) over 5124 gaps
+
+--- ping result ---

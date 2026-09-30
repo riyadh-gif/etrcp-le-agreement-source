@@ -1,0 +1,20 @@
+INDOOR (profil mita)
+IN_LAB1        R=15 M_Bob=0 RO_Alice_identitas=2 Eve=2 (dari ronde identitas: 2)  blok25(d_eve=0,RO Alice identitas,Eve) blok119(d_eve=0,RO Alice identitas,Eve)
+IN_KORIDOR     R=15 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+IN_NLOS1       R=13 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+IN_NLOS2       R=20 M_Bob=1 RO_Alice_identitas=3 Eve=1 (dari ronde identitas: 0)  blok29(d_eve=None,RO Alice identitas,Bob) blok98(d_eve=1,bukan identitas,Eve)
+  TOTAL R=63 M_Bob=1 identitas=5 Eve=3 (identitas 2)
+
+OUTDOOR AULIA (profil aulia)
+AULIA_S1       R= 1 M_Bob=1 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok10(d_eve=5,bukan identitas,Bob)
+AULIA_S2       R= 3 M_Bob=2 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok5(d_eve=None,bukan identitas,Bob) blok17(d_eve=None,bukan identitas,Bob)
+AULIA_S3       R= 2 M_Bob=1 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok14(d_eve=None,bukan identitas,Bob)
+  TOTAL R=6 M_Bob=4 identitas=0 Eve=0 (identitas 0)
+
+OUTDOOR MITA (profil mita)
+MITA_S1        R= 3 M_Bob=1 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok7(d_eve=12,bukan identitas,Bob)
+MITA_S2        R= 2 M_Bob=1 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok10(d_eve=None,bukan identitas,Bob)
+MITA_S3        R= 2 M_Bob=0 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  
+MITA_S4        R= 2 M_Bob=1 RO_Alice_identitas=0 Eve=0 (dari ronde identitas: 0)  blok16(d_eve=11,bukan identitas,Bob)
+  TOTAL R=9 M_Bob=3 identitas=0 Eve=0 (identitas 0)
+

@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "<ALICE_BASE>/analisis/e36_seed_pengali.py", line 111, in <module>
+    main()
+  File "<ALICE_BASE>/analisis/e36_seed_pengali.py", line 106, in main
+    allper[(name, 'eve')] = run_variant(name, EVE, fh)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ALICE_BASE>/analisis/e36_seed_pengali.py", line 58, in run_variant
+    rows, _ = X.run_condition(label, scen, prof, True, pins)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ALICE_BASE>/analisis/ablasi_dither_layer1.py", line 116, in run_condition
+    rounds, usable = alice_rounds(scen, num_bins, perturb)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ALICE_BASE>/analisis/ablasi_dither_layer1.py", line 66, in alice_rounds
+    feats = features(sig, st, num_bins, perturb)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ALICE_BASE>/analisis/ablasi_dither_layer1.py", line 55, in features
+    x = A.noise_perturbation(blk, b) if perturb else blk
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ALICE_BASE>/analisis/e36_seed_pengali.py", line 54, in <lambda>
+    A.noise_perturbation = lambda blk, b, fn=fn, scen=scen: fn(blk, b, scen); B.noise_perturbation = A.noise_perturbation
+                                                            ^^^^^^^^^^^^^^^^
+  File "<ALICE_BASE>/analisis/e36_seed_pengali.py", line 42, in <lambda>
+    'seed_kprev':       (lambda blk, b, s: mult(kprev_seed(s))(blk, b), ORIG_FEAT, True),
+                                                ^^^^^^^^^^^^^
+  File "<ALICE_BASE>/analisis/e36_seed_pengali.py", line 21, in kprev_seed
+    st_ = json.load(open(X.BASE/'session_state'/f'{scen}_k.json'))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<ALICE_BASE>/session_state/AULIA_EVE_S1_k.json'

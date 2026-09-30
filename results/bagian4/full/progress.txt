@@ -1,0 +1,16 @@
+mean32x AULIA_EVE_S1 rc=0 M/R/unavail=0 4 1 wall=9s
+mean32x AULIA_EVE_S2 rc=0 M/R/unavail=0 1 1 wall=7s
+mean32x AULIA_EVE_S3 rc=0 M/R/unavail=0 3 1 wall=8s
+mean32x MITA_EVE_S1 rc=0 M/R/unavail=0 4 0 wall=7s
+mean32x MITA_EVE_S2 rc=0 M/R/unavail=0 3 0 wall=7s
+mean32x MITA_EVE_S3 rc=0 M/R/unavail=0 3 0 wall=7s
+mean32x MITA_EVE_S4 rc=0 M/R/unavail=0 2 0 wall=8s
+mean32x IN_LAB1 rc=0 M/R/unavail=0 15 0 wall=12s
+mean32x IN_KORIDOR rc=0 M/R/unavail=0 15 1 wall=12s
+mean32x IN_NLOS1 rc=0 M/R/unavail=0 13 0 wall=12s
+mean32x IN_NLOS2 rc=0 M/R/unavail=1 20 1 wall=15s
+mean32x IN_EVE_LAB1 rc=0 M/R/unavail=1 20 0 wall=14s
+mean32x IN_EVE_KORIDOR rc=0 M/R/unavail=0 11 3 wall=11s
+mean32x IN_EVE_NLOS1 rc=0 M/R/unavail=0 15 4 wall=12s
+mean32x IN_EVE_NLOS2 rc=0 M/R/unavail=1 22 0 wall=15s
+FULL_DONE 18:15:14

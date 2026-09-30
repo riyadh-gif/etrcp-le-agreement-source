@@ -1,0 +1,76 @@
+==========================================================================================
+MR-ETRCP-SC PIPELINE ORCHESTRATOR
+Multi-Resolution Excursion TRCP with Seed Compression
+==========================================================================================
+Alice: localhost (<ALICE_BASE>)
+Bob:   <BOB_HOST> (<BOB_BASE>)
+==========================================================================================
+
+[CHECK] Testing SSH to Bob...
+  Connection OK
+
+[SETUP] Verifying Bob environment...
+  Done
+
+[CLEAN] Clearing output directories...
+  Done
+
+======================================================================
+SCENARIO: Indoor LOS — Lab (7.32x7.32 m, A-B 5.5 m) [MR-ETRCP-SC | MITA]
+======================================================================
+
+[1] Loading Alice raw RSSI...
+    Alice raw RSSI: 6010 samples
+
+[2] Running live H-CAP...
+    Alice H-CAP: Done (970.8ms, peak 64KB)
+    Bob H-CAP: Done (1164.1ms, peak 49KB)
+    Alice H-CAP signal: 4860 valid samples
+
+[3] Running Alice E-TRCP-LE (MITA)...
+    Done (302.3ms, peak 63KB)
+
+[4] Transferring ETRCP payload to Bob (SSH)...
+    Transferred: alice_public_payload.csv
+
+[5] Running Bob E-TRCP-LE (MITA, SSH)...
+    Done (4088.4ms, peak 13KB)
+
+[6] Fetching decapsulation results...
+    Fetched: bob_decapsulation_results.csv
+    [R1.6 MAC OK B2A] bob_decapsulation_results.csv authenticated
+
+[7] Running Alice MR-ETRCP-SC...
+    Alice raw RSSI samples (for MR): 6010
+    Bob success blocks:              []
+    Alice ETRCP bits (filtered):     0
+    Alice RO digest blob:            0 B
+    ABORT: ABORT: ETRCP Layer 1 produced 0 bits. Channel probing must be retried for fresh entropy. Do NOT use public data as entropy source (Schneier: Fail-Stop).
+    Entropy pool empty — skipping scenario (retry channel probing required).
+[HARVEST] IN_LAB1: 14 berkas -> hasil/harvest/IN_LAB1/
+    (subdirektori dilewati, bukan artefak run ini: batch_results)
+
+
+========================================================================================================================
+FINAL SUMMARY — MR-ETRCP-SC (Novel Algorithm)
+========================================================================================================================
+Scenario           Role  KDR %    Pre-PA bits    KGR bps      KGR b/smp    Overhead   Pearson    Spearman   Match
+------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+EVALUASI 8 KONDISI
+================================================================================
+
+
+================================================================================
+UNIQUENESS CHECK — Kunci Antar Skenario
+================================================================================
+
+
+====================================================================================================
+RINGKASAN KUNCI YANG DIHASILKAN
+====================================================================================================
+
+Report saved: <ALICE_HOME>/secret-key-generation-collection/magisterSeries/2026/PTM/.agent-state/hasil_eksekusi.md
+DONE.

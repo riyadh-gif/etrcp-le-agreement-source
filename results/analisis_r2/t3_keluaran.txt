@@ -1,0 +1,38 @@
+host: x86_64, python 3.12.3, satu proses
+GERBANG: status pulih identitas + enam level = e35/legit_rounds.csv untuk 514 ronde: lulus
+
+=== outdoor A (Tmax 500): 28 ronde diumumkan ===
+  Bob (host Bob, replay)     uji/ronde rerata    98.5  maks   213  total    2757  pulih   10/28  detik total     4.35  ms/ronde rerata  155.53
+  identitas                  uji/ronde rerata   198.6  maks   213  total    5562  pulih    0/28  detik total    12.91  ms/ronde rerata  461.09
+  konstanta -50 dBm          uji/ronde rerata   190.3  maks   213  total    5328  pulih    3/28  detik total    12.31  ms/ronde rerata  439.63
+  kisi 3 level (Table 9) berhenti-di-lolos uji/ronde rerata   572.9  maks   639  total   16042  pulih    3/28  detik total    37.69  ms/ronde rerata 1346.08
+  kisi 3 level (Table 9) semua level uji/ronde rerata   573.1  maks   639  total   16048  pulih    3/28  detik total    37.70  ms/ronde rerata 1346.55
+  kisi 6 level (Table 7) berhenti-di-lolos uji/ronde rerata  1149.1  maks  1278  total   32176  pulih    3/28  detik total    75.50  ms/ronde rerata 2696.32
+  kisi 6 level (Table 7) semua level uji/ronde rerata  1149.6  maks  1278  total   32189  pulih    3/28  detik total    75.53  ms/ronde rerata 2697.33
+=== outdoor B (Tmax 100): 66 ronde diumumkan ===
+  Bob (host Bob, replay)     uji/ronde rerata    70.3  maks   101  total    4640  pulih   14/66  detik total     7.29  ms/ronde rerata  110.39
+  identitas                  uji/ronde rerata    99.5  maks   101  total    6566  pulih    1/66  detik total    15.28  ms/ronde rerata  231.49
+  konstanta -50 dBm          uji/ronde rerata    88.5  maks   101  total    5844  pulih   10/66  detik total    13.71  ms/ronde rerata  207.78
+  kisi 3 level (Table 9) berhenti-di-lolos uji/ronde rerata   256.6  maks   303  total   16938  pulih   14/66  detik total    39.62  ms/ronde rerata  600.35
+  kisi 3 level (Table 9) semua level uji/ronde rerata   266.1  maks   303  total   17560  pulih   14/66  detik total    41.07  ms/ronde rerata  622.34
+  kisi 6 level (Table 7) berhenti-di-lolos uji/ronde rerata   496.8  maks   606  total   32787  pulih   17/66  detik total    76.35  ms/ronde rerata 1156.75
+  kisi 6 level (Table 7) semua level uji/ronde rerata   545.8  maks   606  total   36025  pulih   17/66  detik total    83.78  ms/ronde rerata 1269.33
+=== outdoor A+B: 94 ronde diumumkan ===
+  Bob (host Bob, replay)     uji/ronde rerata    78.7  maks   213  total    7397  pulih   24/94  detik total    11.64  ms/ronde rerata  123.84
+  identitas                  uji/ronde rerata   129.0  maks   213  total   12128  pulih    1/94  detik total    28.19  ms/ronde rerata  299.88
+  konstanta -50 dBm          uji/ronde rerata   118.9  maks   213  total   11172  pulih   13/94  detik total    26.02  ms/ronde rerata  276.84
+  kisi 3 level (Table 9) berhenti-di-lolos uji/ronde rerata   350.9  maks   639  total   32980  pulih   17/94  detik total    77.31  ms/ronde rerata  822.48
+  kisi 3 level (Table 9) semua level uji/ronde rerata   357.5  maks   639  total   33608  pulih   17/94  detik total    78.78  ms/ronde rerata  838.06
+  kisi 6 level (Table 7) berhenti-di-lolos uji/ronde rerata   691.1  maks  1278  total   64963  pulih   20/94  detik total   151.84  ms/ronde rerata 1615.34
+  kisi 6 level (Table 7) semua level uji/ronde rerata   725.7  maks  1278  total   68214  pulih   20/94  detik total   159.30  ms/ronde rerata 1694.69
+=== indoor (Tmax 100): 420 ronde diumumkan ===
+  Bob (host Bob, replay)     uji/ronde rerata    68.3  maks   101  total   28681  pulih  112/420  detik total    50.44  ms/ronde rerata  120.10
+  identitas                  uji/ronde rerata   100.5  maks   101  total   42220  pulih    2/420  detik total   102.23  ms/ronde rerata  243.39
+  konstanta -50 dBm          uji/ronde rerata    75.2  maks   101  total   31582  pulih  124/420  detik total    74.27  ms/ronde rerata  176.83
+  kisi 3 level (Table 9) berhenti-di-lolos uji/ronde rerata   209.8  maks   303  total   88097  pulih  200/420  detik total   209.00  ms/ronde rerata  497.61
+  kisi 3 level (Table 9) semua level uji/ronde rerata   233.2  maks   303  total   97957  pulih  200/420  detik total   233.44  ms/ronde rerata  555.81
+  kisi 6 level (Table 7) berhenti-di-lolos uji/ronde rerata   417.8  maks   606  total  175483  pulih  221/420  detik total   417.14  ms/ronde rerata  993.20
+  kisi 6 level (Table 7) semua level uji/ronde rerata   482.1  maks   606  total  202463  pulih  221/420  detik total   483.32  ms/ronde rerata 1150.76
+
+laju uji kandidat Python, host ini: 420 uji/detik (325025 uji, 773.0 s)
+laju Bob (host Bob, replay, termasuk overhead): 581 uji/detik (36078 uji)

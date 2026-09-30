@@ -1,0 +1,89 @@
+### run id : Koridor-LOS-AliceMobile-H1-26Sep  (combined simultaneous launch)
+### plan   : 6000 pkt @ 10.0 pps (-i 0.1000), payload 56B
+### capture: ~604.0s on each node
+
+[19:12:28] ensuring HTTP servers are up on all nodes (sequential)...
+[19:12:30] bob: http server OK
+[19:12:32] charlie: http server OK
+[19:12:34] alice: http server OK
+[19:12:34] preflight: verifying each monitor radio is alive...
+[19:12:39] bob: preflight OK - wlan1mon ch11, 2190 frames/4s
+[19:12:45] charlie: preflight OK - snif0 ch11, 1471 frames/4s
+[19:12:51] alice: preflight OK - wlan1mon ch11, 1347 frames/4s
+[19:12:51] firing all three launches simultaneously...
+[19:12:53] alice: launch OK
+[19:12:53] bob: launch OK
+[19:12:53] charlie: launch OK
+[19:12:53] launch skew window: 1.99s
+[19:12:55] alice: capture running, polling for completion...
+[19:12:55] bob: capture running, polling for completion...
+[19:12:55] charlie: capture running, polling for completion...
+[19:23:23] charlie: done, fetching artifacts...
+[19:23:59] bob: done, fetching artifacts...
+[19:24:27] alice: done, fetching artifacts...
+
+============================================================
+  alice    OK - 2 files
+    Koridor-LOS-AliceMobile-H1-26Sep_alice_sender.summary.txt (1281 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_alice_sender.ping.txt (350888 bytes)
+  bob      OK - 5 files
+    Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.summary.txt (1109 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.csv (1682515 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.ping.txt (0 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.dumpcap.log (240 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.pcapng (136407416 bytes)
+  charlie  OK - 5 files
+    Koridor-LOS-AliceMobile-H1-26Sep_charlie_sniffer.summary.txt (1094 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_charlie_sniffer.csv (1822057 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_charlie_sniffer.ping.txt (0 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_charlie_sniffer.dumpcap.log (233 bytes)
+    Koridor-LOS-AliceMobile-H1-26Sep_charlie_sniffer.pcapng (107520180 bytes)
+============================================================
+artifacts -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\Koridor-LOS-AliceMobile-H1-26Sep
+==================================================================
+GATE G3 - Kualitas Kanal (pairing per icmp.seq)
+==================================================================
+  rho_AB_pearson_per_seq          : None
+  paired_seqs                     : 0
+  mean_abs_diff_dB                : None
+  pct_within_1dB                  : None
+  unique_rssi_alice(h_BA)         : 0
+  unique_rssi_bob(h_AB)           : 49
+  var_alice(h_BA)                 : 0
+  var_bob(h_AB)                   : 40.3728
+  var_ratio_bob_over_alice        : None
+  verdict                         : FAIL
+
+==================================================================
+GATE G6 - Integritas Capture (Charlie dipisah per arah)
+==================================================================
+  samples_alice_h_BA              : 0
+  samples_bob_h_AB                : 5906
+  samples_charlie_h_AE(alice->E)  : 4901
+  samples_charlie_h_BE(bob->E)    : 4871
+  packets_sent                    : 6000
+  pairing_rate_AB_pct             : 0.0
+  coverage_alice_pct              : 0.0
+  coverage_bob_pct                : 98.4
+  coverage_charlie_AE_pct         : 81.7
+  coverage_charlie_BE_pct         : 81.2
+  interval_ms_alice               : None
+  interval_ms_charlie             : {'median': 102.54, 'max': 916.93}
+  packet_loss_pct                 : 21667
+  verdict                         : FAIL
+
+==================================================================
+FIELD QC
+==================================================================
+  bob_csv_nonempty                : OK
+  alice_samples>=90pct            : GAGAL
+  bob_samples>=90pct              : OK
+  charlie_both_directions         : OK
+  pairing_AB>=95pct               : GAGAL
+  packet_loss<=5pct               : GAGAL
+  mobility_swing(sd>=4dB)         : GAGAL
+  rssi_sd_dB alice/bob            : 0.00 / 6.35
+
+>>> PERIKSA: JANGAN bongkar, periksa item GAGAL, ulang bila perlu.
+
+saved -> C:\Magister PENS\Semester 2\channelProbeIEEE\skenariorevisi\Koridor-LOS-AliceMobile-H1-26Sep\gate_report.json

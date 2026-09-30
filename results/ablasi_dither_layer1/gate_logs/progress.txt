@@ -1,0 +1,23 @@
+=== AULIA_S1 start 14:12:12 ===
+AULIA_S1 rc=0 M=2 R=6 end 14:12:30
+=== AULIA_S2 start 14:12:30 ===
+AULIA_S2 rc=0 M=6 R=12 end 14:12:43
+=== AULIA_S3 start 14:12:43 ===
+AULIA_S3 rc=0 M=2 R=10 end 14:12:56
+=== MITA_S1 start 14:12:56 ===
+MITA_S1 rc=0 M=6 R=19 end 14:13:09
+=== MITA_S2 start 14:13:09 ===
+MITA_S2 rc=0 M=2 R=16 end 14:13:23
+=== MITA_S3 start 14:13:23 ===
+MITA_S3 rc=0 M=3 R=13 end 14:13:38
+=== MITA_S4 start 14:13:38 ===
+MITA_S4 rc=0 M=3 R=18 end 14:13:49
+=== IN_LAB1 start 14:13:49 ===
+IN_LAB1 rc=0 M=30 R=98 end 14:14:31
+=== IN_KORIDOR start 14:14:31 ===
+IN_KORIDOR rc=0 M=6 R=98 end 14:15:30
+=== IN_NLOS1 start 14:15:30 ===
+IN_NLOS1 rc=0 M=8 R=93 end 14:16:04
+=== IN_NLOS2 start 14:16:04 ===
+IN_NLOS2 rc=0 M=68 R=131 end 14:16:36
+GATE_DONE 14:16:36

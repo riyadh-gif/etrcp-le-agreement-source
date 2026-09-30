@@ -1,0 +1,27 @@
+=== channel probe scenario ===
+run id      : Koridor-LOS-AliceMobile-H1-26Sep
+host / role : bob / receiver
+monitor     : wlan1mon
+iface / ip  : wlan1 / 10.10.0.2
+peer        : 10.10.0.1
+ssid / chan : asmodeus / ch 11 (2462 MHz)
+plan        : 6000 pkt @ 10.0 pps (interval 0.1000s), payload 56B
+capture     : 604s on wlan1mon
+pcap        : /var/log/channelprobe/Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.pcapng
+csv         : /var/log/channelprobe/Koridor-LOS-AliceMobile-H1-26Sep_bob_receiver.csv  (ICMP only; beacons remain in the pcap)
+
+--- capture totals ---
+frames in pcap : 374639
+icmp rows csv  : 12176
+
+--- ICMP over the ad-hoc link ---
+icmp frames    : 12176 (echo request 6270, echo reply 5906)
+retries        : 1472
+rssi dBm (rx)  : min -71 / mean -48.22 / max -22  (n=6270 of 12176; own TX carries no RSSI)
+datarates Mbps : 48(x785) 11(x4) 36(x333) 12(x9) 54(x10698) 18(x31) 24(x313) 5.5(x3) 
+
+--- achieved pacing (echo requests, retransmissions excluded) ---
+interval ms    : mean 125.47 / min 14.26 / max 1120.04
+achieved rate  : 7.970 pps (requested 10.0) over 4797 gaps
+
+--- ping result ---

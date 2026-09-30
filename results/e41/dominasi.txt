@@ -1,0 +1,12 @@
+MEKANISME: rasio suku pengali / suku kanal per blok
+
+  outdoor  penyerang konstan  pulih  n=  20 rasio median     5.23 [p10    3.68, p90     9.21]
+  outdoor  penyerang konstan  tidak  n=  99 rasio median     4.06 [p10    2.37, p90     5.66]
+  outdoor  Bob                pulih  n=  34 rasio median     3.73 [p10    2.40, p90     5.27]
+  outdoor  Bob                tidak  n=  85 rasio median     4.33 [p10    2.48, p90     6.45]
+
+  indoor   penyerang konstan  pulih  n= 221 rasio median    24.22 [p10    4.94, p90    36.61]
+  indoor   penyerang konstan  tidak  n= 199 rasio median     4.22 [p10    2.47, p90    21.14]
+  indoor   Bob                pulih  n= 112 rasio median    25.79 [p10    4.99, p90    47.54]
+  indoor   Bob                tidak  n= 308 rasio median     5.35 [p10    2.84, p90    31.54]
+

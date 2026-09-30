@@ -1,0 +1,51 @@
+--- analisis/r45_resiprositas_mac_butir6.py	2026-09-10 05:19:48.985850568 +0000
++++ analisis/r45_resiprositas_mac_holdout.py	2026-09-29 07:15:24.089930736 +0000
+@@ -24,18 +24,24 @@
+ outdoor tidak izinkan. Read-only atas files/ (SAKRAL).
+ 
+ Jalankan: python3 analisis/r45_resiprositas_mac_butir6.py
++
++SALINAN HOLD-OUT (29 Sep 2026), analisis SEKUNDER CONFIG_FROZEN §2. Perubahan terhadap
++r45_resiprositas_mac_butir6.py HANYA: direktori data (data_holdout/), pemetaan DIRS dan PROBING ke sepuluh
++sesi HO_* (durasi dari hasil/holdout_20260929/probing_times.txt), judul cetakan, dan keluaran CSV
++(env HOLDOUT_CSV). Metode pemasangan (icmp.type, retry dibuang, kemunculan pertama per icmp.seq) tidak diubah.
++Bagian akhir 'OUTDOOR' (data lama tanpa icmp.seq) dibiarkan apa adanya.
+ """
+ import csv, os, glob, math, statistics
+ 
+ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+-IN = os.path.join(BASE, "files", "indoor")
++IN = os.path.join(BASE, "data_holdout")
+ 
+ # Diverifikasi lewat rentang frame.time_epoch lawan PROBING_TIMES di
+ # run_pipeline_mr.py, bukan lewat kemiripan nama direktori.
+-PROBING = {"IN_LAB1": 596.65, "IN_KORIDOR": 601.85,
+-           "IN_NLOS1": 601.87, "IN_NLOS2": 701.88}
+-DIRS = {"LOS_LAB1": "IN_LAB1", "LOS_Koridor": "IN_KORIDOR",
+-        "NLOS_1Tembok": "IN_NLOS1", "NLOS_2Tembok": "IN_NLOS2"}
++PROBING = {"HO_LAB1": 601.88, "HO_KORIDOR": 601.81, "HO_NLOS1": 601.89,
++           "HO_A1": 601.83, "HO_A2": 601.83, "HO_A3": 601.90,
++           "HO_B1": 601.82, "HO_B2": 601.85, "HO_B3": 601.85, "HO_B4": 601.83}
++DIRS = {k: k for k in PROBING}
+ 
+ 
+ def pearson(x, y):
+@@ -80,7 +86,7 @@
+ 
+ 
+ print("=" * 78)
+-print("R45 — validasi resiprositas tingkat-MAC, kampanye indoor")
++print("R45 (hold-out) — validasi resiprositas tingkat-MAC, sepuluh sesi hold-out")
+ print("=" * 78)
+ 
+ rows = []
+@@ -126,6 +132,9 @@
+ print(f"Retry dibuang seluruhnya: {sum(r['ret'] for r in rows)}")
+ print(f"rho_AB berpasangan-MAC: {min(r['rho'] for r in rows):.4f} sampai "
+       f"{max(r['rho'] for r in rows):.4f}")
++if os.environ.get('HOLDOUT_CSV'):
++    with open(os.environ['HOLDOUT_CSV'], 'w', newline='') as _f:
++        _w = csv.DictWriter(_f, fieldnames=list(rows[0].keys())); _w.writeheader(); _w.writerows(rows)
+ 
+ print("\n" + "=" * 78)
+ print("OUTDOOR — kenapa validasi yang sama tidak bisa dijalankan")

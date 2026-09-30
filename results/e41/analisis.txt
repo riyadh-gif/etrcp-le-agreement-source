@@ -1,0 +1,41 @@
+BUTIR 1: sebaran varians blok menurut hasil penyerang konstan
+
+  outdoor  penyerang konstan  pulih  n=  20 sigma^2 median    7.21 [p10   3.87, p90   17.63]  rho median  1.20
+  outdoor                     tidak  n=  99 sigma^2 median   17.75 [p10   4.88, p90   47.24]  rho median  2.96
+  outdoor  Bob                pulih  n=  34 sigma^2 median   21.88 [p10   5.48, p90   50.97]  rho median  3.65
+  outdoor                     tidak  n=  85 sigma^2 median   13.64 [p10   4.29, p90   41.95]  rho median  2.27
+
+  indoor   penyerang konstan  pulih  n= 221 sigma^2 median    0.28 [p10   0.14, p90   11.05]  rho median  0.05
+  indoor                      tidak  n= 199 sigma^2 median   14.59 [p10   0.26, p90   31.27]  rho median  2.43
+  indoor   Bob                pulih  n= 112 sigma^2 median    0.24 [p10   0.14, p90    6.40]  rho median  0.04
+  indoor                      tidak  n= 308 sigma^2 median    7.32 [p10   0.21, p90   25.57]  rho median  1.22
+
+BUTIR 2: apakah ada blok DYNAMIC/BYPASS bervarians serendah STATIC
+  STATIC n=228 sigma^2 maks 1.184; DYNAMIC+BYPASS n=311 dengan sigma^2 <= 1.184: 0
+  rentang analitik H-CAP: STATIC < 1.20, DROP 1.20-3.60, BYPASS 3.60-8.40, DROP 8.40-10.80, DYNAMIC > 10.80
+  -> tidak ada blok pembanding: label dan varians tidak dapat dipisahkan pada data ini.
+
+  Pengganti: gradien varians DI DALAM setiap kelas (indoor, blok dalam ronde)
+    STATIC   n= 227 median sigma^2   0.245 | separuh bawah konstan  86.0% Bob  55.3% | separuh atas konstan  76.1% Bob  31.9%
+    BYPASS   n=  36 median sigma^2   6.573 | separuh bawah konstan  38.9% Bob   5.6% | separuh atas konstan  27.8% Bob  11.1%
+    DYNAMIC  n= 157 median sigma^2  16.826 | separuh bawah konstan  25.3% Bob   5.1% | separuh atas konstan   6.4% Bob   7.7%
+
+BUTIR 3: simbol unik dA per blok (dari nbins bin), menurut state dan hasil penyerang
+  outdoor  STATIC   n=   1 (dari 4 bin)  mentah median 4.0  kuantisasi median 4.0
+      penyerang pulih  ya n=   1 median  4.0 | tidak n=   0 median  nan
+      Bob pulih        ya n=   0 median  nan | tidak n=   1 median  4.0
+  outdoor  BYPASS   n=  40 (dari 4 bin)  mentah median 8.0  kuantisasi median 4.0
+      penyerang pulih  ya n=  10 median  5.0 | tidak n=  30 median  3.5
+      Bob pulih        ya n=   8 median  3.5 | tidak n=  32 median  4.5
+  outdoor  DYNAMIC  n=  78 (dari 4 bin)  mentah median 6.0  kuantisasi median 4.0
+      penyerang pulih  ya n=   9 median  5.0 | tidak n=  69 median  4.0
+      Bob pulih        ya n=  26 median  3.0 | tidak n=  52 median  4.0
+  indoor   STATIC   n= 227 (dari 8 bin)  mentah median 8.0  kuantisasi median 5.0
+      penyerang pulih  ya n= 184 median  5.0 | tidak n=  43 median  5.0
+      Bob pulih        ya n=  99 median  5.0 | tidak n= 128 median  5.0
+  indoor   BYPASS   n=  36 (dari 8 bin)  mentah median 8.0  kuantisasi median 5.0
+      penyerang pulih  ya n=  12 median  5.0 | tidak n=  24 median  5.0
+      Bob pulih        ya n=   3 median  5.0 | tidak n=  33 median  5.0
+  indoor   DYNAMIC  n= 157 (dari 8 bin)  mentah median 8.0  kuantisasi median 5.0
+      penyerang pulih  ya n=  25 median  5.0 | tidak n= 132 median  5.0
+      Bob pulih        ya n=  10 median  5.0 | tidak n= 147 median  5.0

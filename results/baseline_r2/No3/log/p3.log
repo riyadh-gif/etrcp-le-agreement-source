@@ -1,0 +1,13 @@
+RE AULIA_S3    RE0_seperti_hidup  N= 1071    2.7s
+RE AULIA_S3    RE1_pi_off         N= 1071    4.7s
+RE AULIA_S3    RE2_tepi_off       N=  922    3.9s
+RE AULIA_S3    RE3_tanpa_ma       N= 1071    1.8s
+RE MITA_S2     RE0_seperti_hidup  N= 1180    3.2s
+RE MITA_S2     RE1_pi_off         N= 1180    7.6s
+RE MITA_S2     RE2_tepi_off       N= 1031    5.1s
+RE MITA_S2     RE3_tanpa_ma       N= 1180    1.7s
+PF AULIA_S3    PF0_setia_paper  jendela=  3   23.3s
+PF AULIA_S3    PF1_pi_off       jendela=  3   95.4s
+PF MITA_S2     PF0_setia_paper  jendela=  4   90.0s
+PF MITA_S2     PF1_pi_off       jendela=  4  146.1s
+tersimpan <ALICE_BASE>/hasil/baseline_r2/No3/no3_per_kunci_p3.csv

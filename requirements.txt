@@ -1,0 +1,16 @@
+# Exact versions installed on both machines on 2026-09-30, when this repository's code
+# reproduced the archived per-round records (docs/CHANGES_FROM_FROZEN.md, section 4).
+# CPython 3.12.3, Ubuntu 24.04, gcc 13.3.0 for code/pipeline/NIST-TestALICE128.c, on both.
+# Bob needs numpy, scipy and ascon; paramiko is used only on Alice (the orchestrator).
+numpy==2.4.2
+scipy==1.17.1
+ascon==0.0.9
+paramiko==4.0.0
+
+# Only for code/analysis/ and code/baselines/ (versions on Alice, 2026-09-30). The enumerator
+# code/analysis/serangan/enumerate.c also needs OpenSSL's libcrypto (gcc ... -lm -lcrypto).
+pandas==3.0.0
+matplotlib==3.10.8
+galois==0.4.10
+PyWavelets==1.9.0
+python-dotenv==1.2.1

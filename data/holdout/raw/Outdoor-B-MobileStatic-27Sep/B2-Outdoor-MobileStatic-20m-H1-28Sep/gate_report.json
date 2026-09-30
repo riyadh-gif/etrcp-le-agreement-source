@@ -1,0 +1,53 @@
+{
+  "dataset": "B2-Outdoor-MobileStatic-20m-H1-28Sep",
+  "G3": {
+    "rho_AB_pearson_per_seq": 0.996,
+    "paired_seqs": 5854,
+    "mean_abs_diff_dB": 1.387,
+    "pct_within_1dB": 60.5,
+    "unique_rssi_alice(h_BA)": 70,
+    "unique_rssi_bob(h_AB)": 71,
+    "var_alice(h_BA)": 219.1833,
+    "var_bob(h_AB)": 208.7813,
+    "var_ratio_bob_over_alice": 0.953,
+    "verdict": "PASS"
+  },
+  "G6": {
+    "samples_alice_h_BA": 5854,
+    "samples_bob_h_AB": 5891,
+    "samples_charlie_h_AE(alice->E)": 4938,
+    "samples_charlie_h_BE(bob->E)": 5012,
+    "packets_sent": 6000,
+    "pairing_rate_AB_pct": 97.6,
+    "coverage_alice_pct": 97.6,
+    "coverage_bob_pct": 98.2,
+    "coverage_charlie_AE_pct": 82.3,
+    "coverage_charlie_BE_pct": 83.5,
+    "interval_ms_alice": {
+      "median": 102.39,
+      "p10": 98.26,
+      "p90": 105.02,
+      "max": 307.93
+    },
+    "interval_ms_charlie": {
+      "median": 103.38,
+      "max": 1134.87
+    },
+    "packet_loss_pct": 0.883333,
+    "verdict": "PASS"
+  },
+  "QC": {
+    "bob_csv_nonempty": true,
+    "alice_samples>=90pct": true,
+    "bob_samples>=90pct": true,
+    "charlie_both_directions": true,
+    "pairing_AB>=95pct": true,
+    "packet_loss<=5pct": true,
+    "mobility_swing(sd>=4dB)": true
+  },
+  "rssi_sd_dB": {
+    "alice": 14.8,
+    "bob": 14.45
+  },
+  "overall": "LULUS"
+}

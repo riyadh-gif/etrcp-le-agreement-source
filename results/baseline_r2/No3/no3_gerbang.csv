@@ -1,0 +1,12 @@
+session,live_corr_SA_SB,rep_corr_SA_SB,live_bmr_awal_bits,rep_bmr_awal_bits,live_pre_err,live_uncertain,live_match,rep_pre_err_median,rep_pre_err_max,rep_uncertain_median,rep_match,rep_match_preIR,gate_pass
+AULIA_S1,0.998885,0.998885,16,16,0,0,True,0.0,0,0.0,20/20,20/20,True
+AULIA_S2,0.999697,0.999697,12,12,0,0,True,0.0,0,0.0,20/20,20/20,True
+AULIA_S3,0.999234,0.999234,12,12,0,0,True,0.0,0,0.0,20/20,20/20,True
+MITA_S1,0.97662,0.97662,72,72,1,6,True,3.0,10,6.5,20/20,20/20,True
+MITA_S2,0.998123,0.998123,24,24,0,0,True,0.0,0,0.0,20/20,20/20,True
+MITA_S3,0.999059,0.999059,14,14,0,0,True,0.0,0,0.0,20/20,20/20,True
+MITA_S4,0.998893,0.998893,22,22,0,0,True,0.0,0,0.0,20/20,20/20,True
+IN_LAB1,0.989318,0.989318,292,292,0,0,True,0.0,0,0.0,20/20,20/20,True
+IN_KORIDOR,0.923801,0.923801,744,744,0,0,True,0.0,0,0.0,20/20,20/20,True
+IN_NLOS1,0.97133,0.97133,454,454,0,0,True,0.0,0,0.0,20/20,20/20,True
+IN_NLOS2,0.999181,0.999181,88,88,0,0,True,0.0,0,0.0,20/20,20/20,True
